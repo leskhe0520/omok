@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <!-- 인터넷 권한을 받지 않는다. 진동만 쓴다 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <queries><intent><action android:name="android.intent.action.TTS_SERVICE" /></intent></queries>
+    <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:localeConfig="@xml/locales" android:enableOnBackInvokedCallback="true" android:allowBackup="true" android:dataExtractionRules="@xml/backup" android:fullBackupContent="true"
+        android:theme="@style/App" android:appCategory="game" tools:targetApi="36">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|fontScale">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+    </application>
+</manifest>

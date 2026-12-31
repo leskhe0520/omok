@@ -1,0 +1,28 @@
+plugins { id "com.android.application" }
+// 출시용 서명은 환경 변수로만 받는다. 열쇠 파일은 저장소에 넣지 않는다
+def ks = System.getenv("OMOK_KEYSTORE")
+android {
+    namespace "io.github.leskhe0520.omok"
+    compileSdk 36
+    defaultConfig {
+        applicationId "io.github.leskhe0520.omok"
+        minSdk 26
+        targetSdk 36
+        versionCode 210
+        versionName "2.1.0"
+    }
+    signingConfigs {
+        if (ks) release { storeFile file(ks); storePassword System.getenv("OMOK_STORE_PASSWORD"); keyAlias System.getenv("OMOK_KEY_ALIAS"); keyPassword System.getenv("OMOK_KEY_PASSWORD") }
+    }
+    buildTypes {
+        // 시험판은 이름과 식별자가 달라 정식판과 나란히 깔린다
+        debug { applicationIdSuffix ".test" }
+        release { minifyEnabled false; if (ks) signingConfig signingConfigs.release }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    sourceSets { main { assets.srcDirs = ["build/web"] } }
+    lint { abortOnError true; disable "MissingTranslation", "OldTargetApi" }
+}
+// 웹으로 만든 게임 파일을 그대로 앱에 담는다
+tasks.register("web", Copy) { from("../../docs") { include "index.html" }; into "build/web" }
+tasks.named("preBuild") { dependsOn "web" }

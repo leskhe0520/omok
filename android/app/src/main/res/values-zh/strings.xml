@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">靛蓝五子棋</string>
+    <string name="saved">已保存。</string>
+    <string name="save_failed">无法保存，请选择其他文件夹。</string>
+    <string name="no_saver">这台设备上没有可以保存文件的应用。</string>
+</resources>

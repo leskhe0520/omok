@@ -1,0 +1,6012 @@
+{
+"1부 기초": [
+"Part 1: The basics",
+"第1部 基本",
+"第1部分 基础"
+],
+"다섯, 4, 열린 3을 눈에 익힙니다": [
+"Learn to see fives, fours and open threes at a glance",
+"五、四、三をひと目で見分けられるようにします",
+"练到一眼就能认出五连、四和活三"
+],
+"다섯을 만들면 이긴다": [
+"Five in a row wins",
+"五つ並べれば勝ち",
+"连成五子就赢"
+],
+"오목은 가로, 세로, 대각선 어느 쪽으로든 같은 색 돌 다섯을 먼저 이으면 이깁니다. 돌은 칸 안이 아니라 줄이 만나는 점에 둡니다. 흑이 먼저 두고, 한 번 놓은 돌은 움직이지 않습니다.": [
+"In gomoku, the first player to connect five stones of their color wins, whether across, down or diagonally. Stones go on the points where lines cross, not inside the squares. Black plays first, and a stone never moves once it is placed.",
+"五目並べは、縦・横・斜めのどれかに自分の色の石を先に五つ並べた方が勝ちです。石はマス目の中ではなく、線が交わる点に置きます。先に打つのは黒で、一度置いた石は動かせません。",
+"五子棋的规则很简单：谁先把五颗同色棋子连成一线，谁就赢，横、竖、斜都算。棋子下在线与线的交叉点上，而不是格子里。黑棋先下，落下的棋子不能再移动。"
+],
+"자리는 글자와 숫자로 부릅니다. 가로가 A부터 O까지, 세로가 아래부터 1에서 15까지입니다. 한가운데는 H8입니다. 강의와 기보가 모두 이 이름을 씁니다.": [
+"Every point is named with a letter and a number. Letters run A to O from left to right, and numbers run 1 to 15 from bottom to top. The center is H8. All lessons and game records use these names.",
+"打つ場所は文字と数字で表します。横は左からAからO、縦は下から1から15です。真ん中はH8です。レッスンも棋譜も、すべてこの呼び方を使います。",
+"棋盘上的每个点都用字母加数字表示。横向从左到右是A到O，纵向从下到上是1到15，正中央是H8。课程和棋谱都用这套坐标。"
+],
+"흑 차례입니다. 다섯을 완성하세요.": [
+"Black to play. Complete the five.",
+"黒番です。五を完成させてください。",
+"轮到黑棋。请连成五子。"
+],
+"양쪽 끝이 모두 비어 있어 E8과 J8 어디에 둬도 다섯입니다.": [
+"Both ends are open, so either E8 or J8 makes five.",
+"両端とも空いているので、E8とJ8のどちらに打っても五になります。",
+"两端都空着，下在E8或J8都能连成五子。"
+],
+"이번에는 세로줄입니다.": [
+"This time it is a vertical line.",
+"今度は縦の列です。",
+"这次是竖线。"
+],
+"가운데가 비어 있어도 채우면 다섯입니다. 줄 끝만 보면 이런 자리를 놓칩니다.": [
+"Filling a gap in the middle makes five too. If you only check the ends of a line, you will miss points like this.",
+"途中が空いていても、そこを埋めれば五です。列の端だけを見ていると、こういう点を見落とします。",
+"中间空着的点，补上也是五连。只盯着线的两端，就会漏掉这样的点。"
+],
+"대각선은 초보가 가장 많이 놓치는 줄입니다. 찾아보세요.": [
+"Beginners overlook diagonals more than any other line. Can you find it?",
+"斜めは、初心者がいちばん見落としやすい列です。探してみてください。",
+"斜线是初学者最容易漏看的。找找看。"
+],
+"F6, G7, H8, I9, J10이 한 줄입니다. 대각선은 글자와 숫자가 함께 하나씩 변합니다.": [
+"F6, G7, H8, I9 and J10 are all on one line. Along a diagonal, the letter and the number both change by one at each step.",
+"F6、G7、H8、I9、J10が一列です。斜めの列では、文字と数字が一つずつ一緒に変わります。",
+"F6、G7、H8、I9、J10在同一条线上。沿着斜线走，字母和数字会同时变化一格。"
+],
+"반대 방향 대각선입니다.": [
+"Now a diagonal running the other way.",
+"反対向きの斜めです。",
+"这次是另一个方向的斜线。"
+],
+"E11, F10, G9, H8, I7이 한 줄입니다. 돌을 하나 볼 때마다 네 방향을 모두 훑는 버릇을 들이세요.": [
+"E11, F10, G9, H8 and I7 are all on one line. Get into the habit of scanning all four directions every time you look at a stone.",
+"E11、F10、G9、H8、I7が一列です。石を見るたびに、四つの方向をすべて確かめる習慣をつけましょう。",
+"E11、F10、G9、H8、I7在同一条线上。每看到一颗棋子，都要养成把四个方向全部扫一遍的习惯。"
+],
+"같은 색 다섯을 먼저 이으면 이긴다": [
+"The first to connect five stones of one color wins",
+"同じ色の石を先に五つ並べた方が勝ち",
+"先把五颗同色棋子连成一线的一方获胜"
+],
+"가운데가 비어 있어도 채우면 다섯이다": [
+"Filling a gap in the middle also makes five",
+"途中が空いていても、埋めれば五になる",
+"中间空着，补上也是五连"
+],
+"대각선을 가장 많이 놓친다": [
+"Diagonals are the easiest lines to miss",
+"斜めがいちばん見落としやすい",
+"斜线最容易漏看"
+],
+"네 방향 훑는 눈 만들기": [
+"Training your eye in four directions",
+"四つの方向を見る目を養う",
+"练出扫视四个方向的眼力"
+],
+"오목 실력의 바탕은 빨리 보는 눈입니다. 상대가 돌을 놓으면 그 돌을 지나는 네 줄, 곧 가로, 세로, 두 대각선을 차례로 훑습니다. 처음에는 손가락으로 짚어 가며 보아도 좋습니다.": [
+"Good gomoku starts with a quick eye. Whenever your opponent places a stone, scan the four lines that pass through it: across, down and both diagonals. Feel free to trace them with your finger at first.",
+"五目並べの強さの土台は、すばやく見る目です。相手が石を置いたら、その石を通る四本の線、つまり横、縦、二本の斜めを順に確かめます。初めのうちは指でたどりながら見てもかまいません。",
+"下好五子棋，首先要看得快。对手落子后，沿着经过那颗棋子的四条线，也就是横线、竖线和两条斜线，依次看一遍。刚开始用手指比划着看也没关系。"
+],
+"줄마다 다섯 칸짜리 창을 하나 떠올려 보세요. 그 창 안에 같은 색 돌이 몇 개 있는지, 상대 돌이 끼어 있는지만 봅니다. 상대 돌이 하나라도 끼면 그 창은 다섯이 될 수 없습니다.": [
+"On each line, picture a window five points wide. Just ask how many stones of one color are inside it, and whether an enemy stone is in the way. If even one is, that window can never become a five.",
+"それぞれの線の上に、五マス分の枠を思い浮かべてください。その枠の中に同じ色の石がいくつあるか、相手の石が入っていないかだけを見ます。相手の石が一つでも入っていれば、その枠は五になりません。",
+"在每条线上，想象一个五格长的窗口。只看两件事：窗口里有几颗同色棋子，有没有夹着对方的棋子。只要夹着一颗，这个窗口就不可能连成五子。"
+],
+"흑의 F8, G8, I8은 다섯 칸 창 안에 셋이 들어 있습니다. K8의 백돌은 이 창 밖에 있어 상관이 없습니다.": [
+"Black's F8, G8 and I8 put three stones inside one five-point window. The white stone on K8 is outside that window, so it does not matter.",
+"黒のF8、G8、I8は、五マスの枠の中に三つ入っています。K8の白石はこの枠の外にあるので関係ありません。",
+"黑棋的F8、G8、I8，在五格窗口里占了三颗。K8的白子在窗口外面，所以没有影响。"
+],
+"이제 실전 장면에서 찾아봅니다. 돌이 많아도 방법은 같습니다. 먼저 다섯이 되는 자리입니다.": [
+"Now let's look at positions from real games. There are more stones, but the method is the same. First, find the points that make five.",
+"では実戦の場面で探してみましょう。石が増えても見方は同じです。まずは五になる点からです。",
+"现在到实战局面里找找看。棋子虽然多了，方法还是一样。先找能连成五子的点。"
+],
+"다섯": [
+"five",
+"五",
+"五连"
+],
+"새 돌이 놓이면 네 줄을 차례로 훑는다": [
+"When a new stone lands, scan its four lines in turn",
+"石が置かれたら、四本の線を順に見る",
+"对方落子后，依次扫视四条线"
+],
+"다섯 칸 창 안의 돌 수를 센다": [
+"Count the stones inside a five-point window",
+"五マスの枠の中にある石を数える",
+"数一数五格窗口里有几颗棋子"
+],
+"상대 돌이 끼면 그 창은 끝난 것이다": [
+"An enemy stone inside means that window is dead",
+"相手の石が入った枠は、もう五にならない",
+"夹了对方棋子的窗口，就没用了"
+],
+"4는 반드시 막아야 한다": [
+"A four must be stopped",
+"四は必ず止める",
+"四必须挡住"
+],
+"한 자리만 더 채우면 다섯이 되는 네 돌을 '4'라고 합니다. 상대가 4를 만들면 다음 수에 지므로 바로 그 자리를 막아야 합니다. 예외는 하나뿐입니다. 내가 지금 다섯을 만들 수 있으면 막지 않고 이깁니다.": [
+"Four stones that need just one more point to become five are called a \"four\". If your opponent makes one, you lose on the next move, so you must block that point right away. There is only one exception: if you can make five now, skip the block and win.",
+"あと一つで五になる四つの石を「四」といいます。相手が四を作ったら次の手で負けるので、すぐにその点を止めなければなりません。例外は一つだけです。自分が今すぐ五を作れるなら、止めずに勝てます。",
+"四颗棋子只差一颗就能连成五子，叫作“四”。对手做出四以后，你下一手就会输，所以必须马上挡住那个点。只有一种例外：如果你现在就能连成五子，那就不用挡，直接赢。"
+],
+"백 차례입니다. 흑의 4를 막으세요.": [
+"White to play. Stop Black's four.",
+"白番です。黒の四を止めてください。",
+"轮到白棋。请挡住黑棋的四。"
+],
+"왼쪽은 이미 백이 막고 있으니 남은 자리는 J8 하나입니다.": [
+"White already blocks the left side, so J8 is the only point left.",
+"左側はすでに白が止めているので、残りはJ8の一か所です。",
+"左边已经被白棋挡住，只剩J8这一个点。"
+],
+"떨어져 있는 4입니다. 어디가 비었나요?": [
+"This four has a gap in it. Where is the empty point?",
+"間が空いた四です。空いている点はどこでしょう？",
+"这是中间有空位的四。空在哪里？"
+],
+"돌 넷이 다섯 칸 안에 있으면 붙어 있지 않아도 4입니다. 이런 모양을 '띈 4'라고 합니다.": [
+"Four stones within five points still count as a four, even when they are not all touching. This shape is called a \"split four\".",
+"五マスの中に四つあれば、くっついていなくても四です。この形を「飛び四」といいます。",
+"五格之内有四颗棋子，即使没有全部连在一起，也是四。这种棋形叫作“跳四”。"
+],
+"흑 차례입니다. 백이 4를 만들었습니다. 그런데 먼저 볼 것이 있습니다.": [
+"Black to play. White has just made a four, but there is something you should check first.",
+"黒番です。白が四を作りました。でも、その前に見るべきものがあります。",
+"轮到黑棋。白棋做出了四，不过先别急，有件事要先看。"
+],
+"내 다섯이 먼저입니다. 막기 전에 '내가 지금 이길 수 있나?'부터 확인하세요.": [
+"Your own five comes first. Before you block, always ask, \"Can I win right now?\"",
+"自分の五が先です。止める前に必ず「今すぐ勝てないか」を確かめてください。",
+"自己的五连优先。挡之前一定先问一句：“我现在能不能赢？”"
+],
+"실전 장면입니다. 상대의 4를 찾아 막으세요. 띈 4와 대각선이 섞여 있습니다.": [
+"These positions come from real games. Find your opponent's four and block it. Watch out for split fours and diagonals.",
+"実戦の場面です。相手の四を見つけて止めてください。飛び四や斜めの四も出てきます。",
+"下面是实战局面。找出对手的四并挡住，其中有跳四，也有斜线。"
+],
+"4는 바로 막는다": [
+"Block a four at once",
+"四はすぐに止める",
+"对方的四要马上挡"
+],
+"막기 전에 내 다섯이 있는지 먼저 본다": [
+"Before blocking, check whether you can make five",
+"止める前に、自分の五がないかを見る",
+"挡之前，先看自己能不能连成五子"
+],
+"띈 4는 가운데를 막는다": [
+"Block a split four in the gap",
+"飛び四は間を止める",
+"跳四要挡在中间的空位"
+],
+"열린 4는 막을 수 없다": [
+"An open four cannot be stopped",
+"棒四は止められない",
+"活四是挡不住的"
+],
+"양쪽 끝이 모두 빈 4를 '열린 4'라고 합니다. 다섯이 되는 자리가 두 군데라서 한쪽을 막아도 반대쪽이 남습니다. 오목의 공격은 결국 이 모양이나 이와 같은 힘을 가진 모양을 만드는 일입니다.": [
+"A four with both ends empty is called an \"open four\". Two different points complete the five, so blocking one still leaves the other. In the end, every attack in gomoku aims for this shape, or for one that is just as strong.",
+"両端がどちらも空いている四を「棒四」といいます。五になる点が二つあるので、片方を止めても反対側が残ります。五目並べの攻めは、結局のところ、この形か、これと同じ力のある形を作ることが目標です。",
+"两端都空着的四叫作“活四”。它有两个能连成五子的点，挡住一头，还剩另一头。五子棋的进攻，说到底就是要做出这个棋形，或者威力相当的棋形。"
+],
+"백이 F8을 막으면 흑은 K8, 백이 K8을 막으면 흑은 F8입니다. 어느 쪽이든 흑이 이깁니다.": [
+"If White blocks F8, Black plays K8. If White blocks K8, Black plays F8. Black wins either way.",
+"白がF8を止めれば黒はK8、白がK8を止めれば黒はF8です。どちらでも黒の勝ちです。",
+"白棋挡F8，黑棋就下K8；白棋挡K8，黑棋就下F8。无论怎么挡，都是黑棋赢。"
+],
+"흑 차례입니다. 열린 4를 만드세요.": [
+"Black to play. Make an open four.",
+"黒番です。棒四を作ってください。",
+"轮到黑棋。请做出活四。"
+],
+"세 돌의 양쪽에 붙여 두면 열린 4입니다. 둔 뒤에 양 끝이 비었는지 꼭 확인하세요.": [
+"Extend the three stones on either side and you have an open four. After you play, always check that both ends are really empty.",
+"三つの石のどちらかの端に続けて打てば棒四です。打ったあと、両端が空いているかを必ず確かめましょう。",
+"在三颗棋子的任意一端接着下，就是活四。下完以后，一定要确认两端都是空的。"
+],
+"흑의 세 돌 H8, I9, J10 가운데 아래쪽 F6에 백돌이 있습니다. 열린 4가 되는 쪽은 어디일까요?": [
+"Black has three stones on H8, I9 and J10, and there is a white stone at the lower end on F6. Which side gives an open four?",
+"黒の三つの石H8、I9、J10のうち、下の端のF6に白石があります。棒四になるのはどちら側でしょう？",
+"黑棋有三颗棋子H8、I9、J10，下方一端的F6有一颗白子。下在哪一边能做成活四？"
+],
+"G7에 두면 F6이 막혀 있어 한쪽만 빈 4입니다. K11에 두면 G7과 L12가 모두 비어 열린 4가 됩니다.": [
+"At G7, the four is blocked by F6 and has only one open end. At K11, both G7 and L12 are empty, so you get an open four.",
+"G7に打つと、F6が塞がっているので片側しか空いていない四になります。K11に打てば、G7とL12がどちらも空いていて棒四です。",
+"下在G7，因为F6被堵住，只是一端空着的四。下在K11，G7和L12都空着，就是活四。"
+],
+"G7에 둔다": [
+"Play G7",
+"G7に打つ",
+"下在G7"
+],
+"K11에 둔다": [
+"Play K11",
+"K11に打つ",
+"下在K11"
+],
+"어느 쪽이든 같다": [
+"Either side is the same",
+"どちらでも同じ",
+"两边都一样"
+],
+"실전 장면에서 연습합니다. 막을 수 없는 4를 만드세요.": [
+"Practice with positions from real games. Make a four that cannot be stopped.",
+"実戦の場面で練習しましょう。止められない四を作ってください。",
+"用实战局面练一练。请做出挡不住的四。"
+],
+"양쪽이 빈 4는 막을 수 없다": [
+"A four open at both ends cannot be stopped",
+"両端が空いた四は止められない",
+"两端都空的四，挡不住"
+],
+"끝에서 한 칸 더 떨어진 상대 돌까지 확인한다": [
+"Look one point past each end for enemy stones",
+"端の一つ先に相手の石がないかまで確かめる",
+"还要看两端再往外一格有没有对方的棋子"
+],
+"공격의 목표는 막을 수 없는 4다": [
+"Every attack aims for a four that cannot be stopped",
+"攻めの目標は、止められない四",
+"进攻的目标，就是挡不住的四"
+],
+"열린 3을 알아보기": [
+"Recognizing an open three",
+"三を見分ける",
+"认识活三"
+],
+"다음 수에 열린 4가 될 수 있는 세 돌을 '열린 3'이라고 합니다. 지금 당장 다섯이 되지는 않지만, 그냥 두면 막을 수 없는 열린 4가 됩니다.": [
+"Three stones that can become an open four on the next move are called an \"open three\". It does not win by itself, but if it is ignored, it turns into an open four that cannot be stopped.",
+"次の手で棒四にできる三つの石を「三」といいます。すぐに五になるわけではありませんが、放っておくと止められない棒四になります。",
+"下一手就能变成活四的三颗棋子，叫作“活三”。它不会马上赢，但如果不管，就会变成挡不住的活四。"
+],
+"한 칸이 비어 있어도 열린 3입니다. 빈자리를 채우면 열린 4가 되기 때문입니다. 이것을 '띈 3'이라고 하고, 실전에서 가장 많이 놓칩니다.": [
+"Three stones with one gap can also be an open three, because filling the gap makes an open four. This is called a \"split three\", and it is the shape people miss most in real games.",
+"間が一つ空いていても三です。空いた点を埋めれば棒四になるからです。これを「飛び三」といい、実戦でいちばん見落としやすい形です。",
+"中间空一格也可以是活三，因为补上空位就成了活四。这种棋形叫作“跳三”，是实战中最容易漏看的。"
+],
+"흑 차례입니다. 띈 3을 열린 4로 키우세요.": [
+"Black to play. Turn the split three into an open four.",
+"黒番です。飛び三を棒四にしてください。",
+"轮到黑棋。请把跳三变成活四。"
+],
+"띈 3이 열린 4가 되는 자리는 가운데 한 곳뿐입니다.": [
+"Only the gap in the middle turns a split three into an open four.",
+"飛び三が棒四になるのは、間の一か所だけです。",
+"能让跳三变成活四的，只有中间那一个点。"
+],
+"한쪽 끝이 막히면 '막힌 3'입니다. 다음에 두어도 한쪽만 빈 4라서 상대가 막을 수 있습니다. 당장 급하지는 않지만, 나중에 4를 만드는 재료가 되므로 기억해 둡니다.": [
+"When one end is blocked, it is a \"closed three\". Your next move would only make a four with one open end, which can be stopped. It is not urgent, but keep it in mind, because it is material for a four later on.",
+"片方の端が止められている三つの石は「剣先」といいます。次に打っても片側しか空いていない四なので、相手に止められます。急ぐ必要はありませんが、あとで四を作る材料になるので覚えておきましょう。",
+"一端被堵住的三叫作“眠三”。再下一手，也只是一端空着的四，对手挡得住。它不算紧急，不过以后可以用来做四，所以要记在心里。"
+],
+"G8, H8, I8의 왼쪽 F8에 백돌이 붙어 있습니다. 흑의 세 돌은 무엇일까요?": [
+"A white stone on F8 sits right next to G8, H8 and I8. What do Black's three stones make?",
+"G8、H8、I8の左隣のF8に白石があります。黒の三つの石は何でしょう？",
+"G8、H8、I8的左边，F8有一颗白子紧挨着。黑棋这三颗棋子是什么棋形？"
+],
+"F8이 막혀 있어 J8에 두어도 한쪽만 빈 4입니다.": [
+"F8 is blocked, so even J8 only makes a four with one open end.",
+"F8が塞がっているので、J8に打っても片側しか空いていない四になります。",
+"F8被堵住了，下在J8也只是一端空着的四。"
+],
+"열린 3이다": [
+"An open three",
+"三",
+"活三"
+],
+"막힌 3이다": [
+"A closed three",
+"剣先",
+"眠三"
+],
+"흑의 돌 가운데 대각선 3이 숨어 있습니다. 열린 4를 만드세요.": [
+"There is a diagonal three hidden among Black's stones. Make an open four.",
+"黒の石の中に、斜めの三が隠れています。棒四を作ってください。",
+"黑棋的棋子里藏着一个斜线上的三。请做出活四。"
+],
+"F10, G9, H8이 한 대각선입니다. I7에 두면 E11과 J6이 모두 비어 열린 4가 됩니다. 반대쪽 E11에 두면 D12의 백돌에 막혀 한쪽만 빈 4입니다.": [
+"F10, G9 and H8 are on one diagonal. If you play I7, both E11 and J6 are empty, so it is an open four. On the other side, E11 runs into the white stone on D12 and has only one open end.",
+"F10、G9、H8が同じ斜めの線上にあります。I7に打てば、E11とJ6がどちらも空いていて棒四です。反対側のE11に打つと、D12の白石があるため片側しか空いていない四になります。",
+"F10、G9、H8在同一条斜线上。下在I7，E11和J6都空着，就是活四。如果下在另一头的E11，会被D12的白子堵住，只是一端空着的四。"
+],
+"다음에 열린 4가 될 수 있으면 열린 3이다": [
+"It is an open three if it can become an open four next move",
+"次に棒四にできるなら三",
+"下一手能变成活四的，就是活三"
+],
+"띈 3은 가운데가 급소다": [
+"The gap is the key point of a split three",
+"飛び三は間が急所",
+"跳三的要害在中间"
+],
+"막힌 3은 4의 재료다": [
+"A closed three is material for a four",
+"剣先は四の材料になる",
+"眠三是做四的材料"
+],
+"열린 3을 막는 세 자리": [
+"Three ways to stop an open three",
+"三を止める三つの点",
+"挡活三的三个点"
+],
+"열린 3은 바로 막아야 합니다. 붙어 있는 3은 양쪽 끝, 띈 3은 양쪽 끝과 가운데가 막는 자리입니다. 어디를 막느냐에 따라 뒤가 크게 달라집니다.": [
+"An open three has to be stopped right away. Block a solid three at either end, and a split three at either end or in the gap. Which one you choose makes a big difference later.",
+"三はすぐに止めなければなりません。くっついた三は両端、飛び三は両端と間が止める点です。どこを止めるかで、その後の展開が大きく変わります。",
+"活三必须马上挡。连着的三挡两端，跳三挡两端或中间。挡在哪里，会让后面的局面大不一样。"
+],
+"붙어 있는 열린 3입니다. 백으로 막으세요.": [
+"A solid open three. Play White and stop it.",
+"くっついた三です。白で止めてください。",
+"这是连着的活三。请执白挡住。"
+],
+"붙은 3의 바로 옆 두 자리가 기본입니다. 한 칸 떨어져 막으면 반대쪽으로 열린 4가 됩니다.": [
+"The two points right next to the stones are the standard blocks. If you leave a gap, Black can make an open four on the other side.",
+"三のすぐ隣の二か所が基本です。一つ離れて止めると、反対側で棒四を作られます。",
+"紧挨着三颗棋子的两个点是最基本的挡法。如果隔开一格去挡，对方会在另一头做出活四。"
+],
+"띈 3입니다. 막을 수 있는 자리를 하나 고르세요.": [
+"A split three. Pick any point that stops it.",
+"飛び三です。止められる点を一つ選んでください。",
+"这是跳三。请选一个能挡住它的点。"
+],
+"띈 3은 막는 자리가 세 곳입니다. 가운데를 막으면 상대 돌이 갈라지고, 끝을 막으면 내 돌이 바깥으로 이어집니다.": [
+"A split three can be stopped in three places. Blocking the gap separates the enemy stones, while blocking an end lets your own stone reach outward.",
+"飛び三を止める点は三か所あります。間を止めれば相手の石が分断され、端を止めれば自分の石が外へ伸びていきます。",
+"跳三有三个点可以挡。挡中间，能把对方的棋子隔开；挡两端，自己的棋子可以向外发展。"
+],
+"막을 곳이 둘 이상이면 어느 쪽을 먼저 생각할까요?": [
+"When you can block in more than one place, which side should you consider first?",
+"止める点が二つ以上あるとき、どちら側から考えればよいでしょう？",
+"能挡的点不止一个时，应该先考虑哪一边？"
+],
+"상대가 뻗어 나가고 싶은 쪽, 곧 상대 돌이 많은 쪽을 막아야 다음 공격이 함께 끊깁니다. 막으면서 내 돌도 이어지면 더 좋습니다.": [
+"Block the side your opponent wants to grow into, where they have more stones. That cuts off the next attack as well. It is even better if the block connects your own stones.",
+"相手が伸びたい側、つまり相手の石が多い側を止めれば、次の攻めも一緒に断てます。止めながら自分の石がつながれば、なお良い手です。",
+"要挡对手想发展的方向，也就是对方棋子多的那一边，这样能连同下一步进攻一起切断。如果挡的同时还能连上自己的棋子，那就更好了。"
+],
+"상대 돌이 더 많이 모인 쪽": [
+"The side with more enemy stones",
+"相手の石が多く集まっている側",
+"对方棋子更多的一边"
+],
+"상대 돌이 없는 쪽": [
+"The side with no enemy stones",
+"相手の石がない側",
+"没有对方棋子的一边"
+],
+"아무 쪽이나": [
+"It makes no difference",
+"どちらでもよい",
+"哪边都行"
+],
+"실전에서 나온 장면으로 연습합니다. 막은 뒤에도 지지 않는 자리여야 정답입니다.": [
+"Practice with positions from real games. A move only counts as correct if you are not losing after the block.",
+"実戦に現れた場面で練習しましょう。止めたあとも負けにならない点だけが正解です。",
+"用实战局面练一练。挡完以后也不会输的点，才算正确。"
+],
+"붙은 3은 바로 옆 두 곳을 막는다": [
+"Block a solid three right next to it",
+"くっついた三は、すぐ隣の二か所で止める",
+"连着的三，挡在紧挨着的两个点"
+],
+"띈 3은 세 곳 가운데 고른다": [
+"Choose among three points against a split three",
+"飛び三は、三か所の中から選ぶ",
+"跳三要从三个点里选"
+],
+"상대 돌이 많은 쪽을 먼저 생각한다": [
+"Think first about the side with more enemy stones",
+"相手の石が多い側から考える",
+"先考虑对方棋子多的一边"
+],
+"무엇이 더 급한가": [
+"What comes first?",
+"どれがいちばん急ぐか",
+"哪个更急"
+],
+"수를 고를 때는 항상 같은 차례로 확인합니다. 이 차례만 지켜도 한순간에 지는 일이 크게 줄어듭니다.": [
+"Check the same things in the same order before every move. That habit alone will save you from most sudden losses.",
+"手を選ぶときは、いつも同じ順番で確かめます。この順番を守るだけで、あっという間に負けることがぐんと減ります。",
+"选择落点时，每次都按同样的顺序检查。只要坚持这个顺序，就能避免很多突然的失败。"
+],
+"첫째, 내가 지금 다섯을 만들 수 있나. 둘째, 상대가 다음 수에 다섯을 만들 수 있나. 셋째, 내가 4로 몰아 이길 수 있나. 넷째, 상대에게 열린 3이나 두 겹 위협이 있나. 다섯째, 그다음이 모양과 전개입니다.": [
+"First, can I make five now? Second, can my opponent make five next move? Third, can I win with a string of fours? Fourth, does my opponent have an open three or a double threat? Only then, fifth, think about shape and development.",
+"一、今すぐ自分が五を作れるか。二、相手が次に五を作れるか。三、四を続けて勝てるか。四、相手に三や二重の狙いがあるか。五、形や展開を考えるのはそのあとです。",
+"第一，我现在能不能连成五子？第二，对手下一手能不能连成五子？第三，我能不能连续冲四取胜？第四，对手有没有活三或双重威胁？第五，最后才考虑棋形和布局。"
+],
+"백에게 열린 3이 있고 흑에게 막힌 3이 있습니다. 흑이 가장 먼저 생각할 것은?": [
+"White has an open three and Black has a closed three. What should Black consider first?",
+"白には三があり、黒には剣先があります。黒がまず考えるべきことは？",
+"白棋有活三，黑棋有眠三。黑棋首先应该考虑什么？"
+],
+"4는 열린 3보다 빠릅니다. 4로 끝까지 몰아 이길 수 있으면 막을 필요가 없습니다. 그런 길이 없을 때 막습니다. 내 열린 3은 상대의 열린 3보다 늦습니다.": [
+"A four is faster than an open three. If you can win with fours all the way, there is no need to block. If you cannot, then you block. Your own open three is slower than one your opponent already has.",
+"四は三より速い手です。四を続けて最後まで勝てるなら、止める必要はありません。その手順がないときに止めます。自分がこれから作る三は、すでにある相手の三より遅いのです。",
+"四比活三快。如果能一路冲四赢到底，就不用挡；没有这样的走法时，再去挡。自己现在才做的活三，比对手已经有的活三慢。"
+],
+"백의 열린 3을 막는다": [
+"Block White's open three",
+"白の三を止める",
+"挡住白棋的活三"
+],
+"내 열린 3을 만든다": [
+"Make my own open three",
+"自分の三を作る",
+"做自己的活三"
+],
+"내 막힌 3으로 4를 만들며 이길 길을 찾는다": [
+"Use my closed three to make a four and look for a win",
+"剣先から四を作って勝つ手順を探す",
+"用自己的眠三冲四，寻找取胜的走法"
+],
+"바로 그 장면입니다. 흑으로 이겨 보세요.": [
+"Here is that very position. Win it as Black.",
+"まさにその場面です。黒で勝ってください。",
+"就是刚才那个局面。请执黑取胜。"
+],
+"4와 열린 3을 한꺼번에 만들면 백은 열린 3을 키울 틈이 없습니다.": [
+"When you make a four and an open three together, White has no time to extend their own open three.",
+"四と三を同時に作れば、白には自分の三を棒四にする余裕がありません。",
+"同时做出四和活三，白棋就没有时间发展自己的活三了。"
+],
+"이번에는 흑에게 4가 없습니다. 급한 곳을 두세요.": [
+"This time Black has no four. Play the urgent point.",
+"今度は黒に四がありません。急ぐ点に打ってください。",
+"这次黑棋没有四。请下在最急的点上。"
+],
+"당장 이길 길이 보이지 않으면 상대의 열린 3부터 막습니다.": [
+"When you see no immediate win, stop your opponent's open three first.",
+"すぐに勝つ手順が見えなければ、相手の三から止めます。",
+"一时看不到取胜的走法，就先挡对手的活三。"
+],
+"내 다섯, 상대의 다섯, 내 연속 4 순서로 본다": [
+"Check my five, their five, then my string of fours",
+"自分の五、相手の五、自分の四追いの順に見る",
+"依次看：我的五连、对方的五连、我的连续冲四"
+],
+"그다음이 상대의 열린 3이다": [
+"Next comes the opponent's open three",
+"その次が相手の三",
+"接下来才是对方的活三"
+],
+"4는 열린 3보다 빠르다": [
+"A four is faster than an open three",
+"四は三より速い",
+"四比活三快"
+],
+"1부 시험": [
+"Part 1 exam",
+"第1部 テスト",
+"第1部分 测验"
+],
+"2부 이기는 모양": [
+"Part 2: Winning shapes",
+"第2部 勝つ形",
+"第2部分 取胜的棋形"
+],
+"한 수로 위협 두 개를 만듭니다": [
+"Make two threats with a single move",
+"一手で二つの狙いを作ります",
+"一手棋，同时制造两个威胁"
+],
+"사삼: 가장 중요한 무기": [
+"Four-three: your most important weapon",
+"四三：いちばん大切な武器",
+"四三：最重要的武器"
+],
+"상대는 한 번에 한 곳만 막습니다. 그래서 한 수로 위협을 두 개 만들면 이깁니다. 그 가운데 으뜸이 4와 열린 3을 함께 만드는 '사삼'입니다.": [
+"Your opponent can only block one place at a time, so a single move that makes two threats wins. The best of these is the \"four-three\", which makes a four and an open three together.",
+"相手が一度に止められるのは一か所だけです。だから、一手で二つの狙いを作れば勝てます。その代表が、四と三を同時に作る「四三（しさん）」です。",
+"对手一次只能挡一个地方，所以一手棋制造两个威胁就能赢。其中最有代表性的，是同时做出四和活三的“四三”。"
+],
+"I8에 두면 가로로 4, 세로로 열린 3입니다. 백은 4를 막아야 하고, 그사이 흑은 열린 4를 만듭니다. 돌에 적힌 숫자가 두는 차례입니다.": [
+"I8 makes a four across and an open three down. White has to block the four, and meanwhile Black gets an open four. The numbers on the stones show the order of moves.",
+"I8に打つと、横が四、縦が三になります。白は四を止めるしかなく、その間に黒は棒四を作ります。石の数字は打つ順番です。",
+"下在I8，横向是四，纵向是活三。白棋只能挡四，黑棋趁机做出活四。棋子上的数字是落子顺序。"
+],
+"흑의 사삼 자리를 찾으세요.": [
+"Find Black's four-three.",
+"黒の四三の点を見つけてください。",
+"找出黑棋的四三点。"
+],
+"대각선 막힌 3과 세로 두 돌이 만나는 곳입니다.": [
+"It is where the closed diagonal three meets the two vertical stones.",
+"斜めの剣先と、縦の二つの石が交わる点です。",
+"就在斜线上的眠三和竖线上两颗棋子的交点。"
+],
+"사삼은 규칙과 관계없이 강합니다. 렌주룰에서는 흑이 쌍삼과 사사를 둘 수 없으므로 흑이 이기는 길은 거의 사삼입니다.": [
+"The four-three is powerful under any rules. In renju, Black may not play a double-three or a double-four, so Black nearly always wins with a four-three.",
+"四三はどのルールでも強力です。連珠では黒が三々と四々を打てないため、黒の勝ち方はほとんどが四三になります。",
+"无论什么规则，四三都很强。在连珠规则中，黑棋不能下双三和双四，所以黑棋取胜几乎都靠四三。"
+],
+"상대가 4를 막는 돌이 내 열린 3까지 막으면 사삼이 깨집니다. 사삼을 두기 전에 '막는 자리가 내 3의 줄 위에 있나'를 꼭 확인하세요. 막는 돌로 상대에게 4가 생기는지도 봅니다.": [
+"A four-three fails if the stone that blocks your four also blocks your open three. Before you play one, check whether the blocking point lies on the line of your three. Check, too, whether that stone gives your opponent a four.",
+"四を止める相手の石が、自分の三まで止めてしまうと、四三は崩れます。四三を打つ前に、止められる点が自分の三の線上にないかを必ず確かめましょう。止めた石で相手に四ができないかも見ておきます。",
+"如果对方挡四的那颗棋子，同时也挡住了你的活三，四三就不成立了。下四三之前，一定要确认挡点是不是在你那个三的线上，还要看那颗棋子会不会让对手形成四。"
+],
+"사삼": [
+"four-three",
+"四三",
+"四三"
+],
+"4와 열린 3을 한꺼번에 만든다": [
+"Make a four and an open three at the same time",
+"四と三を同時に作る",
+"同时做出四和活三"
+],
+"렌주룰 흑의 주무기다": [
+"It is Black's main weapon in renju",
+"連珠の黒の主力となる武器",
+"连珠规则下黑棋的主要武器"
+],
+"막는 돌이 내 3을 끊는지 확인한다": [
+"Check whether the block also cuts your three",
+"止める石が自分の三を断たないかを確かめる",
+"确认对方挡的棋子会不会切断自己的三"
+],
+"숨은 사삼: 띈 모양을 보라": [
+"Hidden four-threes: look for split shapes",
+"隠れた四三：飛んだ形を見る",
+"隐藏的四三：注意跳的棋形"
+],
+"실전의 사삼은 붙은 돌에서만 나오지 않습니다. 4도 띈 4, 3도 띈 3일 때가 더 많습니다. 상대가 놓치는 것도, 내가 놓치는 것도 이런 모양입니다.": [
+"In real games, four-threes do not only come from solid lines. More often the four is a split four, or the three is a split three. These are the ones that both you and your opponent will miss.",
+"実戦の四三は、くっついた石からだけできるわけではありません。四が飛び四だったり、三が飛び三だったりすることの方が多いのです。相手が見落とすのも、自分が見落とすのも、こういう形です。",
+"实战中的四三，不一定都来自连着的棋子。更多时候，四是跳四，三是跳三。对手容易漏看的是这种棋形，自己容易漏看的也是。"
+],
+"가로는 F8, G8, H8, I8로 4가 되고, 세로는 H8, H10, H11로 띈 3이 됩니다. 띈 3도 열린 3이므로 사삼입니다.": [
+"Across, F8, G8, H8 and I8 make a four. Down, H8, H10 and H11 make a split three. A split three is still an open three, so this is a four-three.",
+"横はF8、G8、H8、I8で四になり、縦はH8、H10、H11で飛び三になります。飛び三も三なので、これは四三です。",
+"横向的F8、G8、H8、I8构成四，纵向的H8、H10、H11构成跳三。跳三也是活三，所以这是四三。"
+],
+"요령은 빈칸을 먼저 보는 것입니다. 돌을 보지 말고 '여기 두면 네 줄이 어떻게 되나'를 빈칸마다 묻습니다. 내 막힌 3의 줄 위에 있는 빈칸은 두세 개뿐이라 금방 확인할 수 있습니다.": [
+"The trick is to look at the empty points first. Instead of staring at the stones, ask of each empty point, \"What would my four lines look like if I played here?\" There are only two or three empty points on the line of your closed three, so this takes no time.",
+"コツは、空いている点から見ることです。石を見つめるのではなく、空いた点ごとに「ここに打ったら四本の線はどうなるか」と考えます。剣先の線上にある空いた点は二つか三つなので、すぐに確かめられます。",
+"诀窍是先看空点。不要盯着棋子，而是对每个空点问一句：“下在这里，四条线会变成什么样？”眠三那条线上的空点只有两三个，很快就能看完。"
+],
+"띈 4와 띈 3으로도 사삼이 된다": [
+"Split fours and split threes make four-threes too",
+"飛び四や飛び三でも四三になる",
+"跳四和跳三也能组成四三"
+],
+"돌이 아니라 빈칸을 보고 묻는다": [
+"Look at the empty points, not the stones",
+"石ではなく、空いた点を見て考える",
+"不看棋子，看空点"
+],
+"막힌 3의 빈칸은 두세 개뿐이다": [
+"A closed three has only two or three empty points",
+"剣先の空いた点は二つか三つだけ",
+"眠三的空点只有两三个"
+],
+"깨지는 사삼": [
+"When a four-three fails",
+"崩れる四三",
+"失效的四三"
+],
+"사삼을 두었는데도 이기지 못하는 때가 있습니다. 상대가 4를 막은 돌이 상대의 4가 되거나, 내 3의 줄까지 막을 때입니다.": [
+"Sometimes a four-three does not win. It happens when the stone that blocks your four gives your opponent a four, or when it also blocks the line of your three.",
+"四三を打っても勝てないことがあります。四を止めた石が相手の四になったり、自分の三の線まで止めてしまったりするときです。",
+"有时下了四三也赢不了。原因是对方挡四的棋子自己形成了四，或者同时挡住了你那个三的线。"
+],
+"흑이 I8에 사삼을 두면 어떻게 될까요? 백의 J5, J6, J7을 보세요.": [
+"What happens if Black plays the four-three at I8? Look at White's J5, J6 and J7.",
+"黒がI8に四三を打つと、どうなるでしょう？白のJ5、J6、J7を見てください。",
+"黑棋在I8下四三，会怎么样？注意看白棋的J5、J6、J7。"
+],
+"백은 J8로 막으면서 J5부터 J8까지 열린 4를 만듭니다. 흑이 오히려 집니다. 사삼을 두기 전에 '막는 돌이 상대에게 무엇을 주나'를 꼭 보세요.": [
+"White blocks at J8 and makes an open four from J5 to J8. Now Black is the one who loses. Before you play a four-three, always ask what the block gives your opponent.",
+"白はJ8で止めながら、J5からJ8までの棒四を作ります。逆に黒の負けです。四三を打つ前に、止めた石が相手に何をもたらすかを必ず見ましょう。",
+"白棋下J8，一边挡住，一边做出从J5到J8的活四，结果反而是黑棋输。下四三之前，一定要看清挡的那颗棋子会给对手带来什么。"
+],
+"흑이 그대로 이긴다": [
+"Black simply wins",
+"黒がそのまま勝つ",
+"黑棋照样赢"
+],
+"백이 J8에 막으면서 4를 만든다": [
+"White blocks at J8 and makes a four",
+"白がJ8で止めながら四を作る",
+"白棋在J8挡住，同时形成四"
+],
+"백은 막을 수 없다": [
+"White cannot stop it",
+"白は止められない",
+"白棋挡不住"
+],
+"그래서 4를 두는 쪽을 바꿉니다. 백의 3까지 함께 막는 4를 두세요.": [
+"So make the four on the other side. Play the four that also stops White's three.",
+"そこで、四を作る側を変えます。白の三まで一緒に止める四を打ってください。",
+"所以要换一边冲四。请下出能同时挡住白棋那个三的四。"
+],
+"J8에 두면 F8, G8, H8, J8로 4이고, 백의 세로 3도 막습니다. 같은 4라도 두는 쪽에 따라 결과가 반대가 됩니다.": [
+"J8 makes a four with F8, G8 and H8, and it blocks White's vertical three as well. The same four can lead to opposite results depending on which side you play it.",
+"J8に打てば、F8、G8、H8、J8で四になり、白の縦の三も止まります。同じ四でも、どちら側に打つかで結果が正反対になります。",
+"下在J8，F8、G8、H8、J8构成四，同时也挡住了白棋竖线上的三。同样是冲四，下在哪一边，结果可能完全相反。"
+],
+"막는 돌이 상대의 4가 되면 깨진다": [
+"It fails if the block becomes the opponent's four",
+"止めた石が相手の四になると崩れる",
+"挡的棋子变成对方的四，四三就失效"
+],
+"막는 돌이 내 3의 줄에 놓여도 깨진다": [
+"It fails if the block lands on the line of your three",
+"止めた石が自分の三の線に乗っても崩れる",
+"挡的棋子落在自己三的线上，四三也会失效"
+],
+"4를 두는 쪽을 바꾸어 본다": [
+"Try making the four on the other side",
+"四を作る側を変えてみる",
+"试着换一边冲四"
+],
+"쌍삼: 열린 3 두 개": [
+"Double-three: two open threes",
+"三々：三を二つ",
+"双三：两个活三"
+],
+"열린 3 두 개를 한꺼번에 만드는 수입니다. 하나를 막아도 다른 하나가 열린 4가 됩니다. 자유룰에서는 누구나, 렌주룰에서는 백만 쓸 수 있습니다.": [
+"This move makes two open threes at once. Block one, and the other becomes an open four. In freestyle, both players can use it. In renju, only White can.",
+"三を同時に二つ作る手です。一つを止められても、もう一つが棒四になります。自由ルールではどちらも使えますが、連珠で使えるのは白だけです。",
+"一手棋同时做出两个活三。挡住一个，另一个就会变成活四。在自由规则里双方都能用，在连珠规则里只有白棋能用。"
+],
+"백이 세로를 막으면 가로가, 가로를 막으면 세로가 열린 4로 자랍니다.": [
+"If White blocks down, the row across becomes an open four. If White blocks across, the column does.",
+"白が縦を止めれば横が、横を止めれば縦が棒四に育ちます。",
+"白棋挡住竖线，横线就变成活四；挡住横线，竖线就变成活四。"
+],
+"흑의 쌍삼 자리를 찾으세요.": [
+"Find Black's double-three.",
+"黒の三々の点を見つけてください。",
+"找出黑棋的双三点。"
+],
+"대각선 G11, H10과 가로 K8, L8이 J8에서 만납니다.": [
+"The diagonal G11, H10 and the row K8, L8 meet at J8.",
+"斜めのG11、H10と、横のK8、L8がJ8で交わります。",
+"斜线上的G11、H10和横线上的K8、L8在J8相交。"
+],
+"쌍삼은 사삼보다 느립니다. 열린 3은 상대가 4로 되받을 수 있기 때문입니다. 상대에게 막힌 3이 있으면 4를 두며 내 3을 막아 버리기도 합니다. 쌍삼을 두기 전에는 상대의 4를 모두 세어 보세요.": [
+"A double-three is slower than a four-three, because your opponent can answer an open three with a four. If they have a closed three, they may even play a four that blocks one of your threes. Count all of your opponent's fours before you play a double-three.",
+"三々は四三より遅い手です。相手が四で切り返せるからです。相手に剣先があると、四を打ちながらこちらの三を止めてくることもあります。三々を打つ前に、相手の四をすべて数えておきましょう。",
+"双三比四三慢，因为对手可以用冲四来反击。如果对手有眠三，还可能一边冲四，一边挡住你的三。下双三之前，先把对手所有的四数清楚。"
+],
+"열린 3 두 개는 하나만 막을 수 있다": [
+"Only one of two open threes can be blocked",
+"三が二つあれば、止められるのは片方だけ",
+"两个活三，对方只能挡住一个"
+],
+"상대의 4가 있으면 위험하다": [
+"It is risky if your opponent has a four",
+"相手に四があると危ない",
+"对方有四的时候很危险"
+],
+"렌주룰 흑은 둘 수 없다": [
+"Black may not play it in renju",
+"連珠の黒は打てない",
+"连珠规则下黑棋不能下"
+],
+"사사: 막을 곳이 둘": [
+"Double-four: two points to block",
+"四々：止める点が二つ",
+"双四：两个点都要挡"
+],
+"한 수로 4를 두 개 만들면 상대는 하나밖에 막지 못합니다. 바로 다음 수에 다섯이 되므로 가장 빠른 승리입니다.": [
+"When one move makes two fours, your opponent can only block one of them. You make five on your very next move, so this is the fastest way to win.",
+"一手で四を二つ作れば、相手は一つしか止められません。次の手ですぐ五になるので、いちばん速い勝ち方です。",
+"一手棋做出两个四，对手只能挡住其中一个。下一手就能连成五子，所以这是最快的取胜方法。"
+],
+"가로의 4를 막으면 세로에서, 세로를 막으면 가로에서 다섯이 됩니다. 사삼보다도 한 박자 빠릅니다.": [
+"Block the four across and Black makes five going down. Block down and Black makes five going across. It is one move faster than a four-three.",
+"横の四を止めれば縦で、縦を止めれば横で五になります。四三よりもさらに一手速い手です。",
+"挡住横线的四，竖线就连成五子；挡住竖线，横线就连成五子。它比四三还要快一步。"
+],
+"사사는 한 줄에서도 나옵니다. D8, F8, H8, J8이 띄엄띄엄 놓인 모양에서 가운데 G8을 채우면 E8과 I8 두 곳이 다섯 자리가 됩니다.": [
+"A double-four can even appear on a single line. With stones spread out on D8, F8, H8 and J8, filling G8 in the middle gives you two points for five, E8 and I8.",
+"四々は一本の線の上でもできます。D8、F8、H8、J8と飛び飛びに並んだ形で真ん中のG8を埋めると、E8とI8の二か所が五になる点になります。",
+"双四也可能出现在一条线上。D8、F8、H8、J8隔开排列，补上中间的G8，E8和I8就都成了能连成五子的点。"
+],
+"한 줄 사사를 만드세요.": [
+"Make a double-four on one line.",
+"一本の線で四々を作ってください。",
+"在一条线上做出双四。"
+],
+"E8에 두면 D부터 H까지, I8에 두면 F부터 J까지 다섯입니다.": [
+"E8 makes five from D to H, and I8 makes five from F to J.",
+"E8に打てばDからHまで、I8に打てばFからJまでの五です。",
+"下在E8，D到H连成五子；下在I8，F到J连成五子。"
+],
+"렌주룰에서 흑은 사사도 금수입니다. 한 줄 사사도 마찬가지라서 G8에 둘 수 없습니다.": [
+"In renju, a double-four is also forbidden for Black. The same goes for a double-four on one line, so Black may not play G8.",
+"連珠では、黒は四々も禁手です。一本の線の四々も同じなので、G8には打てません。",
+"在连珠规则中，双四对黑棋也是禁手。一条线上的双四同样如此，所以黑棋不能下G8。"
+],
+"세로와 가로가 만나는 사사를 찾으세요.": [
+"Find the double-four where a row and a column meet.",
+"縦と横が交わる四々を見つけてください。",
+"找出竖线和横线相交的双四点。"
+],
+"막힌 3 두 개가 만나는 곳이 사사 자리입니다.": [
+"The point where two closed threes meet makes a double-four.",
+"二つの剣先が交わる点が四々になります。",
+"两个眠三的交点，就是双四点。"
+],
+"사사": [
+"double-four",
+"四々",
+"双四"
+],
+"4 두 개면 바로 다음 수에 이긴다": [
+"Two fours win on the very next move",
+"四が二つあれば、次の手で勝てる",
+"有两个四，下一手就能赢"
+],
+"한 줄에서도 사사가 나온다": [
+"A double-four can appear on a single line",
+"一本の線の上でも四々ができる",
+"一条线上也能形成双四"
+],
+"교차점 찾는 법": [
+"How to find crossing points",
+"交わる点の見つけ方",
+"怎样找交叉点"
+],
+"두 겹 위협은 언제나 두 줄이 만나는 점에 있습니다. 판을 멍하니 보지 말고 이렇게 찾습니다.": [
+"A double threat is always at the point where two lines meet. Rather than gazing at the whole board, search for it like this.",
+"二重の狙いは、必ず二本の線が交わる点にあります。盤をぼんやり眺めるのではなく、次のように探します。",
+"双重威胁总是出现在两条线的交点上。不要漫无目的地看棋盘，按下面的方法找。"
+],
+"첫째, 내 돌 셋이 있는 줄을 찾습니다. 막힌 3이라도 됩니다. 둘째, 그 줄에서 4가 되는 빈자리를 모두 봅니다. 셋째, 그 자리마다 다른 방향으로 내 돌 둘이 있는지 봅니다.": [
+"First, find a line where you have three stones. A closed three will do. Second, look at every empty point on that line that would make a four. Third, for each of those points, check whether you have two stones in another direction.",
+"一、自分の石が三つある線を探します。剣先でもかまいません。二、その線の上で四になる空いた点をすべて見ます。三、その点ごとに、別の方向に自分の石が二つあるかを確かめます。",
+"第一，找到有自己三颗棋子的线，眠三也可以。第二，看清这条线上所有能形成四的空点。第三，看每个空点的其他方向上，有没有自己的两颗棋子。"
+],
+"막힌 3에서 4가 되는 자리는 J8과 K8입니다. J8을 지나는 다른 줄에는 흑돌이 모자라고, K8은 위로 K9와 K10이 이어집니다. 그래서 K8이 사삼입니다.": [
+"From the closed three, the points that make a four are J8 and K8. The other lines through J8 do not have enough black stones, but K8 connects upward to K9 and K10. So K8 is the four-three.",
+"剣先から四になる点はJ8とK8です。J8を通る別の線には黒石が足りませんが、K8は上のK9とK10につながります。だからK8が四三の点です。",
+"从眠三出发，能形成四的点是J8和K8。经过J8的其他线上黑子不够，而K8可以和上方的K9、K10连起来，所以K8就是四三点。"
+],
+"직접 두어 보세요.": [
+"Try it yourself.",
+"実際に打ってみてください。",
+"亲自下下看。"
+],
+"붙여 둔 4가 아니라 한 칸 띈 4라서 놓치기 쉬운 자리입니다. 4가 되는 자리는 늘 두 곳 이상 확인하세요.": [
+"This four has a gap instead of being solid, so it is easy to miss. Always check at least two points that could make a four.",
+"くっついた四ではなく一つ飛んだ四なので、見落としやすい点です。四になる点は、いつも二か所以上確かめましょう。",
+"这不是连着的四，而是隔了一格的跳四，所以容易漏看。能形成四的点，每次都要至少检查两个。"
+],
+"같은 방법으로 상대의 교차점도 찾을 수 있습니다. 상대가 두면 이기는 자리는 내가 먼저 두어야 할 자리입니다.": [
+"You can find your opponent's crossing points the same way. A point that wins for your opponent is a point you should take first.",
+"同じ方法で、相手の交わる点も見つけられます。相手に打たれたら負ける点は、自分が先に打つべき点です。",
+"用同样的方法，也能找到对手的交叉点。对手下了就能赢的点，就是你应该抢先下的点。"
+],
+"백 차례입니다. 흑의 사삼 자리를 먼저 차지하세요.": [
+"White to play. Take Black's four-three point first.",
+"白番です。黒の四三の点に先回りしてください。",
+"轮到白棋。请抢先占住黑棋的四三点。"
+],
+"상대의 교차점에 내 돌을 놓는 것이 가장 알기 쉬운 수비입니다.": [
+"Putting your own stone on your opponent's crossing point is the simplest defense there is.",
+"相手の交わる点に自分の石を置くのが、いちばん分かりやすい守りです。",
+"把自己的棋子放在对手的交叉点上，是最简单明了的防守。"
+],
+"막힌 3의 빈자리부터 본다": [
+"Start with the empty points of your closed threes",
+"剣先の空いた点から見る",
+"先看眠三的空点"
+],
+"그 자리를 지나는 다른 줄에서 돌 둘을 찾는다": [
+"Look for two stones on another line through that point",
+"その点を通る別の線に、石が二つあるかを探す",
+"在经过该点的其他线上，找自己的两颗棋子"
+],
+"상대의 교차점은 내가 먼저 둘 자리다": [
+"Take your opponent's crossing point first",
+"相手の交わる点には、自分が先に打つ",
+"对方的交叉点，自己要抢先下"
+],
+"2부 시험": [
+"Part 2 exam",
+"第2部 テスト",
+"第2部分 测验"
+],
+"3부 4로 몰아 이기기": [
+"Part 3: Winning with fours",
+"第3部 四を続けて勝つ",
+"第3部分 连续冲四取胜"
+],
+"상대에게 한 번도 쉴 틈을 주지 않습니다": [
+"Never give your opponent a moment to rest",
+"相手に一度も休む暇を与えません",
+"不给对手任何喘息的机会"
+],
+"연속 4란": [
+"What are continuous fours?",
+"四追いとは",
+"什么是连续冲四"
+],
+"4를 두면 상대가 둘 곳은 하나로 정해집니다. 그래서 4를 이어 가는 동안에는 상대의 수를 모두 미리 알 수 있습니다. 이렇게 4만으로 끝까지 몰아 이기는 것을 '연속 4'라고 합니다. 고수와 초보를 가르는 가장 큰 차이가 이 수읽기입니다.": [
+"When you make a four, your opponent has only one possible reply. So as long as you keep making fours, you know every one of their moves in advance. Winning with nothing but fours is called \"continuous fours\", often shortened to VCF. This kind of reading is what most separates strong players from beginners.",
+"四を打つと、相手の応手は一つに決まります。ですから四を打ち続けている間は、相手の手がすべて前もって分かります。こうして四だけで最後まで攻めきることを「四追い」といいます。上級者と初心者の最も大きな違いは、この読みにあります。",
+"冲四之后，对手只有一个地方可以下。所以只要一直冲四，对手的每一步都能提前知道。像这样只靠冲四一路赢到底，叫作“连续冲四”，也常简称为VCF。高手和初学者最大的差别，就在这种计算上。"
+],
+"흑이나 백이 4를 만들고, 상대가 막고, 새로 놓인 돌이 다음 줄을 잇습니다. '다음'을 눌러 한 수씩 보세요.": [
+"One side makes a four, the other blocks, and the new stone links up with the next line. Press \"Next move\" to go through it one move at a time.",
+"一方が四を作り、相手が止め、新しく置いた石が次の線につながります。「次の一手」を押して、一手ずつ見ていきましょう。",
+"一方冲四，对方挡住，新落下的棋子又和下一条线连上。按“下一手”，一步一步地看。"
+],
+"읽는 요령은 간단합니다. 상대가 막을 곳은 정해져 있으니 내 돌 하나와 상대 돌 하나를 한 묶음으로 머릿속에 놓습니다. 처음에는 두 묶음, 익숙해지면 세 묶음, 네 묶음으로 늘립니다.": [
+"Reading it is simple. You already know where your opponent has to block, so picture your stone and theirs as one pair. Start with two pairs, then work up to three and four.",
+"読み方のコツは簡単です。相手が止める場所は決まっているので、自分の石と相手の石を一組にして頭の中に置きます。初めは二組、慣れてきたら三組、四組と増やしていきます。",
+"计算的诀窍很简单。对手挡在哪里是固定的，所以把自己的一颗棋子和对方的一颗棋子当成一组，放在脑子里。先练两组，熟练以后再增加到三组、四组。"
+],
+"가장 짧은 것부터 풉니다. 4를 한 번 두고 나면 사사나 열린 4가 나오는 문제입니다.": [
+"Start with the shortest ones. Play one four, and a double-four or an open four will follow.",
+"いちばん短いものから解きましょう。四を一度打つと、四々か棒四ができる問題です。",
+"先从最短的开始。只要冲一次四，接着就会出现双四或活四。"
+],
+"이제 한 묶음 더 깁니다. 돌을 놓기 전에 끝까지 읽고 두세요.": [
+"Now it is one pair longer. Read all the way to the end before you place a stone.",
+"今度は一組長くなります。石を置く前に、最後まで読んでから打ってください。",
+"这次再长一组。落子之前，先算到底。"
+],
+"4를 두면 상대의 수가 하나로 정해진다": [
+"A four leaves your opponent only one reply",
+"四を打てば、相手の応手は一つに決まる",
+"冲四之后，对手只有一种应法"
+],
+"내 돌과 막는 돌을 한 묶음으로 읽는다": [
+"Read your stone and the block as one pair",
+"自分の石と止める石を一組にして読む",
+"把自己的棋子和对方挡的棋子当成一组来算"
+],
+"끝까지 읽고 둔다": [
+"Read to the end, then play",
+"最後まで読んでから打つ",
+"算到底再落子"
+],
+"끝에서 거꾸로 읽기": [
+"Reading backward from the end",
+"終わりから逆に読む",
+"从结尾倒着算"
+],
+"연속 4를 앞에서부터 하나하나 읽으면 갈래가 너무 많습니다. 고수는 끝 모양을 먼저 정합니다. '여기가 사사나 사삼이 되면 이긴다'는 점을 찾고, 거기에 모자란 돌을 4로 채울 수 있는지 봅니다.": [
+"If you read continuous fours one move at a time from the start, there are too many branches. Strong players picture the final shape first. They find a point that would win if it became a double-four or a four-three, then see whether a four can supply the missing stone.",
+"四追いを初めから一手ずつ読むと、枝分かれが多すぎます。上級者は、終わりの形を先に決めます。「ここが四々か四三になれば勝ち」という点を見つけ、足りない石を四で補えるかを考えます。",
+"如果从头一步一步地算连续冲四，分支实在太多。高手会先确定最后的棋形：找到“这里如果成了双四或四三就能赢”的点，再看缺的那颗棋子能不能靠冲四补上。"
+],
+"마지막 돌이 어느 두 줄을 함께 이었는지 확인하고, 첫 4가 그 줄에 어떤 돌을 보탰는지 거꾸로 짚어 보세요.": [
+"See which two lines the last stone connected, then trace back to find what the first four added to those lines.",
+"最後の石がどの二本の線をつないだのかを確かめ、最初の四がその線にどの石を加えたのかを逆にたどってみましょう。",
+"看清最后一颗棋子连起了哪两条线，再倒回去想想，第一个四给这些线添了哪颗棋子。"
+],
+"방법을 세 단계로 정리합니다. 첫째, 내 막힌 3을 모두 셉니다. 연속 4의 연료입니다. 둘째, 막힌 3의 빈자리와 다른 줄의 돌 둘이 만나는 점을 찾습니다. 셋째, 그 점이 아직 돌 하나가 모자라면 다른 막힌 3의 4로 그 돌을 얻을 수 있는지 봅니다.": [
+"Here is the method in three steps. First, count all your closed threes. They are the fuel for continuous fours. Second, find where an empty point of a closed three meets two stones on another line. Third, if that point is still one stone short, see whether a four from another closed three can supply it.",
+"手順は三段階です。一、自分の剣先をすべて数えます。四追いの燃料です。二、剣先の空いた点と、別の線の二つの石が交わる点を探します。三、その点にまだ石が一つ足りなければ、別の剣先の四で補えないかを見ます。",
+"方法分三步。第一，数清自己所有的眠三，它们是连续冲四的燃料。第二，找出眠三的空点与其他线上两颗棋子相交的点。第三，如果那个点还差一颗棋子，就看能不能用另一个眠三冲四来补上。"
+],
+"끝 모양을 먼저 정한다": [
+"Picture the final shape first",
+"終わりの形を先に決める",
+"先确定最后的棋形"
+],
+"막힌 3은 연속 4의 연료다": [
+"Closed threes are the fuel for continuous fours",
+"剣先は四追いの燃料",
+"眠三是连续冲四的燃料"
+],
+"모자란 돌을 어느 4로 얻을지 찾는다": [
+"Find which four gives you the missing stone",
+"足りない石をどの四で補うかを探す",
+"找出能用哪个四补上缺的棋子"
+],
+"4를 두는 순서": [
+"The order of your fours",
+"四を打つ順番",
+"冲四的顺序"
+],
+"같은 4라도 두는 쪽과 순서에 따라 결과가 달라집니다. 막힌 3에서 4를 만드는 자리는 보통 두 곳입니다. 다음에 쓸 자리에 내 돌이 놓이는 쪽을 고릅니다.": [
+"The same four gives different results depending on the side and the order. A closed three can usually become a four in two ways. Pick the one that puts your stone where you will need it next.",
+"同じ四でも、打つ側と順番によって結果が変わります。剣先から四を作る点は、ふつう二か所あります。次に使いたい点に自分の石が来る方を選びましょう。",
+"同样是冲四，下在哪一边、按什么顺序下，结果都会不同。眠三通常有两个点可以冲四，要选能让自己的棋子落在下一步用得上的位置的那一边。"
+],
+"순서를 정할 때 세 가지를 봅니다. 첫째, 상대가 막은 돌이 내 다음 줄을 끊지 않나. 둘째, 막은 돌로 상대에게 4가 생기지 않나. 셋째, 내 돌이 다음 교차점에 하나 더 보태지나.": [
+"Check three things when you decide the order. First, does the block cut my next line? Second, does the block give my opponent a four? Third, does my stone add to the next crossing point?",
+"順番を決めるときは、三つのことを見ます。一、相手の止めた石が、自分の次の線を断たないか。二、止めた石で相手に四ができないか。三、自分の石が、次の交わる点の役に立つか。",
+"决定顺序时看三点。第一，对手挡的棋子会不会切断我的下一条线？第二，挡的棋子会不会让对手形成四？第三，我的棋子能不能为下一个交叉点添上一颗？"
+],
+"4는 두는 쪽이 두 곳 이상이다": [
+"There are at least two ways to make most fours",
+"四の打ち方は二通り以上ある",
+"冲四至少有两种下法"
+],
+"막는 돌이 내 줄을 끊는지 본다": [
+"See whether the block cuts your line",
+"止める石が自分の線を断たないかを見る",
+"看挡的棋子会不会切断自己的线"
+],
+"내 돌이 교차점에 보태지는 쪽을 고른다": [
+"Choose the side where your stone helps a crossing point",
+"自分の石が交わる点に役立つ側を選ぶ",
+"选能让自己的棋子帮到交叉点的一边"
+],
+"막는 돌이 4가 될 때": [
+"When the block makes a four",
+"止めた石が四になるとき（ノリ手）",
+"对方挡成四的时候"
+],
+"상대가 내 4를 막은 돌이 상대의 4가 되면, 나는 다음 4를 마음대로 둘 수 없습니다. 먼저 상대의 다섯을 막아야 합니다. 그 막는 자리가 마침 내 4가 되면 공격이 이어지고, 아니면 끊깁니다.": [
+"If the stone that blocks your four gives your opponent a four, you cannot simply play your next one. You have to stop their five first. If that stop happens to make a four for you, your attack goes on. If not, it is over.",
+"自分の四を止めた石が相手の四になることを「ノリ手」といいます。こうなると、次の四を自由に打てません。先に相手の五を止める必要があるからです。その止める手がちょうど自分の四になれば攻めは続き、ならなければ途切れます。",
+"如果对手挡住你的四时，自己也形成了四，你就不能随意继续冲四了，必须先挡住对手的五连。如果挡的那一手刚好又是你的四，进攻就能继续；否则就断了。"
+],
+"흑이 I8에 4를 두면 백은 J8에 막으면서 4를 만듭니다. 이제 흑은 J4나 J9 가운데 하나를 막아야 하지만 둘 다는 막지 못합니다.": [
+"If Black makes a four at I8, White blocks at J8 and makes a four too. Black now has to stop both J4 and J9, which is impossible.",
+"黒がI8に四を打つと、白はJ8で止めながら四を作ります。黒はJ4とJ9の両方を止めなければなりませんが、一度には止められません。",
+"黑棋在I8冲四，白棋下J8，既挡住又形成四。这时黑棋必须同时挡住J4和J9，但这是做不到的。"
+],
+"그래서 연속 4를 읽을 때는 내 돌만 보지 말고, 상대가 막는 자리마다 '이 돌이 상대의 셋과 이어지나'를 함께 읽습니다. 이어진다면 그 4는 뒤로 미루거나 반대쪽에서 둡니다.": [
+"So do not look only at your own stones when you read continuous fours. For every block, also ask whether that stone joins three of your opponent's. If it does, save that four for later or play it on the other side.",
+"ですから四追いを読むときは、自分の石だけでなく、相手が止める点ごとに「この石は相手の三つの石とつながらないか」も一緒に読みます。つながるなら、その四は後回しにするか、反対側から打ちます。",
+"所以算连续冲四时，不能只看自己的棋子。对手每挡一次，都要想一想：“这颗棋子会不会和对方的三颗棋子连上？”如果会，这个四就先留着，或者换到另一边冲。"
+],
+"막는 돌이 상대의 4가 되는지 함께 읽는다": [
+"Check whether the block becomes your opponent's four",
+"止めた石が相手の四にならないかも一緒に読む",
+"还要算对方挡的棋子会不会形成四"
+],
+"되면 그 다섯부터 막아야 한다": [
+"If it does, you must stop that five first",
+"なるなら、先にその五を止めなければならない",
+"如果会，就必须先挡住那个五连"
+],
+"반대쪽 4로 바꾸거나 뒤로 미룬다": [
+"Switch sides or save that four for later",
+"反対側の四に変えるか、後回しにする",
+"换到另一边冲四，或者先留着"
+],
+"길게 읽기": [
+"Reading further ahead",
+"長く読む",
+"算得更远"
+],
+"네다섯 번 이어지는 연속 4도 원리는 같습니다. 길어질수록 끝에서부터 거꾸로 생각하면 쉽습니다. 먼저 마지막에 사삼이나 사사가 될 교차점을 정하고, 거기에 모자란 돌 하나를 어느 4로 보탤지 찾습니다.": [
+"Continuous fours that run for four or five moves work in just the same way. The longer they get, the more it helps to think backward from the end. Choose the crossing point that will finally become a four-three or a double-four, then find which four adds the missing stone.",
+"四回、五回と続く四追いも、考え方は同じです。長くなるほど、終わりから逆に考える方が楽になります。まず最後に四三か四々になる交点を決め、そこに足りない石をどの四で補うかを探します。",
+"连续四五次的冲四，道理也一样。步数越多，从结尾倒着想就越轻松。先确定最后会成为四三或双四的交叉点，再找哪个四能补上缺的那颗棋子。"
+],
+"길어도 원리는 같다": [
+"The principle is the same, however long it is",
+"長くなっても考え方は同じ",
+"再长，道理也一样"
+],
+"마지막 교차점부터 거꾸로 푼다": [
+"Work backward from the last crossing point",
+"最後の交わる点から逆に解く",
+"从最后的交叉点倒着解"
+],
+"막히면 4의 방향을 바꾼다": [
+"If you get stuck, play the four the other way",
+"行き詰まったら、四の向きを変える",
+"算不下去时，换个方向冲四"
+],
+"아주 긴 연속 4": [
+"Very long continuous fours",
+"とても長い四追い",
+"超长的连续冲四"
+],
+"여덟 수가 넘는 연속 4도 있습니다. 사람도 풀 수 있습니다. 갈래가 하나뿐이라 길기만 할 뿐 복잡하지는 않기 때문입니다. 4가 될 수 있는 자리를 빠짐없이 세고, 하나씩 놓아 보며 새 셋이 생기는지 확인합니다.": [
+"Some continuous fours run past eight moves. People can solve them too, because there is only one branch, so they are long but not complicated. Count every point that can make a four, place them one by one, and see whether a new three appears.",
+"八手を超える四追いもあります。人にも解けます。枝分かれがないので、長いだけで複雑ではないからです。四になる点を漏れなく数え、一つずつ置いてみて、新しい三つの並びができるかを確かめます。",
+"有的连续冲四超过八手，人也能解出来。因为它没有分支，只是长，并不复杂。把所有能形成四的点一个不漏地数出来，逐一试着放上去，看看会不会出现新的三。"
+],
+"긴 문제를 풀 때는 판을 네 구역으로 나누어 봅니다. 한 구역에서 얻은 돌이 옆 구역의 돌과 이어질 때 길이 이어집니다. 막히면 마지막 4의 방향을 바꾸어 다시 봅니다.": [
+"For long problems, divide the board into four areas. The path continues when a stone you gain in one area connects with stones in the next. If you get stuck, go back and turn your last four the other way.",
+"長い問題を解くときは、盤を四つの区画に分けて見ます。ある区画で手に入れた石が、隣の区画の石とつながると道が続きます。行き詰まったら、最後の四の向きを変えて見直しましょう。",
+"解长题时，可以把棋盘分成四个区域来看。在一个区域得到的棋子，和旁边区域的棋子连上时，路就通了。如果走不通，就把最后一个四换个方向再看看。"
+],
+"갈래가 하나라 길어도 읽을 수 있다": [
+"With only one branch, even long lines can be read",
+"枝分かれがないから、長くても読める",
+"没有分支，再长也能算清"
+],
+"4가 되는 자리를 빠짐없이 센다": [
+"Count every point that makes a four",
+"四になる点を漏れなく数える",
+"把能形成四的点一个不漏地数出来"
+],
+"새 셋이 생기는 쪽으로 잇는다": [
+"Continue where a new three appears",
+"新しい三つの並びができる方へつなぐ",
+"往能出现新的三的方向连"
+],
+"4를 아껴라": [
+"Save your fours",
+"四を無駄に打たない",
+"珍惜你的四"
+],
+"이길 길이 보이지 않을 때 4를 함부로 두면 안 됩니다. 4를 두면 상대 돌도 하나 늘고, 나중에 쓸 교차점 하나가 사라집니다. 초보가 가장 자주 하는 실수입니다.": [
+"Do not throw in fours when you see no win. Each one gives your opponent another stone and uses up a crossing point you may need later. It is the most common beginner mistake.",
+"勝つ手順が見えないときに、むやみに四を打ってはいけません。四を打つと相手の石も一つ増え、あとで使える交点が一つ消えます。初心者がいちばんよくする失敗です。",
+"看不到取胜的走法时，不要随便冲四。每冲一次四，对方也会多一颗棋子，而且以后能用的交叉点会少一个。这是初学者最常犯的错误。"
+],
+"여기서 J8에 4를 두면 백은 K8에 막습니다. 흑의 막힌 3은 없어지고, 백은 좋은 자리에 돌을 공짜로 얻었습니다.": [
+"If Black makes a four at J8 here, White blocks at K8. Black's closed three is gone, and White has a well-placed stone for free.",
+"ここで黒がJ8に四を打つと、白はK8で止めます。黒の剣先はなくなり、白は良い場所にただで石を置けました。",
+"如果黑棋在这里下J8冲四，白棋就挡在K8。黑棋的眠三没有了，白棋却白白得到一颗位置很好的棋子。"
+],
+"4를 두어도 좋은 때는 언제일까요?": [
+"When is it a good time to play a four?",
+"四を打ってもよいのは、どんなときでしょう？",
+"什么时候适合冲四？"
+],
+"이기는 길이 끝까지 보일 때입니다. 하나 더 꼽자면, 4를 두면서 상대의 위협을 막는 자리에 돌이 놓일 때입니다. 그 밖에는 재료로 남겨 둡니다.": [
+"When you can see the win all the way to the end. There is one other case: when the four puts your stone on a point that blocks an enemy threat. Otherwise, keep it in reserve.",
+"勝つ手順が最後まで見えたときです。もう一つ挙げるなら、四を打つ石が相手の狙いを止める点に来るときです。それ以外は材料として残しておきます。",
+"能一直看到取胜的时候。还有一种情况：冲四的棋子正好落在能挡住对手威胁的点上。除此之外，都应该留着备用。"
+],
+"끝까지 읽어 이길 때": [
+"When I have read it through to a win",
+"最後まで読んで勝てるとき",
+"算到底，确定能赢的时候"
+],
+"상대의 열린 3을 막을 수 있을 때": [
+"When it might stop an open three",
+"相手の三を止められそうなとき",
+"也许能挡住对方活三的时候"
+],
+"심심할 때": [
+"When I have nothing else to do",
+"ほかに打つ手がないとき",
+"没有别的棋可下的时候"
+],
+"이길 길이 없으면 4를 아낀다": [
+"Save your fours when there is no win",
+"勝つ手順がなければ、四は取っておく",
+"看不到胜路，就把四留着"
+],
+"4를 쓰면 상대 돌도 좋아진다": [
+"Every four you spend helps your opponent's stones too",
+"四を使うと、相手の石も良くなる",
+"每冲一个四，对方的棋子也会变好"
+],
+"막힌 3은 공격과 수비에 모두 쓰인다": [
+"A closed three is useful in both attack and defense",
+"剣先は攻めにも守りにも役立つ",
+"眠三在进攻和防守中都有用"
+],
+"3부 시험": [
+"Part 3 exam",
+"第3部 テスト",
+"第3部分 测验"
+],
+"4부 3을 섞어 이기기": [
+"Part 4: Mixing in threes",
+"第4部 三を交えて勝つ",
+"第4部分 加入活三取胜"
+],
+"열린 3으로 몰고 4로 끝냅니다": [
+"Push with open threes, finish with fours",
+"三で追い、四で決めます",
+"用活三逼迫，用冲四收尾"
+],
+"열린 3도 명령이다": [
+"An open three is a command too",
+"三も命令になる",
+"活三也是命令"
+],
+"열린 3을 두면 상대는 막거나 4로 되받아야 합니다. 4보다는 약하지만 역시 상대를 끌고 다니는 수입니다. 연속 4로 바로 이길 수 없을 때, 열린 3으로 돌을 보태고 나서 연속 4로 끝냅니다.": [
+"When you play an open three, your opponent has to block it or answer with a four. It is weaker than a four, but it still forces them to respond. When fours alone cannot win, add stones with open threes and then finish with continuous fours.",
+"三を打つと、相手は止めるか、四で切り返すしかありません。四ほどではありませんが、これも相手を動かす手です。四追いだけでは勝てないとき、三で石を増やしてから四追いで決めます。",
+"下出活三，对手必须挡住，或者用冲四反击。它虽然不如四那么强，但同样能牵着对手走。单靠连续冲四赢不了的时候，就先用活三增加棋子，再用连续冲四收尾。"
+],
+"열린 3을 둘 때는 상대의 대답이 하나가 아닙니다. 막는 자리가 두세 곳이므로 모두 읽어야 합니다. 어느 쪽으로 막아도 이기는 길이 있을 때 비로소 '이기는 3'입니다.": [
+"An open three can be answered in more than one way. There are two or three places to block, and you have to read them all. It is a winning three only if you win against every block.",
+"三を打ったとき、相手の応手は一つではありません。止める点が二つか三つあるので、すべて読む必要があります。どこを止められても勝てるときに、初めて「勝てる三」といえます。",
+"下活三时，对手的应法不止一种。能挡的点有两三个，必须全部算到。无论对方挡哪边都能赢，才算是“能赢的活三”。"
+],
+"열린 3도 상대를 끌고 다닌다": [
+"An open three also forces a reply",
+"三でも相手を動かせる",
+"活三同样能牵着对手走"
+],
+"3으로 돌을 보태고 4로 끝낸다": [
+"Add stones with threes, finish with fours",
+"三で石を増やし、四で決める",
+"用三增加棋子，用四收尾"
+],
+"어느 쪽으로 막아도 이겨야 한다": [
+"You must win against every block",
+"どこを止められても勝てなければならない",
+"无论对方挡哪边，都要能赢"
+],
+"3에 대한 대답을 모두 읽기": [
+"Reading every answer to a three",
+"三への応手をすべて読む",
+"算清对活三的所有应法"
+],
+"열린 3에 상대가 할 수 있는 대답은 네 가지입니다. 붙은 3이면 양쪽 끝 두 곳, 띈 3이면 양 끝과 가운데 세 곳, 그리고 4로 되받기입니다. 하나라도 빠뜨리면 이기는 길이 아닙니다.": [
+"There are up to four ways to answer an open three. A solid three can be blocked at two ends. A split three can be blocked at two ends or in the gap. And your opponent can always answer with a four of their own. Miss even one, and the win is not there.",
+"三への応手は、多くて四通りです。くっついた三なら両端の二か所、飛び三なら両端と間の三か所、そして四での切り返しです。一つでも読み落とすと、勝ちとはいえません。",
+"对手应付活三，最多有四种方法。连着的三可以挡两端，跳三可以挡两端和中间，此外还可以用冲四反击。只要漏算一种，就不能算赢棋。"
+],
+"읽는 순서는 이렇습니다. 상대에게 되받는 4가 있는지부터 봅니다. 없다면 가운데를 막는 대답, 내 돌이 많은 쪽을 막는 대답, 반대쪽을 막는 대답을 차례로 놓아 보고, 셋 모두 연속 4로 이어지는지 확인합니다.": [
+"Read in this order. First, see whether your opponent has a four to answer with. If not, try the block in the middle, the block on the side with more of your stones, and the block on the other side. Make sure all of them lead to continuous fours.",
+"読む順番はこうです。まず、相手に四での切り返しがあるかを見ます。なければ、間を止める手、自分の石が多い側を止める手、反対側を止める手を順に置いてみて、どれも四追いにつながるかを確かめます。",
+"计算的顺序是这样的。先看对手有没有可以反击的四。如果没有，就依次试试挡中间、挡你棋子多的一边、挡另一边，确认三种应法之后都能接上连续冲四。"
+],
+"열린 3을 두기 전에 얼마나 읽어야 할까요?": [
+"How much should you read before playing an open three?",
+"三を打つ前に、どこまで読めばよいでしょう？",
+"下活三之前，要算到什么程度？"
+],
+"하나라도 막히는 길이 있으면 상대는 그 길을 고릅니다. 그래서 3을 섞은 공격은 연속 4보다 몇 배 어렵습니다.": [
+"If even one answer holds, your opponent will choose it. That is why attacks with threes are several times harder than continuous fours.",
+"一つでも止まる道があれば、相手はその道を選びます。だから三を交えた攻めは、四追いより何倍も難しいのです。",
+"只要有一种应法能挡住，对手就会选它。所以加入活三的进攻，要比单纯的连续冲四难好几倍。"
+],
+"가장 그럴듯한 하나만 읽는다": [
+"Only the most likely answer",
+"いちばんありそうな応手だけを読む",
+"只算最可能的一种"
+],
+"상대가 막을 수 있는 자리를 모두 읽는다": [
+"Every point where my opponent can block",
+"相手が止められる点をすべて読む",
+"算清对手能挡的所有点"
+],
+"두고 나서 생각한다": [
+"Play first, think later",
+"打ってから考える",
+"先下了再想"
+],
+"붙은 3은 두 곳, 띈 3은 세 곳을 읽는다": [
+"Read two blocks for a solid three, three for a split three",
+"くっついた三は二か所、飛び三は三か所を読む",
+"连着的三算两个点，跳三算三个点"
+],
+"되받는 4를 먼저 확인한다": [
+"Check for a counter-four first",
+"四での切り返しを先に確かめる",
+"先确认对方有没有反击的四"
+],
+"하나라도 막히면 이기는 길이 아니다": [
+"If even one answer holds, it is not a win",
+"一つでも止まれば、勝ちではない",
+"只要有一种能挡住，就不算赢棋"
+],
+"4가 먼저인가, 3이 먼저인가": [
+"Four first, or three first?",
+"四が先か、三が先か",
+"先冲四，还是先活三"
+],
+"4와 3을 둘 다 둘 수 있을 때 순서가 승부를 가릅니다. 4를 먼저 두면 상대 돌의 자리가 정해지지만 재료가 사라집니다. 3을 먼저 두면 재료는 남지만 상대가 고를 수 있습니다.": [
+"When you can play both a four and a three, the order can decide the game. Play the four first, and you know where the block will be, but you use up material. Play the three first, and you keep the material, but your opponent gets to choose.",
+"四と三のどちらも打てるとき、順番が勝負を分けます。四を先に打てば相手の石の位置は決まりますが、材料が減ります。三を先に打てば材料は残りますが、相手に選ぶ余地を与えます。",
+"四和三都能下的时候，顺序会决定胜负。先冲四，对手的棋子落在哪里就定了，但会消耗材料。先下三，材料还在，但对手可以选择怎么挡。"
+],
+"기준은 두 가지입니다. 4를 두어 생기는 내 돌이 다음 3을 사삼으로 만들어 주면 4가 먼저입니다. 반대로 4를 막은 상대 돌이 내 3의 줄을 끊는다면 3이 먼저입니다.": [
+"Two rules help you decide. If the stone from your four turns the next three into a four-three, play the four first. If the block against your four would cut the line of your three, play the three first.",
+"判断の目安は二つです。四を打ってできる自分の石が、次の三を四三に変えるなら、四が先です。逆に、四を止めた相手の石が自分の三の線を断つなら、三が先です。",
+"判断标准有两条。如果冲四得到的棋子能让下一个三变成四三，就先冲四。反过来，如果对手挡四的棋子会切断你那个三的线，就先下三。"
+],
+"4가 다음 3을 사삼으로 만들면 4가 먼저다": [
+"Four first if it turns the next three into a four-three",
+"四が次の三を四三にするなら、四が先",
+"四能让下一个三变成四三，就先冲四"
+],
+"막는 돌이 내 줄을 끊으면 3이 먼저다": [
+"Three first if the block would cut your line",
+"止める石が自分の線を断つなら、三が先",
+"挡的棋子会切断自己的线，就先下三"
+],
+"재료가 줄어드는 것을 계산한다": [
+"Keep track of the material you use up",
+"材料がどれだけ減るかを考える",
+"算清楚材料会减少多少"
+],
+"되받는 4를 조심하라": [
+"Beware of the counter-four",
+"四での切り返しに注意",
+"小心对方冲四反击"
+],
+"열린 3으로 몰 때 가장 무서운 것은 상대의 4입니다. 상대는 4를 두어 순서를 빼앗고, 그 돌로 내 3을 막기도 합니다.": [
+"When you attack with open threes, the greatest danger is your opponent's four. It takes the initiative away from you, and the stone may block your three as well.",
+"三で攻めるとき、いちばん怖いのは相手の四です。相手は四を打って先手を奪い、その石でこちらの三を止めることもあります。",
+"用活三进攻时，最可怕的是对手的四。对手会用冲四抢走先手，那颗棋子还可能顺便挡住你的三。"
+],
+"백 차례입니다. 흑의 열린 3을 그냥 막지 말고 더 좋은 수를 찾아보세요.": [
+"White to play. Do not simply block Black's open three. Find something better.",
+"白番です。黒の三をただ止めるのではなく、もっと良い手を探してください。",
+"轮到白棋。不要只是挡住黑棋的活三，找找更好的下法。"
+],
+"백에게도 열린 3이 있으므로 열린 4가 먼저 됩니다. 내가 3을 두기 전에 상대의 3부터 세어야 하는 까닭입니다.": [
+"White has an open three too, so White gets the open four first. This is why you should count your opponent's threes before playing one of your own.",
+"白にも三があるので、先に棒四ができます。自分が三を打つ前に、相手の三を数えなければならない理由がこれです。",
+"白棋也有活三，所以白棋能先做成活四。这就是为什么在自己下三之前，要先数清对手的三。"
+],
+"그래서 순서는 이렇습니다. 내 3을 두기 전에 상대의 막힌 3과 열린 3을 찾고, 상대가 4를 두면 어디에 돌이 놓이는지 봅니다. 그 돌이 내 공격 줄 위에 온다면 다른 방향에서 시작합니다.": [
+"So this is the order. Before you play a three, find your opponent's closed and open threes and see where their stones would land if they made a four. If one lands on your line of attack, start from another direction.",
+"ですから順番はこうです。三を打つ前に相手の剣先と三を見つけ、相手が四を打つとどこに石が来るかを見ます。その石が自分の攻めの線に乗るなら、別の方向から始めます。",
+"所以顺序是这样的。自己下三之前，先找出对手的眠三和活三，看看对手冲四时棋子会落在哪里。如果那颗棋子会落在你的进攻线上，就换一个方向开始。"
+],
+"내 3을 두기 전에 상대의 3을 센다": [
+"Count your opponent's threes before you play your own",
+"三を打つ前に、相手の三を数える",
+"自己下三之前，先数对方的三"
+],
+"되받는 4가 놓일 자리를 본다": [
+"See where a counter-four would land",
+"切り返しの四がどこに来るかを見る",
+"看清对方反击的四会落在哪里"
+],
+"위험하면 다른 방향에서 시작한다": [
+"If it is dangerous, start from another direction",
+"危ないときは、別の方向から始める",
+"有危险，就换个方向开始"
+],
+"조용한 한 수": [
+"The quiet move",
+"静かな一手",
+"不动声色的一手"
+],
+"때로는 4도 3도 아닌 수가 가장 강합니다. 바로 위협하지 않지만, 다음에 이기는 길을 두 개 만들어 놓는 수입니다. 상대가 하나를 막으면 다른 길로 이깁니다.": [
+"Sometimes the strongest move is neither a four nor a three. It makes no immediate threat, but it sets up two different ways to win next. If your opponent stops one, you win with the other.",
+"四でも三でもない手が、いちばん強いこともあります。すぐに脅かす手ではありませんが、次に勝つ道を二つ用意する手です。相手が一方を止めれば、もう一方で勝ちます。",
+"有时候，既不是四也不是三的一手棋反而最强。它不会马上造成威胁，却为下一步准备好了两条取胜的路。对手堵住一条，你就走另一条。"
+],
+"이런 수를 찾으려면 '여기 내 돌이 하나 더 있으면 이기나?'를 물어보세요. 그런 자리 가운데 이기는 길이 둘 이상 생기는 곳이 답입니다.": [
+"To find a move like this, ask, \"Would I be winning if I had one more stone here?\" Among those points, the answer is the one that creates two or more ways to win.",
+"こういう手を探すには、「ここに自分の石がもう一つあれば勝てるか」と考えてみてください。そのような点のうち、勝つ道が二つ以上できる所が答えです。",
+"想找到这样的棋，可以问自己：“如果这里再多一颗我的棋子，能不能赢？”在这些点当中，能同时产生两条以上胜路的，就是答案。"
+],
+"이기는 길을 두 개 만드는 수를 찾는다": [
+"Look for a move that creates two ways to win",
+"勝つ道を二つ作る手を探す",
+"寻找能制造两条胜路的一手"
+],
+"돌 하나가 더 있으면 이기는지 묻는다": [
+"Ask whether one more stone would win",
+"石がもう一つあれば勝てるかを考える",
+"问一问：再多一颗棋子能不能赢"
+],
+"위협하지 않는 수가 가장 강할 때도 있다": [
+"Sometimes the strongest move makes no threat",
+"脅かさない手が、いちばん強いこともある",
+"有时候，没有威胁的一手最强"
+],
+"4부 시험": [
+"Part 4 exam",
+"第4部 テスト",
+"第4部分 测验"
+],
+"5부 수비": [
+"Part 5: Defense",
+"第5部 守り",
+"第5部分 防守"
+],
+"지지 않는 사람이 결국 이깁니다": [
+"The player who never loses wins in the end",
+"負けない人が、最後には勝ちます",
+"不输的人，最后会赢"
+],
+"상대의 연속 4를 먼저 읽어라": [
+"Read your opponent's continuous fours first",
+"相手の四追いを先に読む",
+"先算对手的连续冲四"
+],
+"열린 3이 보이지 않아도 질 수 있습니다. 상대에게 막힌 3이 여러 개 있으면 연속 4로 한 번에 끝나기도 합니다. 그래서 내 공격을 두기 전에 '상대가 지금 두면 이기는 길이 있나'를 꼭 읽어야 합니다.": [
+"You can lose even when there is no open three on the board. If your opponent has several closed threes, continuous fours can end the game all at once. So before you attack, always ask whether they would have a win if it were their turn.",
+"盤に三がなくても負けることがあります。相手に剣先がいくつもあると、四追いで一気に終わることがあるからです。攻める前に必ず、「今が相手の番なら、勝つ手順があるか」を読んでください。",
+"即使棋盘上看不到活三，也可能会输。对手如果有好几个眠三，就可能靠连续冲四一举取胜。所以在进攻之前，一定要先算一算：“如果现在轮到对手，他有没有取胜的走法？”"
+],
+"표시한 자리가 유일한 수비입니다.": [
+"The marked point is the only defense.",
+"印のついた点が、ただ一つの守りです。",
+"标出的点是唯一的防守。"
+],
+"상대의 이기는 길을 찾았으면 그 길 위의 자리가 모두 수비 후보입니다. 상대가 4를 두는 자리, 내가 막게 되는 자리, 마지막 교차점을 하나씩 막아 보고 그래도 이기는지 확인합니다.": [
+"Once you find your opponent's winning line, every point along it is a possible defense. Try the points where they make a four, the points where you would have to block, and the final crossing point, and see whether they still win.",
+"相手の勝つ手順が見つかったら、その道の上の点はすべて守りの候補です。相手が四を打つ点、自分が止めることになる点、最後の交わる点を一つずつ塞いでみて、それでも相手が勝てるかを確かめます。",
+"找到对手取胜的走法之后，这条路上的每个点都是防守的候选。对手冲四的点、自己将要挡的点、最后的交叉点，逐个试着占住，看看对手是否还能赢。"
+],
+"내 공격보다 상대의 연속 4를 먼저 읽는다": [
+"Read your opponent's continuous fours before you attack",
+"自分の攻めより、相手の四追いを先に読む",
+"进攻之前，先算对方的连续冲四"
+],
+"막힌 3이 여러 개면 위험하다": [
+"Several closed threes are a danger sign",
+"剣先がいくつもあると危ない",
+"对方有好几个眠三时很危险"
+],
+"이기는 길 위의 자리가 수비 후보다": [
+"Every point on the winning line is a candidate",
+"勝つ道の上の点が、守りの候補になる",
+"胜路上的点，都是防守的候选"
+],
+"연속 4를 끊는 네 가지 방법": [
+"Four ways to break continuous fours",
+"四追いを断つ四つの方法",
+"破解连续冲四的四种方法"
+],
+"상대에게 연속 4가 있는 것을 알았다면 끊는 방법은 네 가지입니다. 첫째, 마지막 교차점에 먼저 둡니다. 둘째, 상대가 4를 만드는 자리에 먼저 둡니다. 셋째, 내가 막게 될 자리에 미리 둡니다. 넷째, 막는 돌이 내 4가 되도록 내 셋을 만들어 둡니다.": [
+"Once you spot your opponent's continuous fours, there are four ways to break them. First, take the final crossing point. Second, take a point where they would make a four. Third, play in advance where you would have to block. Fourth, build a three of your own so that your block becomes a four.",
+"相手に四追いがあると分かったら、断つ方法は四つあります。一、最後の交わる点に先に打つ。二、相手が四を作る点に先に打つ。三、自分が止めることになる点に前もって打つ。四、止める石が自分の四になるように、三つの並びを作っておく。",
+"发现对手有连续冲四时，破解的方法有四种。第一，抢占最后的交叉点。第二，抢占对手冲四的点。第三，提前下在自己将要挡的点。第四，先准备好自己的三，让挡的那一手正好成为自己的四。"
+],
+"표시한 자리가 네 가지 가운데 어디에 해당하는지 생각해 보세요.": [
+"Think about which of the four ways the marked point is.",
+"印のついた点が、四つのうちどれに当たるかを考えてみましょう。",
+"想一想，标出的点属于四种方法中的哪一种。"
+],
+"넷째 방법이 가장 어렵고 가장 좋습니다. 상대는 4를 둘 때마다 되받는 4를 걱정해야 하므로, 있던 공격이 저절로 사라집니다. 게다가 내 돌이 늘어납니다.": [
+"The fourth way is the hardest and the best. Your opponent has to worry about your counter-four every time they make a four, so their attack can melt away by itself. And you gain a stone in the process.",
+"四つ目の方法が、最も難しく、最も優れています。相手は四を打つたびに切り返しの四を心配しなければならないので、攻めがひとりでに消えます。しかも自分の石が増えます。",
+"第四种方法最难，也最好。对手每次冲四都要担心你反过来形成四，进攻自然就停了下来，而你还多了一颗棋子。"
+],
+"교차점, 4가 되는 자리, 막게 될 자리를 본다": [
+"Look at crossing points, four points and future blocks",
+"交わる点、四になる点、止めることになる点を見る",
+"看交叉点、冲四的点和将要挡的点"
+],
+"막는 돌이 내 4가 되게 하는 것이 가장 좋다": [
+"The best defense makes your block a four",
+"止める石が自分の四になるのが最もよい",
+"让挡的棋子成为自己的四，是最好的防守"
+],
+"막은 뒤 다시 읽어 확인한다": [
+"After blocking, read it again to be sure",
+"止めたあと、もう一度読んで確かめる",
+"挡完以后，再算一遍确认"
+],
+"어느 쪽을 막을까": [
+"Which side to block",
+"どちら側を止めるか",
+"该挡哪一边"
+],
+"막을 자리가 두세 곳이면 다음 차례로 고릅니다. 첫째, 막은 뒤에 상대에게 연속 4가 남지 않는 자리만 남깁니다. 둘째, 그 가운데 상대의 다른 줄도 함께 끊는 자리를 고릅니다. 셋째, 그래도 여럿이면 내 돌이 이어지는 쪽을 고릅니다.": [
+"When there are two or three places to block, choose like this. First, keep only the points that leave your opponent no continuous fours. Second, among those, pick one that also cuts another of their lines. Third, if you still have a choice, take the side where your own stones connect.",
+"止める点が二つか三つあるときは、次の順で選びます。一、止めたあとに相手の四追いが残らない点だけを残します。二、その中から、相手の別の線も一緒に断つ点を選びます。三、それでも迷うなら、自分の石がつながる側を選びます。",
+"有两三个点可以挡时，按下面的顺序选择。第一，只留下挡完之后对手没有连续冲四的点。第二，从中选能同时切断对手另一条线的点。第三，如果还有几个可选，就选能连上自己棋子的一边。"
+],
+"대개 첫째 기준에서 답이 하나로 줄어듭니다. 아래 문제들은 막을 수 있어 보이는 자리가 여럿이지만, 하나나 둘을 빼면 모두 집니다. 막고 나서 상대의 다음 공격까지 읽어 보세요.": [
+"Usually the first rule is enough to leave just one answer. In the problems below, several points look like they would hold, but all except one or two lose. After you block, read your opponent's next attack as well.",
+"たいていは、一つ目の条件だけで答えが絞られます。次の問題では、止められそうな点がいくつも見えますが、一つか二つを除いてすべて負けます。止めたあと、相手の次の攻めまで読んでみてください。",
+"大多数情况下，用第一条就能把答案缩小到一个。下面这些题，看起来能挡的点有好几个，但除了其中一两个，其余都会输。挡完之后，还要算到对手的下一波进攻。"
+],
+"막은 뒤 연속 4가 남지 않는 자리만 남긴다": [
+"Keep only the blocks that leave no continuous fours",
+"止めたあとに四追いが残らない点だけを残す",
+"只留下挡完后对方没有连续冲四的点"
+],
+"다른 줄도 함께 끊는 쪽을 고른다": [
+"Prefer the side that also cuts another line",
+"別の線も一緒に断てる側を選ぶ",
+"选能同时切断另一条线的一边"
+],
+"그다음이 내 돌이 이어지는 쪽이다": [
+"After that, choose the side that connects your stones",
+"その次が、自分の石がつながる側",
+"然后才是能连上自己棋子的一边"
+],
+"막으면서 공격하기": [
+"Attacking while you defend",
+"守りながら攻める",
+"边挡边攻"
+],
+"막을 자리가 여럿이면 내 돌과 이어지는 쪽을 고릅니다. 막는 수가 내 열린 3이나 4가 되면 순서가 나에게 넘어옵니다. 오목에서는 이 '순서'가 돌 하나보다 비쌉니다.": [
+"When you can block in several places, choose the one that connects with your own stones. If the block makes an open three or a four, the initiative passes to you. In gomoku, the initiative is worth more than a stone.",
+"止める点がいくつかあるなら、自分の石とつながる方を選びます。止める手が自分の三や四になれば、先手が自分に移ります。五目並べでは、この「先手」が石一つより価値があります。",
+"可以挡的点有好几个时，要选能和自己棋子连上的那个。如果挡的一手成了自己的活三或四，先手就转到你这边了。在五子棋里，这个“先手”比一颗棋子更值钱。"
+],
+"백은 세 곳 가운데 어디를 막을까요? 백의 G9와 F10을 보세요.": [
+"Which of the three points should White choose? Look at White's G9 and F10.",
+"白は三か所のうち、どこで止めるべきでしょう？白のG9とF10を見てください。",
+"白棋应该挡三个点中的哪一个？注意看白棋的G9和F10。"
+],
+"H8은 띈 3의 가운데이면서 G9, F10과 한 대각선입니다. 막는 수가 그대로 백의 열린 3이 되어 이번에는 흑이 막아야 합니다.": [
+"H8 is the gap in the split three, and it lies on the same diagonal as G9 and F10. The block itself becomes an open three for White, so now Black has to respond.",
+"H8は飛び三の間で、G9、F10と同じ斜めの線上にもあります。止める手がそのまま白の三になるので、今度は黒が止める番です。",
+"H8既是跳三的中间，又和G9、F10在同一条斜线上。挡的这一手直接成了白棋的活三，接下来就轮到黑棋来挡了。"
+],
+"막는 돌이 내 3이 되면 순서가 넘어온다": [
+"If your block makes a three, you take the initiative",
+"止める石が自分の三になれば、先手が移る",
+"挡的棋子成了自己的三，先手就转过来了"
+],
+"순서는 돌 하나보다 비싸다": [
+"The initiative is worth more than a stone",
+"先手は石一つより価値がある",
+"先手比一颗棋子更值钱"
+],
+"막기 전에 내 돌부터 본다": [
+"Look at your own stones before you block",
+"止める前に、自分の石を見る",
+"挡之前，先看看自己的棋子"
+],
+"4로 버티기": [
+"Holding on with fours",
+"四でしのぐ",
+"用冲四撑下去"
+],
+"막을 곳이 두 군데라 졌다고 생각될 때, 마지막 희망은 내 4입니다. 4를 두어 상대를 막게 하고, 그 돌로 상대의 줄 하나를 끊으면 살아날 수 있습니다.": [
+"When there are two places to block and all seems lost, your own four is your last hope. Force your opponent to block, use that stone to cut one of their lines, and you may survive.",
+"止める点が二つあって負けたと思ったとき、最後の望みは自分の四です。四を打って相手に止めさせ、その石で相手の線を一つ断てば、助かることがあります。",
+"有两个点要挡，觉得已经输了的时候，自己的四就是最后的希望。冲四逼对手来挡，再用那颗棋子切断对手的一条线，就有可能活下来。"
+],
+"그래서 막힌 3은 공격 재료일 뿐 아니라 생명줄이기도 합니다. 앞에서 '4를 아껴라'고 한 까닭이 하나 더 있는 셈입니다.": [
+"So a closed three is not just material for attack. It is also a lifeline. That is one more reason to save your fours, as an earlier lesson said.",
+"ですから剣先は、攻めの材料であると同時に命綱でもあります。前に「四を無駄に打たない」と学んだ理由が、ここにもう一つあるわけです。",
+"所以眠三不只是进攻的材料，也是救命的绳索。前面说过要“珍惜你的四”，这就是另一个理由。"
+],
+"두 겹 위협에는 내 4로 버틴다": [
+"Hold off a double threat with your own four",
+"二重の狙いは、自分の四でしのぐ",
+"面对双重威胁，用自己的四来撑"
+],
+"4로 상대의 줄 하나를 끊는다": [
+"Use the four to cut one of their lines",
+"四で相手の線を一つ断つ",
+"用冲四切断对方的一条线"
+],
+"그래서 막힌 3을 아껴 둔다": [
+"That is why you keep closed threes in reserve",
+"だから剣先は取っておく",
+"所以要把眠三留着"
+],
+"막는 척하며 공격으로": [
+"Turning defense into attack",
+"止めるふりをして攻める",
+"以守为攻"
+],
+"수비만 하면 언젠가 집니다. 막는 돌이 내 열린 2나 3을 만들게 하면, 상대는 공격을 잇지 못하고 막아야 합니다. 이때 순서가 넘어옵니다.": [
+"If you only defend, you will lose sooner or later. Make your blocks build open twos and threes, and your opponent will have to stop attacking and respond. That is the moment the initiative changes hands.",
+"守ってばかりでは、いつか負けます。止める石で自分の二や三を作れば、相手は攻めを続けられず、受けに回るしかありません。このとき先手が入れ替わります。",
+"只守不攻，迟早会输。让挡的棋子做出自己的活二或活三，对手就没法继续进攻，只能转为防守。先手就在这时易主。"
+],
+"백 차례입니다. 흑의 열린 3을 막으세요.": [
+"White to play. Stop Black's open three.",
+"白番です。黒の三を止めてください。",
+"轮到白棋。请挡住黑棋的活三。"
+],
+"G8과 K8 모두 막는 자리입니다. 둘 가운데 내 돌과 가까워 다음 공격에 쓰일 돌이 되는 쪽을 고르는 것이 요령입니다. 여기서는 K9와 붙는 K8이 그런 자리입니다.": [
+"Both G8 and K8 stop it. The trick is to choose the one near your own stones, so it can help your next attack. Here that is K8, which touches K9.",
+"G8でもK8でも止まります。コツは、自分の石に近く、次の攻めに使える方を選ぶことです。ここではK9とつながるK8がその点です。",
+"G8和K8都能挡住。诀窍是选离自己棋子近、下一步进攻用得上的那个点。这里紧挨着K9的K8就是这样的点。"
+],
+"순서를 빼앗았으면 바로 몰아붙이지 말고, 먼저 상대에게 남은 위협이 있는지 확인합니다. 상대의 막힌 3이 남아 있으면 되받는 4가 됩니다.": [
+"Once you take the initiative, do not rush in. First check whether your opponent still has threats. Any closed three they have left can turn into a counter-four.",
+"先手を奪っても、すぐに攻めかからず、まず相手に狙いが残っていないかを確かめます。相手の剣先が残っていれば、四で切り返されます。",
+"抢到先手以后，不要马上猛攻，先确认对手还有没有威胁。对手如果还留着眠三，就会用冲四反击。"
+],
+"막으면서 내 돌을 잇는다": [
+"Connect your own stones as you block",
+"止めながら自分の石をつなぐ",
+"一边挡，一边连上自己的棋子"
+],
+"순서를 얻으면 남은 위협부터 확인한다": [
+"When you gain the initiative, check for remaining threats",
+"先手を取ったら、残っている狙いから確かめる",
+"拿到先手后，先确认剩下的威胁"
+],
+"수비만으로는 이길 수 없다": [
+"You cannot win by defense alone",
+"守るだけでは勝てない",
+"光靠防守赢不了"
+],
+"초반 수비의 두 원칙": [
+"Two rules for early defense",
+"序盤の守りの二つの原則",
+"开局防守的两条原则"
+],
+"첫째, 붙여서 막습니다. 멀리 떨어진 돌은 상대의 줄을 끊지 못합니다. 둘째, 상대의 열린 2가 세 개가 되기 전에 끊습니다. 열린 2가 두 방향으로 만나는 점이 다음 쌍삼, 사삼 자리입니다.": [
+"First, block close. A stone placed far away does not cut your opponent's lines. Second, break things up before they have three open twos. The point where open twos meet in two directions is their next double-three or four-three.",
+"一つ目は、近くで止めることです。離れた石では相手の線を断てません。二つ目は、相手の二が三つになる前に断つことです。二が二方向から交わる点が、次の三々や四三の点になります。",
+"第一，贴着挡。离得远的棋子切不断对手的线。第二，在对手的活二增加到三个之前就切断。活二从两个方向相交的点，就是下一个双三或四三点。"
+],
+"흑의 대각선 열린 3입니다. 백으로 막으세요.": [
+"Black has a diagonal open three. Play White and stop it.",
+"黒の斜めの三です。白で止めてください。",
+"黑棋有一个斜线上的活三。请执白挡住。"
+],
+"대각선은 넓게 퍼지므로 가로세로보다 먼저 막아야 할 때가 많습니다.": [
+"Diagonals spread out quickly, so they often have to be stopped before rows and columns.",
+"斜めは広く伸びるので、縦や横より先に止めなければならないことが多くあります。",
+"斜线展开得很快，所以往往要比横线和竖线更早去挡。"
+],
+"붙여서 막는다": [
+"Block close",
+"近くで止める",
+"贴着挡"
+],
+"열린 2가 셋이 되기 전에 끊는다": [
+"Break it up before there are three open twos",
+"相手の二が三つになる前に断つ",
+"在活二变成三个之前切断"
+],
+"대각선 3을 먼저 본다": [
+"Look at diagonal threes first",
+"斜めの三を先に見る",
+"先看斜线上的三"
+],
+"5부 시험": [
+"Part 5 exam",
+"第5部 テスト",
+"第5部分 测验"
+],
+"6부 모양과 초반": [
+"Part 6: Shape and the opening",
+"第6部 形と序盤",
+"第6部分 棋形与开局"
+],
+"싸우기 전에 이미 유리하게": [
+"Get ahead before the fight begins",
+"戦いの前に優位に立ちます",
+"开战之前就取得优势"
+],
+"좋은 모양": [
+"Good shape",
+"良い形",
+"好的棋形"
+],
+"돌은 여러 방향으로 이어질수록 강합니다. 마름모꼴로 놓인 네 돌은 가로, 세로, 두 대각선에 모두 열린 2를 만듭니다. 적은 돌로 가장 많은 줄을 만드는 모양입니다.": [
+"Stones are stronger when they connect in many directions. Four stones in a diamond make open twos across, down and on both diagonals. No other shape makes so many lines with so few stones.",
+"石は、多くの方向につながるほど強くなります。ひし形に置いた四つの石は、横、縦、二本の斜めのすべてに二を作ります。少ない石で最も多くの線を作れる形です。",
+"棋子能连的方向越多，就越强。摆成菱形的四颗棋子，在横线、竖线和两条斜线上都形成活二。这是用最少的棋子形成最多连线的棋形。"
+],
+"반대로 한 줄로만 늘어선 돌이나 상대 돌에 둘러싸인 돌은 힘이 약합니다. 같은 네 돌이라도 줄 수가 다릅니다.": [
+"Stones strung out in a single line, or boxed in by enemy stones, are weak. The same four stones can make very different numbers of lines.",
+"反対に、一列に並んだだけの石や、相手の石に囲まれた石は弱い石です。同じ四つの石でも、作れる線の数が違います。",
+"相反，只排成一条线的棋子，或者被对方包围的棋子，力量就很弱。同样是四颗棋子，能形成的连线数量并不一样。"
+],
+"네모꼴로 뭉친 돌은 모서리만 막혀도 뻗을 곳이 줄어듭니다.": [
+"Stones packed into a square lose room to grow as soon as a corner is blocked.",
+"四角く固まった石は、角を止められただけで伸びる場所が減ります。",
+"挤成方块的棋子，只要一角被堵，能发展的地方就少了。"
+],
+"초반에 내 돌을 늘릴 때 더 넓게 쓰이는 모양은?": [
+"Which shape is more useful when you add stones early in the game?",
+"序盤に石を増やすとき、より広く使えるのはどの形でしょう？",
+"开局增加棋子时，哪种棋形用处更大？"
+],
+"대각선과 한 칸 띄기는 한 줄을 막혀도 다른 줄이 남습니다. 붙인 돌은 쉽게 막힙니다.": [
+"With diagonals and one-point gaps, other lines remain even when one is blocked. Stones that touch are easy to block.",
+"斜めや一間トビなら、一本止められても別の線が残ります。くっついた石は簡単に止められます。",
+"走斜线或隔一格下，即使一条线被挡，还有别的线。紧挨着的棋子很容易被挡住。"
+],
+"가로세로로 붙인 돌": [
+"Stones touching side by side",
+"縦横にくっついた石",
+"横竖紧挨着的棋子"
+],
+"대각선이나 한 칸 띄운 돌": [
+"Diagonal stones, or stones one point apart",
+"斜め、または一つ空けた石",
+"斜线或隔一格的棋子"
+],
+"멀리 떨어진 돌": [
+"Stones far apart",
+"遠く離れた石",
+"离得很远的棋子"
+],
+"여러 방향으로 이어지는 모양이 강하다": [
+"Shapes that connect in many directions are strong",
+"多くの方向につながる形が強い",
+"能往多个方向连的棋形更强"
+],
+"마름모꼴이 줄을 가장 많이 만든다": [
+"A diamond makes the most lines",
+"ひし形が最も多くの線を作る",
+"菱形能形成最多的连线"
+],
+"뭉친 네모꼴은 약하다": [
+"A packed square is weak",
+"固まった四角形は弱い",
+"挤成方块的棋形很弱"
+],
+"열린 2의 세 가지 얼굴": [
+"Three kinds of open two",
+"二の三つの形",
+"活二的三种样子"
+],
+"열린 3의 재료는 열린 2입니다. 붙은 2, 한 칸 띈 2, 두 칸 띈 2가 모두 다음 수에 열린 3이 됩니다. 두 칸 띈 2는 상대가 눈치채지 못하는 일이 많습니다.": [
+"An open three grows from an open two. Two stones side by side, one point apart or two points apart can all become an open three on the next move. Opponents often fail to notice the two-point gap.",
+"三の材料になるのが「二」です。くっついた二、一つ空いた二、二つ空いた二は、どれも次の手で三になります。二つ空いた二は、相手に気づかれないことがよくあります。",
+"活三的材料是活二。紧挨着的二、隔一格的二、隔两格的二，下一手都能变成活三。隔两格的二，对手常常注意不到。"
+],
+"두 칸 띈 2를 열린 3으로 키우세요.": [
+"Turn the two stones with a two-point gap into an open three.",
+"二つ空いた二を三にしてください。",
+"把隔两格的二变成活三。"
+],
+"어느 쪽이든 H8부터 K8까지 네 칸 안에 셋이 들어가 띈 3이 됩니다.": [
+"Either way, three stones end up within the four points from H8 to K8, which makes a split three.",
+"どちらに打っても、H8からK8までの四マスの中に石が三つ入り、飛び三になります。",
+"无论下在哪边，从H8到K8的四格里都有三颗棋子，形成跳三。"
+],
+"열린 2가 두 줄로 만나는 점이 다음 쌍삼이나 사삼의 씨앗입니다. 초반에는 '열린 2를 몇 개 가졌나'로 형세를 어림잡을 수 있습니다. 내가 둘 많으면 대체로 유리합니다.": [
+"Where two open twos meet, a future double-three or four-three is waiting. Early in the game, you can judge the position by counting open twos. If you have two more than your opponent, you are usually ahead.",
+"二つの二が交わる点は、次の三々や四三の種です。序盤は「二をいくつ持っているか」で形勢の見当がつきます。相手より二つ多ければ、だいたい有利です。",
+"两个活二相交的点，就是下一个双三或四三的种子。开局时，可以用“手里有几个活二”来估计形势。比对手多两个，通常就占优势。"
+],
+"같은 수로 열린 2를 늘린다면 어떻게 늘리는 것이 좋을까요?": [
+"If one move can give you more open twos, how should you add them?",
+"同じ一手で二を増やすなら、どう増やすのがよいでしょう？",
+"同样一手棋要增加活二，怎么增加更好？"
+],
+"다른 방향으로 늘려야 만나는 점이 생깁니다. 한 줄에 몰면 하나만 막아도 모두 막힙니다.": [
+"Crossing points only appear when you grow in different directions. If everything is on one line, a single block stops it all.",
+"違う方向に増やしてこそ、交わる点が生まれます。一本の線に集めると、一か所止められただけで全部止まってしまいます。",
+"往不同的方向增加，才会有交叉点。都挤在一条线上，挡住一处就全都断了。"
+],
+"한 줄에 몰아서": [
+"All on one line",
+"一本の線に集めて",
+"都放在一条线上"
+],
+"서로 다른 방향으로": [
+"In different directions",
+"互いに違う方向に",
+"往不同的方向"
+],
+"판 구석에": [
+"In a corner of the board",
+"盤の隅に",
+"放在棋盘的角落"
+],
+"붙은 2, 한 칸, 두 칸 띈 2가 모두 열린 2다": [
+"Side by side, one apart, two apart: all are open twos",
+"くっついても、一つ空いても、二つ空いても二",
+"紧挨着、隔一格、隔两格，都是活二"
+],
+"다른 방향으로 늘린다": [
+"Grow in different directions",
+"違う方向に増やす",
+"往不同的方向增加"
+],
+"열린 2의 수로 형세를 어림잡는다": [
+"Count open twos to judge the position",
+"二の数で形勢を見積もる",
+"用活二的数量估计形势"
+],
+"급소: 서로가 두고 싶은 자리": [
+"Key points: where both players want to play",
+"急所：お互いが打ちたい点",
+"要点：双方都想下的地方"
+],
+"내가 두면 좋은 자리는 대개 상대가 두어도 좋은 자리입니다. 내 줄이 둘 이상 이어지고 상대 줄도 둘 이상 끊는 점을 '급소'라고 합니다. 마땅한 공격이 없을 때는 급소를 두세요.": [
+"A point that is good for you is usually good for your opponent too. A point that joins two or more of your lines and cuts two or more of theirs is called a \"key point\". When you have no good attack, play a key point.",
+"自分にとって良い点は、たいてい相手にとっても良い点です。自分の線を二本以上つなぎ、相手の線も二本以上断つ点を「急所」といいます。適当な攻めがないときは、急所に打ちましょう。",
+"对自己好的点，通常对对手也好。能连上自己两条以上的线，又能切断对手两条以上的线，这样的点叫作“要点”。没有合适的进攻时，就下要点。"
+],
+"게임 화면에서 '추천 수 보기'를 켜면 엔진이 고른 급소와 이유를 볼 수 있습니다. 내가 먼저 하나를 고른 뒤 켜서 견주어 보는 것이 가장 좋은 연습입니다.": [
+"Turn on \"Show best moves\" during a game to see the key points the engine picks and why. The best practice is to choose a move yourself first, then turn it on and compare.",
+"対局画面で「おすすめの手を表示」をオンにすると、エンジンが選んだ急所とその理由を見られます。まず自分で一つ選び、それから表示して比べるのが最も良い練習です。",
+"在对局画面打开“显示推荐落点”，就能看到引擎选出的要点和理由。先自己选一个点，再打开来比较，是最好的练习。"
+],
+"서로가 두고 싶은 자리가 급소다": [
+"A key point is one both players want",
+"お互いが打ちたい点が急所",
+"双方都想下的地方就是要点"
+],
+"내 줄을 잇고 상대 줄을 끊는 점이다": [
+"It joins your lines and cuts your opponent's",
+"自分の線をつなぎ、相手の線を断つ点",
+"既连上自己的线，又切断对方的线"
+],
+"추천 수와 견주며 연습한다": [
+"Practice by comparing with the best moves",
+"おすすめの手と比べながら練習する",
+"和推荐落点比较着练习"
+],
+"순서를 쥐는 법": [
+"Holding the initiative",
+"先手を握る",
+"掌握先手"
+],
+"상대가 막느라 바쁘면 내가 순서를 쥔 것입니다. 열린 3과 4는 순서를 지키고, 조용한 수는 순서를 넘깁니다. 공격이 끊길 것 같으면 마지막 위협을 다 쓰지 말고 한 번 모양을 넓혀 두세요.": [
+"If your opponent is busy blocking, you have the initiative. Open threes and fours keep it, and quiet moves give it away. When your attack looks like it will run out, do not spend your last threat. Take a move to widen your shape instead.",
+"相手が止めるのに忙しいなら、先手は自分にあります。三と四は先手を保ち、静かな手は先手を渡します。攻めが途切れそうなら、最後の狙いまで使い切らず、一度形を広げておきましょう。",
+"如果对手忙着防守，先手就在你手里。活三和四能保持先手，不带威胁的棋会把先手交出去。当进攻快要断掉时，不要把最后的威胁用完，先下一手扩大棋形。"
+],
+"몰아붙였지만 이기는 길은 보이지 않습니다. 어떻게 할까요?": [
+"You have been pushing hard, but you cannot see a win. What should you do?",
+"攻め続けましたが、勝つ道が見えません。どうしますか？",
+"一路猛攻，却看不到胜路。该怎么办？"
+],
+"위협을 다 써 버리면 상대 돌만 좋은 자리에 놓입니다. 남겨 둔 위협은 상대를 계속 묶어 둡니다.": [
+"If you spend all your threats, you only give your opponent well-placed stones. A threat held in reserve keeps them tied down.",
+"狙いを使い切ると、相手の石が良い場所に増えるだけです。残しておいた狙いは、相手を縛り続けます。",
+"把威胁全部用完，只会让对手的棋子占到好位置。留着的威胁，会一直牵制对手。"
+],
+"이기는 길이 없어도 3을 모두 둔다": [
+"Play every three I have, win or not",
+"勝つ道がなくても、三をすべて打つ",
+"没有胜路也把三全下完"
+],
+"위협을 남기고 급소를 둔다": [
+"Keep my threats and play a key point",
+"狙いを残して急所に打つ",
+"留着威胁，去下要点"
+],
+"멀리 새로 시작한다": [
+"Start again somewhere far away",
+"遠くで新しく始める",
+"到远处重新开始"
+],
+"상대가 막게 만들면 순서를 쥔 것이다": [
+"If your opponent must block, you have the initiative",
+"相手に止めさせているうちは、先手が自分にある",
+"对手不得不挡，先手就在你手里"
+],
+"마지막 위협은 남겨 둔다": [
+"Keep your last threat in reserve",
+"最後の狙いは残しておく",
+"把最后的威胁留着"
+],
+"막히면 모양을 넓힌다": [
+"If you get stuck, widen your shape",
+"行き詰まったら形を広げる",
+"走不通时，就扩大棋形"
+],
+"첫 세 수와 26주형": [
+"The first three moves and the 26 openings",
+"最初の三手と26の珠型",
+"前三手与26种开局"
+],
+"흑의 첫 수는 가운데, 백의 둘째 수는 그 옆입니다. 바로 옆에 붙이면 '직접', 대각선으로 붙이면 '간접'이라고 합니다. 흑의 셋째 수까지 놓인 모양이 모두 26가지이고, 저마다 이름이 있습니다.": [
+"Black starts in the center, and White answers right beside it. If White plays directly next to it, the opening is called \"direct\". If White plays diagonally, it is \"indirect\". Together with Black's third move, this gives 26 patterns, and each one has a name.",
+"黒の一手目は中央、白の二手目はその隣です。縦横の隣に打つと「直接」、斜めに打つと「間接」といいます。黒の三手目までの形は全部で26種類あり、それぞれに名前がついています。",
+"黑棋第一手下在中央，白棋第二手下在旁边。紧挨着横竖方向下叫“直指”，斜着下叫“斜指”。到黑棋第三手为止，一共有26种棋形，每一种都有名字。"
+],
+"흑이 셋째 수를 어디에 두느냐로 승부가 크게 기웁니다. 렌주룰에서도 화월과 포월은 흑이 끝까지 이기는 길이 알려져 있고, 유성(직접)과 혜성은 백이 이기는 모양으로 알려져 있습니다.": [
+"Black's third move can tilt the game a great deal. Even under renju rules, Black is known to have a winning line in Kagetsu and Hogetsu, while Yusei and Suisei are known as winning patterns for White.",
+"黒が三手目をどこに打つかで、形勢は大きく傾きます。連珠のルールでも、花月と浦月は黒が最後まで勝つ手順が知られています。遊星と彗星は、白が勝つ形として知られています。",
+"黑棋第三手下在哪里，会让胜负明显倾斜。即使在连珠规则下，花月和浦月也有已知的黑棋必胜走法，而游星和彗星则被认为是白棋必胜的棋形。"
+],
+"이 모양이 화월입니다.": [
+"This pattern is Kagetsu.",
+"この形が花月です。",
+"这个棋形就是花月。"
+],
+"이 모양이 포월입니다. 강의 첫 화면의 '주형 사전'에서 26가지를 모두 놓아 보고, 그 장면부터 컴퓨터와 둘 수 있습니다. 화월과 포월, 두 가지부터 익히세요.": [
+"This pattern is Hogetsu. In \"Opening guide\" on the Lessons screen, you can lay out all 26 patterns and play on against the computer from any of them. Start by learning just two: Kagetsu and Hogetsu.",
+"この形が浦月です。レッスン画面の「珠型事典」では、26の形をすべて並べてみることができ、その場面からコンピューターと対局できます。まずは花月と浦月の二つから覚えましょう。",
+"这个棋形就是浦月。在课程页面的“开局词典”里，可以把26种开局全部摆出来看，还能从那个局面开始和电脑对局。先从花月和浦月这两种学起吧。"
+],
+"첫 세 수로 26가지 주형이 정해진다": [
+"The first three moves form one of 26 patterns",
+"最初の三手で26の珠型が決まる",
+"前三手决定了26种开局"
+],
+"화월과 포월은 흑이 강하다": [
+"Black is strong in Kagetsu and Hogetsu",
+"花月と浦月は黒が強い",
+"花月和浦月对黑棋有利"
+],
+"두 가지부터 익힌다": [
+"Start by learning two",
+"まず二つから覚える",
+"先学会两种"
+],
+"화월: 흑의 첫 번째 무기": [
+"Kagetsu: Black's first weapon",
+"花月：黒の第一の武器",
+"花月：黑棋的第一件武器"
+],
+"화월은 백이 바로 옆에 붙였을 때 흑이 대각선으로 받는 주형입니다. 흑이 이기는 길이 알려져 있을 만큼 강합니다. 백의 넷째 수에 따라 갈래가 나뉩니다. 엔진이 꼽은 세 갈래를 차례로 봅니다.": [
+"In Kagetsu, White plays right beside the first stone and Black answers diagonally. It is so strong that a winning line for Black is known. The game branches depending on White's fourth move. Let's look at the engine's three main lines in turn.",
+"花月は、白がすぐ隣に打ったとき、黒が斜めに受ける珠型です。黒が勝つ手順が知られているほど強力です。白の四手目によって変化が分かれます。エンジンが選んだ三つの変化を順に見ていきましょう。",
+"花月是白棋紧挨着下时，黑棋斜着应的开局。它非常强，黑棋的必胜走法早已为人所知。根据白棋第四手的不同，会有不同的变化。下面依次来看引擎选出的三种变化。"
+],
+"백의 넷째 수가 J10인 갈래입니다. 한 수씩 보며 까닭을 읽어 보세요.": [
+"In this line, White's fourth move is J10. Go through it one move at a time and read the reasons.",
+"白の四手目がJ10の変化です。一手ずつ見ながら、理由を読んでみましょう。",
+"这是白棋第四手下在J10的变化。一步一步地看，并读一读理由。"
+],
+"두 번째 갈래입니다. 흑이 어떤 방향으로 열린 2를 늘리는지 눈여겨보세요.": [
+"Here is the second line. Notice the directions in which Black adds open twos.",
+"二つ目の変化です。黒がどの方向に二を増やしているかに注目してください。",
+"这是第二种变化。注意黑棋在哪些方向上增加活二。"
+],
+"백의 넷째 수가 J8인 갈래입니다. 한 수씩 보며 까닭을 읽어 보세요.": [
+"In this line, White's fourth move is J8. Go through it one move at a time and read the reasons.",
+"白の四手目がJ8の変化です。一手ずつ見ながら、理由を読んでみましょう。",
+"这是白棋第四手下在J8的变化。一步一步地看，并读一读理由。"
+],
+"세 번째 갈래입니다.": [
+"Here is the third line.",
+"三つ目の変化です。",
+"这是第三种变化。"
+],
+"백의 넷째 수가 G7인 갈래입니다. 한 수씩 보며 까닭을 읽어 보세요.": [
+"In this line, White's fourth move is G7. Go through it one move at a time and read the reasons.",
+"白の四手目がG7の変化です。一手ずつ見ながら、理由を読んでみましょう。",
+"这是白棋第四手下在G7的变化。一步一步地看，并读一读理由。"
+],
+"수순을 통째로 외우기보다, 백이 어디를 막든 흑이 '반대쪽에서 열린 2를 하나 더 만든다'는 흐름을 익히세요. 주형 사전에서 화월을 열면 이 장면부터 컴퓨터와 둘 수 있습니다.": [
+"Do not try to memorize every move. Learn the flow instead: wherever White blocks, Black makes another open two on the other side. Open Kagetsu in the opening guide to play on from here against the computer.",
+"手順を丸暗記するより、「白がどこを止めても、黒は反対側にもう一つ二を作る」という流れをつかみましょう。珠型事典で花月を開けば、この場面からコンピューターと対局できます。",
+"不必死记整套走法，要掌握其中的思路：无论白棋挡哪里，黑棋都“在另一边再做一个活二”。在开局词典里打开花月，就能从这个局面开始和电脑对局。"
+],
+"백이 어디를 막든 반대쪽에서 열린 2를 늘린다": [
+"Wherever White blocks, add an open two on the other side",
+"白がどこを止めても、反対側に二を増やす",
+"无论白棋挡哪里，都在另一边增加活二"
+],
+"세 갈래의 흐름을 익힌다": [
+"Learn the flow of the three lines",
+"三つの変化の流れをつかむ",
+"掌握三种变化的思路"
+],
+"사전에서 직접 둔다": [
+"Play it yourself from the opening guide",
+"珠型事典から実際に打ってみる",
+"从开局词典里亲自下一下"
+],
+"포월: 흑의 두 번째 무기": [
+"Hogetsu: Black's second weapon",
+"浦月：黒の第二の武器",
+"浦月：黑棋的第二件武器"
+],
+"포월은 백이 대각선에 두었을 때 흑이 그 아래쪽 대각선으로 벌리는 주형입니다. 화월과 함께 가장 유명하고, 역시 흑이 이기는 길이 알려져 있습니다.": [
+"In Hogetsu, White plays diagonally and Black spreads out on the diagonal below. Along with Kagetsu, it is the most famous opening, and here too a winning line for Black is known.",
+"浦月は、白が斜めに打ったとき、黒がその下側の斜めに広げる珠型です。花月と並んで最も有名で、こちらも黒が勝つ手順が知られています。",
+"浦月是白棋下在斜方向时，黑棋在其下方的斜线上展开的开局。它和花月并列为最有名的开局，同样有已知的黑棋必胜走法。"
+],
+"백의 넷째 수가 J6인 갈래입니다. 한 수씩 보며 까닭을 읽어 보세요.": [
+"In this line, White's fourth move is J6. Go through it one move at a time and read the reasons.",
+"白の四手目がJ6の変化です。一手ずつ見ながら、理由を読んでみましょう。",
+"这是白棋第四手下在J6的变化。一步一步地看，并读一读理由。"
+],
+"두 번째 갈래입니다.": [
+"Here is the second line.",
+"二つ目の変化を見ましょう。",
+"下面是第二种变化。"
+],
+"백의 넷째 수가 G9인 갈래입니다. 한 수씩 보며 까닭을 읽어 보세요.": [
+"In this line, White's fourth move is G9. Go through it one move at a time and read the reasons.",
+"白の四手目がG9の変化です。一手ずつ見ながら、理由を読んでみましょう。",
+"这是白棋第四手下在G9的变化。一步一步地看，并读一读理由。"
+],
+"백의 넷째 수가 H7인 갈래입니다. 한 수씩 보며 까닭을 읽어 보세요.": [
+"In this line, White's fourth move is H7. Go through it one move at a time and read the reasons.",
+"白の四手目がH7の変化です。一手ずつ見ながら、理由を読んでみましょう。",
+"这是白棋第四手下在H7的变化。一步一步地看，并读一读理由。"
+],
+"포월은 돌 셋이 세모꼴로 퍼져 있어 어느 쪽으로든 뻗기 좋습니다. 백으로 둘 때는 흑의 두 돌 사이를 끊는 자리부터 생각하세요.": [
+"In Hogetsu, the three stones spread out in a triangle, so Black can grow in any direction. When you play White, think first about the points that separate Black's two stones.",
+"浦月は三つの石が三角形に広がっているので、どの方向にも伸びやすい形です。白を持ったときは、黒の二つの石の間を断つ点から考えましょう。",
+"浦月的三颗棋子呈三角形展开，往哪个方向都容易发展。执白时，先考虑能切断黑棋两颗棋子的点。"
+],
+"세모꼴로 퍼진 돌을 살린다": [
+"Make the most of the triangle",
+"三角形に広がった石を生かす",
+"用好呈三角形展开的棋子"
+],
+"백은 두 돌 사이를 끊는다": [
+"White separates the two black stones",
+"白は二つの石の間を断つ",
+"白棋要切断黑棋的两颗棋子"
+],
+"백으로 버티는 초반": [
+"Surviving the opening as White",
+"白で序盤をしのぐ",
+"执白时怎样撑过开局"
+],
+"백은 한 수 늦으므로 처음부터 이기려고 하면 안 됩니다. 열 수쯤까지는 흑의 열린 2가 만나는 점을 끊는 데 집중하고, 끊으면서 내 돌을 잇습니다. 흑의 공격이 한 번 끊기면 그때부터 백의 차례입니다.": [
+"White is a move behind, so do not try to win from the start. For the first ten moves or so, concentrate on cutting the points where Black's open twos meet, and connect your own stones as you do it. Once Black's attack breaks down, your turn has come.",
+"白は一手遅れているので、初めから勝とうとしてはいけません。十手目くらいまでは、黒の二が交わる点を断つことに集中し、断ちながら自分の石をつなぎます。黒の攻めが一度途切れたら、そこからが白の番です。",
+"白棋慢了一步，所以不要一开始就想着赢。大约前十手，集中精力切断黑棋活二相交的点，切断的同时连上自己的棋子。黑棋的进攻一旦断掉，就轮到白棋发力了。"
+],
+"렌주룰에서는 시간이 백의 편입니다. 돌이 많아질수록 흑에게 금수 자리가 늘기 때문입니다. 그래서 백은 급하게 맞서기보다 길게 끄는 쪽이 좋습니다.": [
+"Under renju rules, time is on White's side. The more stones there are, the more points are forbidden to Black. So White does better to play a long game than to rush into a fight.",
+"連珠では、時間は白の味方です。石が増えるほど、黒の禁手の点も増えるからです。ですから白は、急いで戦うより、長く引っ張る方が得です。",
+"在连珠规则下，时间站在白棋这边。棋子越多，黑棋的禁手点也越多。所以白棋与其急着对攻，不如把棋局拖长。"
+],
+"백의 초반 방침으로 알맞은 것은?": [
+"What is a good plan for White in the opening?",
+"白の序盤の方針として正しいのは？",
+"白棋的开局方针，哪一个合适？"
+],
+"끊으면서 잇는 것이 백 초반의 전부라고 해도 됩니다.": [
+"Cut and connect. That is almost all White needs to know in the opening.",
+"断ちながらつなぐ。白の序盤は、これがすべてといってもよいほどです。",
+"边切断边连接，可以说就是白棋开局的全部。"
+],
+"흑의 열린 2가 만나는 점을 끊는다": [
+"Cut the points where Black's open twos meet",
+"黒の二が交わる点を断つ",
+"切断黑棋活二相交的点"
+],
+"멀리 떨어진 곳에 내 진영을 만든다": [
+"Build my own camp far away",
+"遠く離れた所に自分の陣地を作る",
+"在远处经营自己的阵地"
+],
+"첫 열 수 안에 승부를 건다": [
+"Go for a win within the first ten moves",
+"最初の十手以内に勝負をかける",
+"在前十手之内决胜负"
+],
+"초반에는 끊으면서 잇는다": [
+"In the opening, cut and connect",
+"序盤は、断ちながらつなぐ",
+"开局时，边切断边连接"
+],
+"길게 끌수록 백이 좋다": [
+"The longer the game, the better for White",
+"長引くほど白が良い",
+"棋局拖得越长，对白棋越有利"
+],
+"흑의 공격이 끊기면 공격으로 바꾼다": [
+"When Black's attack breaks down, switch to attack",
+"黒の攻めが途切れたら、攻めに転じる",
+"黑棋的进攻断掉后，转为进攻"
+],
+"6부 시험": [
+"Part 6 exam",
+"第6部 テスト",
+"第6部分 测验"
+],
+"7부 렌주룰": [
+"Part 7: Renju rules",
+"第7部 連珠のルール",
+"第7部分 连珠规则"
+],
+"금수를 피하고 이용합니다": [
+"Avoid forbidden moves, and use them",
+"禁手を避け、そして利用します",
+"避开禁手，也利用禁手"
+],
+"흑의 세 가지 금수": [
+"Black's three forbidden moves",
+"黒の三つの禁手",
+"黑棋的三种禁手"
+],
+"렌주룰에서는 먼저 두는 흑이 너무 유리해서 흑에게만 금수를 둡니다. 쌍삼, 사사, 여섯 개 이상(장목)입니다. 백은 아무 제한이 없고 여섯 개로도 이깁니다.": [
+"Moving first is such a big advantage that renju places limits on Black only. Black may not play a double-three, a double-four or an overline, which is six or more in a row. White has no limits and wins with six as well.",
+"連珠では、先に打つ黒が有利すぎるため、黒にだけ禁手があります。三々、四々、そして六つ以上並ぶ長連です。白には制限がなく、六つ並べても勝ちです。",
+"在连珠规则中，由于先下的黑棋优势太大，所以只给黑棋设了禁手：双三、双四，以及六子或六子以上的长连。白棋没有任何限制，连成六子也算赢。"
+],
+"장목은 여섯 개 이상이 이어지는 수입니다. 아래에서 H8을 채우면 여섯 개라서 둘 수 없습니다.": [
+"An overline is a line of six or more stones. Below, filling H8 would make six, so Black may not play there.",
+"長連は、六つ以上の石が並ぶ手です。下の図でH8を埋めると六つになるので、黒は打てません。",
+"长连是指六颗或更多棋子连成一线。下图中，补上H8就成了六子，所以黑棋不能下。"
+],
+"사삼은 금수가 아닙니다. 4 하나와 3 하나이기 때문입니다. 흑의 주무기가 사삼인 까닭입니다.": [
+"A four-three is not forbidden, because it is one four and one three. That is why it is Black's main weapon.",
+"四三は禁手ではありません。四が一つ、三が一つだからです。黒の主力が四三であるのは、このためです。",
+"四三不是禁手，因为它只有一个四和一个三。这也是四三成为黑棋主要武器的原因。"
+],
+"흑 차례입니다. H8은 세로로도 돌이 모여 있습니다. 두어도 될까요? 이기는 수를 두세요.": [
+"Black to play. There are stones on the vertical line through H8 as well. Is it allowed? Play the winning move.",
+"黒番です。H8は縦にも石が集まっています。打ってもよいでしょうか？勝つ手を打ってください。",
+"轮到黑棋。经过H8的竖线上也有不少棋子。可以下吗？请下出取胜的一手。"
+],
+"다섯은 금수보다 먼저입니다. 정확히 다섯이 되면 다른 줄이 쌍삼이나 사사여도 이깁니다.": [
+"Five comes before any forbidden move. If you make exactly five, you win, even if other lines form a double-three or a double-four.",
+"五は禁手より優先されます。ちょうど五つ並べば、ほかの線が三々や四々になっていても勝ちです。",
+"五连优先于禁手。只要刚好连成五子，即使其他线上形成了双三或双四，也是赢棋。"
+],
+"흑은 쌍삼, 사사, 장목을 둘 수 없다": [
+"Black may not play a double-three, double-four or overline",
+"黒は三々、四々、長連を打てない",
+"黑棋不能下双三、双四和长连"
+],
+"사삼은 둘 수 있다": [
+"A four-three is allowed",
+"四三は打てる",
+"四三可以下"
+],
+"정확히 다섯은 금수보다 먼저다": [
+"Exactly five beats any forbidden move",
+"ちょうど五なら、禁手より優先される",
+"刚好五连，优先于禁手"
+],
+"가짜 3 알아보기": [
+"Spotting a false three",
+"見せかけの三を見分ける",
+"识别假活三"
+],
+"세 돌이 이어졌다고 모두 열린 3은 아닙니다. 다음 수에 열린 4가 될 수 없으면 금수를 따질 때 3으로 세지 않습니다.": [
+"Three stones in a row are not always an open three. If they cannot become an open four on the next move, they do not count as a three when judging forbidden moves.",
+"三つの石が並んでいても、すべてが三になるわけではありません。次の手で棒四にできなければ、禁手を判定するときに三とは数えません。",
+"三颗棋子连在一起，不一定都是活三。如果下一手不能变成活四，判断禁手时就不算三。"
+],
+"세로줄은 위아래로 한 칸씩 떨어진 J12와 J6에 백이 있어 열린 4가 될 수 없습니다. 그래서 J8은 쌍삼이 아니고 흑이 둘 수 있습니다.": [
+"White has stones on J12 and J6, one point beyond each end of the column, so it can never become an open four. That means J8 is not a double-three, and Black may play there.",
+"縦の列は、上下に一つずつ離れたJ12とJ6に白石があるため、棒四にはなりません。ですからJ8は三々ではなく、黒が打てます。",
+"竖线的上下两边，各隔一格的J12和J6都有白子，所以不可能变成活四。因此J8不是双三，黑棋可以下。"
+],
+"이번에는 J12에만 백이 있습니다. J8은 금수일까요?": [
+"This time White only has J12. Is J8 forbidden?",
+"今度は白石がJ12にしかありません。J8は禁手でしょうか？",
+"这次只有J12有白子。J8是禁手吗？"
+],
+"J7에 두면 J7부터 J10까지 네 개가 되고 J6과 J11이 비어 있습니다. 열린 4가 될 수 있으므로 진짜 3이고, 쌍삼 금수입니다.": [
+"Playing J7 next would make four stones from J7 to J10, with J6 and J11 both empty. It can become an open four, so it is a real three, and J8 is a forbidden double-three.",
+"次にJ7に打つとJ7からJ10まで四つ並び、J6とJ11が空いています。棒四になれるので本物の三であり、J8は三々の禁手です。",
+"下一手下在J7，从J7到J10就有四颗棋子，而J6和J11都空着。它能变成活四，所以是真正的活三，J8就是双三禁手。"
+],
+"금수다": [
+"It is forbidden",
+"禁手である",
+"是禁手"
+],
+"둘 수 있다": [
+"It is allowed",
+"打てる",
+"可以下"
+],
+"헷갈릴 때는 판에 표시되는 ×를 보세요. 이 게임은 금수를 엔진이 정확히 판정합니다. 익숙해지면 표시가 나오기 전에 먼저 맞혀 보는 것도 좋은 연습입니다.": [
+"When you are not sure, look for the × marks on the board. The engine judges forbidden moves exactly. Once you are used to them, try to guess the points before the marks appear.",
+"迷ったときは、盤に出る×印を見てください。このゲームでは、禁手をエンジンが正確に判定します。慣れてきたら、印が出る前に自分で当ててみるのも良い練習です。",
+"拿不准的时候，看看棋盘上的×标记。这个游戏由引擎准确判定禁手。熟练以后，在标记出现之前自己先猜一猜，也是很好的练习。"
+],
+"열린 4가 될 수 없는 3은 세지 않는다": [
+"A three that cannot become an open four does not count",
+"棒四になれない三は数えない",
+"不能变成活四的三，不算三"
+],
+"한 칸 떨어진 상대 돌이 3을 가짜로 만든다": [
+"An enemy stone one point away can make a three false",
+"一つ離れた相手の石が、三を見せかけにする",
+"隔一格的对方棋子，会让三变成假的"
+],
+"× 표시가 나오기 전에 먼저 맞혀 본다": [
+"Guess first, before the × marks appear",
+"×印が出る前に、自分で当ててみる",
+"在×标记出现之前，先自己猜"
+],
+"장목을 거꾸로 이용하기": [
+"Turning the overline against Black",
+"長連を逆手に取る",
+"反过来利用长连"
+],
+"흑의 4라도 다섯이 되는 자리가 장목이면 4가 아닙니다. 흑은 그 자리에 둘 수 없으니 백은 막을 필요가 없습니다.": [
+"Even a black four is not a real four if the point that would complete it makes an overline. Black may not play there, so White does not need to block it.",
+"黒の四でも、五になるはずの点が長連になるなら、四とはいえません。黒はそこに打てないので、白は止める必要がありません。",
+"即使是黑棋的四，如果补成五子的那个点会形成长连，就不算四。黑棋不能下在那里，所以白棋不必去挡。"
+],
+"백 차례입니다. 흑의 네 돌을 막으세요. 한 곳만 막으면 됩니다.": [
+"White to play. Stop Black's four stones. You only need to block one point.",
+"白番です。黒の四つの石を止めてください。一か所だけで足ります。",
+"轮到白棋。请挡住黑棋的四颗棋子，只需要挡一个点。"
+],
+"J8은 여섯 개가 되는 장목이라 흑이 둘 수 없습니다. 그러니 E8만 막으면 끝입니다. J8에 막으면 E8에서 다섯이 되어 집니다.": [
+"J8 would make six, an overline, so Black may not play there. Blocking E8 is all it takes. If you block at J8 instead, Black makes five at E8 and you lose.",
+"J8は六つ並ぶ長連になるので、黒は打てません。E8だけを止めれば十分です。J8を止めてしまうと、E8で五を作られて負けます。",
+"J8会连成六子，是长连，黑棋不能下，所以只挡E8就够了。如果挡在J8，黑棋就会在E8连成五子，白棋便输了。"
+],
+"흑으로 둘 때는 내 돌이 한 줄에 너무 가까이 늘어서지 않게 조심하세요. 두 칸 건너에 있는 내 돌 하나가 내 4를 망가뜨립니다.": [
+"When you play Black, be careful not to crowd one line. A single stone of your own, two points away, can ruin your four.",
+"黒を持ったときは、一本の線に石を近づけすぎないように注意しましょう。二つ先にある自分の石一つが、四を台なしにすることがあります。",
+"执黑时，注意不要让自己的棋子在同一条线上挤得太近。隔着两格的一颗自己的棋子，就可能毁掉你的四。"
+],
+"장목이 되는 자리는 흑이 둘 수 없다": [
+"Black may not play a point that makes an overline",
+"長連になる点に、黒は打てない",
+"会形成长连的点，黑棋不能下"
+],
+"그런 4는 한쪽만 막으면 된다": [
+"Such a four only needs one block",
+"そういう四は、片側だけ止めればよい",
+"这样的四，只挡一边就行"
+],
+"흑은 한 줄에 돌을 너무 가까이 두지 않는다": [
+"As Black, do not crowd stones on one line",
+"黒は一本の線に石を近づけすぎない",
+"黑棋不要在一条线上挤得太近"
+],
+"백으로 금수 잡기": [
+"Winning with forbidden moves as White",
+"白で禁手を狙う",
+"执白抓禁手"
+],
+"백의 특별한 무기입니다. 백이 4를 만들었는데 흑이 막아야 할 자리가 금수라면, 흑은 막을 수 없습니다. 그대로 백이 이깁니다.": [
+"This is White's special weapon. If White makes a four and the point Black has to block is forbidden, Black cannot stop it, and White wins.",
+"白だけの特別な武器です。白が四を作り、黒の止めるべき点が禁手なら、黒は止められません。そのまま白の勝ちです。",
+"这是白棋特有的武器。白棋冲四时，如果黑棋必须挡的点是禁手，黑棋就挡不了，白棋直接获胜。"
+],
+"백 차례입니다. J8이 흑에게 금수라는 것을 이용해 이기세요.": [
+"White to play. J8 is forbidden for Black. Use that to win.",
+"白番です。J8が黒の禁手であることを利用して勝ってください。",
+"轮到白棋。J8对黑棋来说是禁手，请利用这一点取胜。"
+],
+"어느 쪽이든 J8 하나만 남습니다. N8에 두면 K8부터 N8까지 4이고, O8은 이미 막혀 있어 흑이 막을 곳은 J8뿐입니다. 그런데 J8은 J9, J10과 K9, L10이 만나는 쌍삼 자리라 흑이 둘 수 없습니다.": [
+"Either way, only J8 is left. N8 makes a four from K8 to N8, and O8 is already blocked, so Black can only block at J8. But J9, J10 and K9, L10 meet at J8 to make a double-three, so Black may not play there.",
+"どちらに打っても、残るのはJ8だけです。N8に打てばK8からN8までの四で、O8はすでに塞がっているため、黒が止める点はJ8しかありません。ところがJ8は、J9、J10とK9、L10が交わる三々の点なので、黒は打てません。",
+"无论下在哪边，剩下的都只有J8。下在N8，K8到N8构成四，O8已经被堵住，黑棋能挡的只有J8。但J8是J9、J10与K9、L10相交的双三点，黑棋不能下。"
+],
+"금수를 잡으려면 흑의 돌이 두 방향으로 모인 곳을 봅니다. 그 교차점을 내 4의 막는 자리로 만들면 됩니다. 흑으로 둘 때는 거꾸로, 내 교차점을 백이 이용하지 못하게 미리 정리합니다.": [
+"To win this way, look for a place where Black's stones gather in two directions. Then make their crossing point the one Black has to block. When you play Black, do the opposite and tidy up your crossing points before White can use them.",
+"禁手を狙うには、黒の石が二方向に集まっている所を見ます。その交わる点を、自分の四を止める点にしてしまえばよいのです。黒を持ったときは逆に、自分の交わる点を白に利用されないよう早めに片づけておきます。",
+"想抓禁手，就看黑棋的棋子在哪里往两个方向聚集，再让那个交叉点成为你冲四时对方必须挡的点。执黑时则相反，要提前处理好自己的交叉点，别让白棋利用。"
+],
+"막을 자리가 금수면 흑은 막지 못한다": [
+"If the block is forbidden, Black cannot stop you",
+"止める点が禁手なら、黒は止められない",
+"要挡的点是禁手，黑棋就挡不住"
+],
+"흑의 두 줄이 만나는 점을 본다": [
+"Look where two black lines meet",
+"黒の二本の線が交わる点を見る",
+"看黑棋两条线相交的点"
+],
+"그 점을 내 4의 막는 자리로 만든다": [
+"Make that point the block against your four",
+"その点を、自分の四を止める点にする",
+"让那个点成为自己冲四的挡点"
+],
+"백만의 무기: 쌍삼, 사사, 여섯": [
+"White's own weapons: double-threes, double-fours and six",
+"白だけの武器：三々、四々、六",
+"白棋独有的武器：双三、双四和六连"
+],
+"백은 금수가 없습니다. 쌍삼, 사사도 두고, 여섯 개를 이어도 이깁니다. 흑과 같은 눈으로 보면 이 기회를 놓칩니다.": [
+"White has no forbidden moves. White can play double-threes and double-fours and even win with six in a row. If you look at the board only as Black would, you will miss these chances.",
+"白に禁手はありません。三々も四々も打てますし、六つ並べても勝ちです。黒と同じ目で見ていると、この好機を逃します。",
+"白棋没有禁手。双三、双四都能下，连成六子也算赢。如果用和黑棋一样的眼光看棋，就会错过这些机会。"
+],
+"백 차례입니다. 백만 둘 수 있는 이기는 자리를 찾으세요.": [
+"White to play. Find the winning move that only White is allowed to make.",
+"白番です。白だけが打てる、勝つ点を見つけてください。",
+"轮到白棋。找出只有白棋能下的取胜点。"
+],
+"흑이었다면 금수인 쌍삼입니다. 백에게는 그대로 이기는 수입니다.": [
+"For Black this would be a forbidden double-three. For White it simply wins.",
+"黒なら禁手になる三々です。白にとっては、そのまま勝つ手です。",
+"对黑棋来说，这是双三禁手；对白棋来说，这就是取胜的一手。"
+],
+"백 차례입니다. 바로 이기세요.": [
+"White to play. Win right now.",
+"白番です。すぐに勝ってください。",
+"轮到白棋。请直接取胜。"
+],
+"여섯 개가 이어지지만 백은 이깁니다. 흑이었다면 둘 수 없는 자리입니다.": [
+"It makes six in a row, and White still wins. Black would not be allowed to play here.",
+"六つ並びますが、白の勝ちです。黒なら打てない点です。",
+"虽然连成了六子，白棋还是赢。换成黑棋就不能下在这里。"
+],
+"백은 쌍삼과 사사로도 이긴다": [
+"White can win with a double-three or a double-four",
+"白は三々や四々でも勝てる",
+"白棋靠双三和双四也能赢"
+],
+"여섯 개도 이긴다": [
+"Six in a row wins too",
+"六つ並べても勝ち",
+"连成六子也算赢"
+],
+"흑과 다른 눈으로 본다": [
+"Look at the board differently from Black",
+"黒とは違う目で見る",
+"用和黑棋不同的眼光看棋"
+],
+"흑으로 이기는 법": [
+"How to win as Black",
+"黒の勝ち方",
+"执黑怎样取胜"
+],
+"흑은 쌍삼과 사사를 쓸 수 없으니 마지막은 사삼이나 열린 4여야 합니다. 그래서 3을 하나 더 만들면 금수가 되는 자리를 미리 피해 다녀야 합니다.": [
+"Black cannot use double-threes or double-fours, so the finish has to be a four-three or an open four. That means steering clear of points where one more three would make a forbidden move.",
+"黒は三々と四々を使えないので、最後は四三か棒四でなければなりません。ですから、三をもう一つ作ると禁手になってしまう点を、前もって避けておく必要があります。",
+"黑棋不能用双三和双四，所以最后必须靠四三或活四取胜。因此，凡是再多一个三就会变成禁手的点，都要提前避开。"
+],
+"흑으로 연속 4를 읽을 때는 한 가지를 더 확인합니다. 마지막 자리가 금수가 되지 않나. 4를 너무 많이 두면 그 자리가 사사가 되기도 합니다.": [
+"When you read continuous fours as Black, there is one more thing to check. Could the final point be forbidden? If you play too many fours, that point may turn into a double-four.",
+"黒で四追いを読むときは、確かめることが一つ増えます。最後の点が禁手にならないか、です。四を打ちすぎると、その点が四々になってしまうこともあります。",
+"执黑计算连续冲四时，还要多确认一件事：最后的点会不会变成禁手？冲四太多，那个点有时会变成双四。"
+],
+"흑의 끝은 사삼이나 열린 4다": [
+"Black finishes with a four-three or an open four",
+"黒の決め手は四三か棒四",
+"黑棋靠四三或活四收尾"
+],
+"마지막 자리가 금수가 되는지 본다": [
+"Check whether the final point becomes forbidden",
+"最後の点が禁手にならないかを見る",
+"看最后的点会不会变成禁手"
+],
+"금수 자리를 미리 피한다": [
+"Steer clear of forbidden points early",
+"禁手の点を前もって避ける",
+"提前避开禁手点"
+],
+"7부 시험": [
+"Part 7 exam",
+"第7部 テスト",
+"第7部分 测验"
+],
+"8부 고수로 가는 길": [
+"Part 8: Becoming a strong player",
+"第8部 上級者への道",
+"第8部分 成为高手之路"
+],
+"배운 것을 실전의 습관으로": [
+"Turn what you have learned into habits",
+"学んだことを実戦の習慣にします",
+"把学到的东西变成实战习惯"
+],
+"한 수를 두기 전에": [
+"Before every move",
+"一手を打つ前に",
+"每下一手之前"
+],
+"고수는 특별한 수를 두기보다 같은 확인을 빠뜨리지 않습니다. 상대가 두면 먼저 그 돌이 네 방향으로 무엇을 만들었는지 봅니다. 다음으로 내가 4로 이기는 길, 상대가 4로 이기는 길을 읽습니다. 마지막으로 후보 두세 곳을 견줍니다.": [
+"Strong players do not rely on brilliant moves so much as on never skipping a check. When your opponent moves, first see what that stone does in all four directions. Next, read your own win with fours, then your opponent's. Finally, compare two or three candidate moves.",
+"上級者は、特別な手を打つというより、同じ確認を怠りません。相手が打ったら、まずその石が四方向に何を作ったかを見ます。次に自分が四で勝つ道、相手が四で勝つ道を読みます。最後に候補の二、三か所を比べます。",
+"高手并不是总能下出妙手，而是从不漏掉该做的检查。对手落子后，先看那颗棋子在四个方向上形成了什么。然后算自己能不能靠冲四取胜，再算对手能不能。最后比较两三个候选点。"
+],
+"시간을 쓸 곳은 정해져 있습니다. 막힌 3이나 열린 2가 새로 생길 때마다 연속 4가 생겼는지 다시 읽어야 합니다. 조용한 초반보다 돌이 부딪치는 중반에 시간을 쓰세요.": [
+"Spend your time where it counts. Every time a new closed three or open two appears, check again for continuous fours. Use your time in the middle game, when the stones collide, rather than in the quiet opening.",
+"時間を使うべき所は決まっています。剣先や二が新しくできるたびに、四追いが生まれていないかを読み直します。静かな序盤より、石がぶつかり合う中盤に時間を使いましょう。",
+"时间要花在该花的地方。每当出现新的眠三或活二，都要重新算一遍有没有连续冲四。与其在平静的开局花时间，不如用在棋子互相碰撞的中盘。"
+],
+"상대 돌의 네 줄, 내 연속 4, 상대의 연속 4 순서로 본다": [
+"Check their stone's four lines, my fours, then their fours",
+"相手の石の四本の線、自分の四追い、相手の四追いの順に見る",
+"依次看：对方棋子的四条线、我的连续冲四、对方的连续冲四"
+],
+"새 셋이 생길 때마다 다시 읽는다": [
+"Read again whenever a new three appears",
+"三つの並びが新しくできるたびに読み直す",
+"每出现一个新的三，就重新算一遍"
+],
+"돌이 부딪치는 중반에 시간을 쓴다": [
+"Use your time in the middle game, when stones collide",
+"石がぶつかり合う中盤に時間を使う",
+"把时间用在棋子碰撞的中盘"
+],
+"자주 하는 실수 일곱 가지": [
+"Seven common mistakes",
+"よくある七つの失敗",
+"七个常见的错误"
+],
+"첫째, 대각선 3을 못 봅니다. 상대가 두면 대각선부터 보세요. 둘째, 띈 3과 띈 4를 못 봅니다. 셋째, 이길 길 없이 4를 다 써 버립니다. 넷째, 내 3을 두느라 상대의 막힌 3을 잊습니다.": [
+"One, missing diagonal threes. Check the diagonals first when your opponent moves. Two, missing split threes and split fours. Three, using up fours with no win in sight. Four, forgetting your opponent's closed three while you make your own three.",
+"一、斜めの三を見落とす。相手が打ったら斜めから見ましょう。二、飛び三と飛び四を見落とす。三、勝つ道がないのに四を使い切る。四、自分の三に夢中で、相手の剣先を忘れる。",
+"第一，看不到斜线上的三。对手落子后，先看斜线。第二，看不到跳三和跳四。第三，没有胜路却把四用光。第四，只顾着下自己的三，忘了对手的眠三。"
+],
+"다섯째, 막기만 하고 내 돌을 잇지 않습니다. 여섯째, 멀리 떨어져서 막습니다. 일곱째, 이긴 것 같을 때 확인하지 않습니다. 마지막 한 수를 두기 전에도 상대의 4를 세어 보세요.": [
+"Five, only blocking and never connecting your own stones. Six, blocking from too far away. Seven, not checking when you think you have won. Count your opponent's fours even before your final move.",
+"五、止めるばかりで自分の石をつながない。六、離れた所で止める。七、勝ったと思って確認しない。最後の一手を打つ前にも、相手の四を数えましょう。",
+"第五，只顾着挡，不连自己的棋子。第六，挡得太远。第七，觉得赢定了就不再检查。即使是下最后一手之前，也要数一数对手的四。"
+],
+"이기는 길이 보였습니다. 돌을 놓기 전에 할 일은?": [
+"You can see a winning line. What should you do before you place the stone?",
+"勝つ道が見えました。石を置く前にすることは？",
+"看到了取胜的走法。落子之前应该做什么？"
+],
+"이긴 판을 지는 까닭은 대부분 되받는 4를 세지 않아서입니다.": [
+"Most won games are lost because someone did not count the counter-fours.",
+"勝っていた対局を落とす原因の多くは、切り返しの四を数えていないことです。",
+"本来能赢的棋却输掉，大多是因为没有数清对方反击的四。"
+],
+"상대의 4와 3을 다시 센다": [
+"Count my opponent's fours and threes again",
+"相手の四と三をもう一度数える",
+"再数一遍对手的四和三"
+],
+"빨리 두어 기세를 잇는다": [
+"Play fast to keep up the momentum",
+"早く打って勢いを保つ",
+"快速落子，保持气势"
+],
+"다른 곳을 둔다": [
+"Play somewhere else",
+"別の所に打つ",
+"下在别的地方"
+],
+"내가 어떤 실수를 자주 하는지는 '내 실력'에 모입니다. 대국을 마치고 복기 분석을 하면 실수한 장면이 문제로 바뀌어 며칠 뒤 다시 나옵니다.": [
+"The \"My record\" screen shows which mistakes you make most often. Review a game after you finish it, and the positions where you went wrong become problems that come back a few days later.",
+"自分がどんな失敗をしやすいかは、「自分の記録」に集まります。対局後に分析をすると、失敗した場面が問題になり、数日後にまた出てきます。",
+"自己常犯哪些错误，会汇总在“我的记录”里。对局结束后做一次复盘分析，出错的局面就会变成练习题，几天后再次出现。"
+],
+"대각선과 띈 모양을 먼저 본다": [
+"Check diagonals and split shapes first",
+"斜めと飛んだ形を先に見る",
+"先看斜线和跳的棋形"
+],
+"4를 함부로 쓰지 않는다": [
+"Do not waste your fours",
+"四をむやみに使わない",
+"不要随便冲四"
+],
+"이긴 것 같을 때 한 번 더 확인한다": [
+"When you think you have won, check once more",
+"勝ったと思ったら、もう一度確かめる",
+"觉得赢定了，也要再确认一次"
+],
+"실전 해설 1: 소성, 흑이 7수를 읽어 이긴 판": [
+"Game review 1: Sosei, Black wins by reading 7 moves",
+"実戦解説1：疎星、黒が7手を読み切った一局",
+"实战讲解1：疏星，黑棋算清7手取胜"
+],
+"엔진끼리 렌주룰로 둔 판입니다. 9단계와 6단계가 두었고, 33수 만에 흑이 이겼습니다. 처음 세 수는 직접 주형 소성입니다.": [
+"The engine played this game against itself under renju rules, level 9 against level 6. Black won in 33 moves. The first three moves form Sosei, a direct opening.",
+"エンジン同士が連珠のルールで打った対局です。レベル9とレベル6が対戦し、33手で黒が勝ちました。最初の三手は直接の珠型、疎星です。",
+"这是引擎之间按连珠规则下的一局，9级对6级，黑棋在第33手取胜。前三手是直指开局疏星。"
+],
+"초반과 중반입니다. 한 수마다 두 가지를 물어보세요. '이 돌은 무엇을 만들었나', '무엇을 끊었나'.": [
+"This is the opening and the middle game. Ask two questions about every move: \"What did this stone make?\" and \"What did it cut?\"",
+"序盤と中盤です。一手ごとに二つのことを考えてみてください。「この石は何を作ったか」、「何を断ったか」。",
+"这是开局和中盘。每下一手，都问自己两个问题：“这颗棋子形成了什么？”“切断了什么？”"
+],
+"백 차례입니다. 승부가 갈린 장면입니다. 어디에 두어야 할까요?": [
+"White to play. This is where the game was decided. Where should White play?",
+"白番です。勝負が分かれた場面です。どこに打つべきでしょう？",
+"轮到白棋。这是决定胜负的局面。应该下在哪里？"
+],
+"실전에서 백은 E9에 두었고, 이길 가능성이 약 31%에서 0%로 떨어졌습니다.": [
+"In the game, White played E9, and the chance of winning fell from about 31% to 0%.",
+"実戦では白がE9に打ち、勝つ見込みは約31％から0％に下がりました。",
+"实战中白棋下在E9，胜率从约31%降到了0%。"
+],
+"실전의 진행입니다. 백의 E9부터 다시 보겠습니다.": [
+"Here is how the game went. We pick it up from White's E9.",
+"実戦の進行です。白のE9から見直しましょう。",
+"这是实战的进程。从白棋的E9开始再看一遍。"
+],
+"흑 차례입니다. 이제 7수 만에 이기는 길이 생겼습니다. 끝까지 읽고 두어 보세요.": [
+"Black to play. There is now a win in 7 moves. Read it to the end, then play it.",
+"黒番です。7手で勝つ道ができました。最後まで読んで打ってください。",
+"轮到黑棋。现在有了7手取胜的走法。算到底再下。"
+],
+"정확히 읽었습니다. 이런 순간을 놓치지 않는 것이 실력입니다.": [
+"You read it correctly. Strong players never let a moment like this slip.",
+"正確に読めました。こういう瞬間を逃さないことが実力です。",
+"算得很准。不放过这样的机会，就是实力。"
+],
+"실전에서는 이렇게 끝났습니다.": [
+"This is how the game ended.",
+"実戦はこのように終わりました。",
+"实战就这样结束了。"
+],
+"백의 E9가 승부를 갈랐다": [
+"White's E9 decided the game",
+"白のE9が勝負を分けた",
+"白棋的E9决定了胜负"
+],
+"더 좋은 자리는 I13이었다": [
+"I13 was better",
+"より良い点はI13だった",
+"更好的点是I13"
+],
+"이길 길이 생기면 흑처럼 끝까지 몰아간다": [
+"When a win appears, press on to the end as Black did",
+"勝つ道ができたら、黒のように最後まで攻めきる",
+"有了胜路，就像黑棋那样一路攻到底"
+],
+"실전 해설 2: 계월, 백이 7수를 읽어 이긴 판": [
+"Game review 2: Keigetsu, White wins by reading 7 moves",
+"実戦解説2：渓月、白が7手を読み切った一局",
+"实战讲解2：溪月，白棋算清7手取胜"
+],
+"엔진끼리 렌주룰로 둔 판입니다. 9단계와 6단계가 두었고, 42수 만에 백이 이겼습니다. 처음 세 수는 직접 주형 계월입니다.": [
+"The engine played this game against itself under renju rules, level 9 against level 6. White won in 42 moves. The first three moves form Keigetsu, a direct opening.",
+"エンジン同士が連珠のルールで打った対局です。レベル9とレベル6が対戦し、42手で白が勝ちました。最初の三手は直接の珠型、渓月です。",
+"这是引擎之间按连珠规则下的一局，9级对6级，白棋在第42手取胜。前三手是直指开局溪月。"
+],
+"흑 차례입니다. 승부가 갈린 장면입니다. 어디에 두어야 할까요?": [
+"Black to play. This is where the game was decided. Where should Black play?",
+"黒番です。勝負が分かれた場面です。どこに打つべきでしょう？",
+"轮到黑棋。这是决定胜负的局面。应该下在哪里？"
+],
+"실전에서 흑은 J7에 두었고, 이길 가능성이 약 43%에서 13%로 떨어졌습니다.": [
+"In the game, Black played J7, and the chance of winning fell from about 43% to 13%.",
+"実戦では黒がJ7に打ち、勝つ見込みは約43％から13％に下がりました。",
+"实战中黑棋下在J7，胜率从约43%降到了13%。"
+],
+"실전의 진행입니다. 흑의 J7부터 다시 보겠습니다.": [
+"Here is how the game went. We pick it up from Black's J7.",
+"実戦の進行です。黒のJ7から見直しましょう。",
+"这是实战的进程。从黑棋的J7开始再看一遍。"
+],
+"백 차례입니다. 이제 7수 만에 이기는 길이 생겼습니다. 끝까지 읽고 두어 보세요.": [
+"White to play. There is now a win in 7 moves. Read it to the end, then play it.",
+"白番です。7手で勝つ道ができました。最後まで読んで打ってください。",
+"轮到白棋。现在有了7手取胜的走法。算到底再下。"
+],
+"흑의 J7이 승부를 갈랐다": [
+"Black's J7 decided the game",
+"黒のJ7が勝負を分けた",
+"黑棋的J7决定了胜负"
+],
+"더 좋은 자리는 H7이었다": [
+"H7 was better",
+"より良い点はH7だった",
+"更好的点是H7"
+],
+"이길 길이 생기면 백처럼 끝까지 몰아간다": [
+"When a win appears, press on to the end as White did",
+"勝つ道ができたら、白のように最後まで攻めきる",
+"有了胜路，就像白棋那样一路攻到底"
+],
+"실전 해설 3: 혜성, 흑이 7수를 읽어 이긴 판": [
+"Game review 3: Suisei, Black wins by reading 7 moves",
+"実戦解説3：彗星、黒が7手を読み切った一局",
+"实战讲解3：彗星，黑棋算清7手取胜"
+],
+"엔진끼리 렌주룰로 둔 판입니다. 9단계와 6단계가 두었고, 29수 만에 흑이 이겼습니다. 처음 세 수는 간접 주형 혜성입니다.": [
+"The engine played this game against itself under renju rules, level 9 against level 6. Black won in 29 moves. The first three moves form Suisei, an indirect opening.",
+"エンジン同士が連珠のルールで打った対局です。レベル9とレベル6が対戦し、29手で黒が勝ちました。最初の三手は間接の珠型、彗星です。",
+"这是引擎之间按连珠规则下的一局，9级对6级，黑棋在第29手取胜。前三手是斜指开局彗星。"
+],
+"실전에서 백은 I6에 두었고, 이길 가능성이 약 45%에서 3%로 떨어졌습니다.": [
+"In the game, White played I6, and the chance of winning fell from about 45% to 3%.",
+"実戦では白がI6に打ち、勝つ見込みは約45％から3％に下がりました。",
+"实战中白棋下在I6，胜率从约45%降到了3%。"
+],
+"실전의 진행입니다. 백의 I6부터 다시 보겠습니다.": [
+"Here is how the game went. We pick it up from White's I6.",
+"実戦の進行です。白のI6から見直しましょう。",
+"这是实战的进程。从白棋的I6开始再看一遍。"
+],
+"백의 I6이 승부를 갈랐다": [
+"White's I6 decided the game",
+"白のI6が勝負を分けた",
+"白棋的I6决定了胜负"
+],
+"더 좋은 자리는 E9였다": [
+"E9 was better",
+"より良い点はE9だった",
+"更好的点是E9"
+],
+"실전 해설 4: 구월, 백이 8수를 읽어 이긴 판": [
+"Game review 4: Kyugetsu, White wins by reading 8 moves",
+"実戦解説4：丘月、白が8手を読み切った一局",
+"实战讲解4：丘月，白棋算清8手取胜"
+],
+"엔진끼리 렌주룰로 둔 판입니다. 9단계와 6단계가 두었고, 32수 만에 백이 이겼습니다. 처음 세 수는 직접 주형 구월입니다.": [
+"The engine played this game against itself under renju rules, level 9 against level 6. White won in 32 moves. The first three moves form Kyugetsu, a direct opening.",
+"エンジン同士が連珠のルールで打った対局です。レベル9とレベル6が対戦し、32手で白が勝ちました。最初の三手は直接の珠型、丘月です。",
+"这是引擎之间按连珠规则下的一局，9级对6级，白棋在第32手取胜。前三手是直指开局丘月。"
+],
+"실전에서 흑은 J6에 두었고, 이길 가능성이 약 41%에서 22%로 떨어졌습니다.": [
+"In the game, Black played J6, and the chance of winning fell from about 41% to 22%.",
+"実戦では黒がJ6に打ち、勝つ見込みは約41％から22％に下がりました。",
+"实战中黑棋下在J6，胜率从约41%降到了22%。"
+],
+"실전의 진행입니다. 흑의 J6부터 다시 보겠습니다.": [
+"Here is how the game went. We pick it up from Black's J6.",
+"実戦の進行です。黒のJ6から見直しましょう。",
+"这是实战的进程。从黑棋的J6开始再看一遍。"
+],
+"백 차례입니다. 이제 8수 만에 이기는 길이 생겼습니다. 끝까지 읽고 두어 보세요.": [
+"White to play. There is now a win in 8 moves. Read it to the end, then play it.",
+"白番です。8手で勝つ道ができました。最後まで読んで打ってください。",
+"轮到白棋。现在有了8手取胜的走法。算到底再下。"
+],
+"흑의 J6이 승부를 갈랐다": [
+"Black's J6 decided the game",
+"黒のJ6が勝負を分けた",
+"黑棋的J6决定了胜负"
+],
+"더 좋은 자리는 J12였다": [
+"J12 was better",
+"より良い点はJ12だった",
+"更好的点是J12"
+],
+"실전 해설 5: 유성, 흑이 8수를 읽어 이긴 판": [
+"Game review 5: Yusei, Black wins by reading 8 moves",
+"実戦解説5：遊星、黒が8手を読み切った一局",
+"实战讲解5：游星，黑棋算清8手取胜"
+],
+"엔진끼리 렌주룰로 둔 판입니다. 9단계와 6단계가 두었고, 27수 만에 흑이 이겼습니다. 처음 세 수는 직접 주형 유성입니다.": [
+"The engine played this game against itself under renju rules, level 9 against level 6. Black won in 27 moves. The first three moves form Yusei, a direct opening.",
+"エンジン同士が連珠のルールで打った対局です。レベル9とレベル6が対戦し、27手で黒が勝ちました。最初の三手は直接の珠型、遊星です。",
+"这是引擎之间按连珠规则下的一局，9级对6级，黑棋在第27手取胜。前三手是直指开局游星。"
+],
+"실전에서 백은 J7에 두었고, 이길 가능성이 약 43%에서 12%로 떨어졌습니다.": [
+"In the game, White played J7, and the chance of winning fell from about 43% to 12%.",
+"実戦では白がJ7に打ち、勝つ見込みは約43％から12％に下がりました。",
+"实战中白棋下在J7，胜率从约43%降到了12%。"
+],
+"실전의 진행입니다. 백의 J7부터 다시 보겠습니다.": [
+"Here is how the game went. We pick it up from White's J7.",
+"実戦の進行です。白のJ7から見直しましょう。",
+"这是实战的进程。从白棋的J7开始再看一遍。"
+],
+"흑 차례입니다. 이제 8수 만에 이기는 길이 생겼습니다. 끝까지 읽고 두어 보세요.": [
+"Black to play. There is now a win in 8 moves. Read it to the end, then play it.",
+"黒番です。8手で勝つ道ができました。最後まで読んで打ってください。",
+"轮到黑棋。现在有了8手取胜的走法。算到底再下。"
+],
+"백의 J7이 승부를 갈랐다": [
+"White's J7 decided the game",
+"白のJ7が勝負を分けた",
+"白棋的J7决定了胜负"
+],
+"더 좋은 자리는 K7이었다": [
+"K7 was better",
+"より良い点はK7だった",
+"更好的点是K7"
+],
+"실전 해설 6: 우월, 백이 9수를 읽어 이긴 판": [
+"Game review 6: Ugetsu, White wins by reading 9 moves",
+"実戦解説6：雨月、白が9手を読み切った一局",
+"实战讲解6：雨月，白棋算清9手取胜"
+],
+"엔진끼리 렌주룰로 둔 판입니다. 9단계와 6단계가 두었고, 28수 만에 백이 이겼습니다. 처음 세 수는 직접 주형 우월입니다.": [
+"The engine played this game against itself under renju rules, level 9 against level 6. White won in 28 moves. The first three moves form Ugetsu, a direct opening.",
+"エンジン同士が連珠のルールで打った対局です。レベル9とレベル6が対戦し、28手で白が勝ちました。最初の三手は直接の珠型、雨月です。",
+"这是引擎之间按连珠规则下的一局，9级对6级，白棋在第28手取胜。前三手是直指开局雨月。"
+],
+"실전에서 흑은 K9에 두었고, 이길 가능성이 약 24%에서 0%로 떨어졌습니다.": [
+"In the game, Black played K9, and the chance of winning fell from about 24% to 0%.",
+"実戦では黒がK9に打ち、勝つ見込みは約24％から0％に下がりました。",
+"实战中黑棋下在K9，胜率从约24%降到了0%。"
+],
+"실전의 진행입니다. 흑의 K9부터 다시 보겠습니다.": [
+"Here is how the game went. We pick it up from Black's K9.",
+"実戦の進行です。黒のK9から見直しましょう。",
+"这是实战的进程。从黑棋的K9开始再看一遍。"
+],
+"백 차례입니다. 이제 9수 만에 이기는 길이 생겼습니다. 끝까지 읽고 두어 보세요.": [
+"White to play. There is now a win in 9 moves. Read it to the end, then play it.",
+"白番です。9手で勝つ道ができました。最後まで読んで打ってください。",
+"轮到白棋。现在有了9手取胜的走法。算到底再下。"
+],
+"흑의 K9가 승부를 갈랐다": [
+"Black's K9 decided the game",
+"黒のK9が勝負を分けた",
+"黑棋的K9决定了胜负"
+],
+"더 좋은 자리는 G5였다": [
+"G5 was better",
+"より良い点はG5だった",
+"更好的点是G5"
+],
+"복기하는 법": [
+"How to review your games",
+"振り返りのしかた",
+"怎样复盘"
+],
+"실력은 두는 동안보다 복기할 때 더 늡니다. 진 판을 끝내고 '복기 분석'을 누르면 어디서 승률이 떨어졌는지, 왜 나빴는지, 어떤 수순이 좋았는지 볼 수 있습니다.": [
+"You improve more by reviewing than by playing. After a loss, press \"Review game\" to see where your chances dropped, why the move was bad and what would have been better.",
+"実力は、打っている間より、振り返っているときに伸びます。負けた対局のあとで「対局を分析」を押すと、どこで形勢が悪くなったのか、なぜ悪かったのか、どんな手順が良かったのかを見られます。",
+"棋力的提高，更多来自复盘，而不是下棋本身。输棋以后按“复盘分析”，就能看到胜率是在哪里下降的、那一手为什么不好、怎样下更好。"
+],
+"설명을 보기 전에 먼저 스스로 답해 보세요. '어디서 졌을까? 그때 무엇을 놓쳤을까?' 답을 적은 뒤 견주면 같은 실수가 빠르게 줄어듭니다.": [
+"Before you read the explanation, answer for yourself. Where did I lose, and what did I miss there? Decide on an answer, then compare. The same mistakes will soon become rare.",
+"説明を見る前に、まず自分で答えてみましょう。「どこで負けたのか。そのとき何を見落としたのか。」答えを決めてから比べると、同じ失敗がどんどん減っていきます。",
+"看讲解之前，先自己回答：“我是在哪里输的？当时漏看了什么？”有了答案再去对照，同样的错误很快就会减少。"
+],
+"연습 순서를 권합니다. 연습 칸의 '오늘의 연습' 10문제를 풀고, 한 판을 두고, 그 판을 복기합니다. 틀린 문제와 대국에서 나온 실수는 하루, 사흘, 이레 뒤에 다시 나옵니다. 맞힐수록 뜸해지고, 틀리면 처음부터 다시 나옵니다.": [
+"Here is a routine we recommend. Solve the 10 problems in \"Today's practice\", play one game, then review it. Problems you miss and mistakes from your games return after one, three and seven days. They come back less often as you get them right, and start over if you miss them.",
+"おすすめの練習はこうです。「今日の練習」で10問を解き、一局打ち、その対局を振り返ります。間違えた問題と対局での失敗は、1日後、3日後、7日後にまた出てきます。正解するほど間隔が空き、間違えると初めからやり直しです。",
+"推荐这样练习：先做“今日练习”的10道题，再下一局，然后复盘。做错的题和对局中的失误，会在一天、三天、七天后再次出现。做对得越多，出现得越少；一旦做错，就从头开始。"
+],
+"설명을 보기 전에 스스로 답한다": [
+"Answer for yourself before reading the explanation",
+"説明を見る前に自分で答える",
+"看讲解之前，先自己回答"
+],
+"실수 장면은 며칠 뒤 다시 푼다": [
+"Solve your mistakes again a few days later",
+"失敗した場面を、数日後にもう一度解く",
+"几天后，再做一遍出错的局面"
+],
+"풀고, 두고, 복기한다": [
+"Solve, play, review",
+"解いて、打って、振り返る",
+"做题、对局、复盘"
+],
+"도장 깨기": [
+"Beat them all",
+"全員に勝つ",
+"逐个战胜对手"
+],
+"이제 단계를 하나씩 올려 봅니다. 7단계는 이웃한 6단계와 맞붙은 시험에서 세 판에 두 판꼴로 이겼습니다. 8단계부터는 연속 4를 거의 놓치지 않으므로 초반부터 급소를 다투어야 합니다.": [
+"Now work your way up one level at a time. In our tests, level 7 won about two games in three against level 6. From level 8 on, opponents almost never miss continuous fours, so you need to fight for the key points from the opening.",
+"ここからはレベルを一つずつ上げていきます。レベル7は、一つ下のレベル6との対戦テストで三局に二局ほど勝ちました。レベル8からは四追いをほとんど見逃さないので、序盤から急所を争う必要があります。",
+"现在开始一级一级往上挑战。在测试中，7级对6级大约三局能赢两局。从8级开始，对手几乎不会漏掉连续冲四，所以从开局起就要争夺要点。"
+],
+"종합 시험": [
+"Final exam",
+"総合テスト",
+"综合测验"
+],
+"마지막 도전": [
+"The last challenge",
+"最後の挑戦",
+"最后的挑战"
+],
+"마지막 단계입니다. 10단계는 한 수에 최대 5초까지 읽습니다. 화월이나 포월로 흑을 잡고 주형 사전에서 익힌 수순을 써 보세요. 여기서 한 판이라도 이기면 아주 강한 사람입니다.": [
+"This is the last step. Level 10 thinks for up to five seconds per move. Take Black, open with Kagetsu or Hogetsu, and use the lines you learned in the opening guide. If you win even one game here, you are a very strong player.",
+"最後の段階です。レベル10は一手に最大5秒まで読みます。黒を持って花月か浦月から始め、珠型事典で覚えた手順を使ってみましょう。ここで一局でも勝てたら、あなたはとても強い人です。",
+"这是最后一关。10级每一手最多会计算5秒。执黑从花月或浦月开始，用上在开局词典里学到的走法。只要能在这里赢一局，你就已经是非常强的棋手了。"
+],
+"쪽빛 오목": [
+"Indigo Gomoku",
+"藍の五目",
+"靛蓝五子棋"
+],
+"홈": [
+"Home",
+"ホーム",
+"首页"
+],
+"강의": [
+"Lessons",
+"レッスン",
+"课程"
+],
+"연습": [
+"Practice",
+"練習",
+"练习"
+],
+"기록": [
+"Record",
+"記録",
+"记录"
+],
+"설정": [
+"Settings",
+"設定",
+"设置"
+],
+"판과 돌": [
+"Board and stones",
+"盤と石",
+"棋盘和棋子"
+],
+"언어": [
+"Language",
+"言語",
+"语言"
+],
+"대국": [
+"Playing",
+"対局",
+"对局"
+],
+"소리와 글자": [
+"Sound and text",
+"音と文字",
+"声音和文字"
+],
+"내 자료": [
+"My data",
+"データ",
+"我的数据"
+],
+"기록은 이 기기에만 저장됩니다. 기기를 바꾸기 전에 백업을 저장해 두세요.": [
+"Your records are stored only on this device. Save a backup before you switch devices.",
+"記録はこの端末にだけ保存されます。端末を変える前にバックアップを保存しておきましょう。",
+"记录只保存在这台设备上。更换设备之前，请先保存备份。"
+],
+"백업 저장": [
+"Save backup",
+"バックアップを保存",
+"保存备份"
+],
+"백업 불러오기": [
+"Restore backup",
+"バックアップを読み込む",
+"恢复备份"
+],
+"모두 지우기": [
+"Erase everything",
+"すべて消去",
+"全部清除"
+],
+"정보": [
+"About",
+"情報",
+"关于"
+],
+"앱으로 설치": [
+"Install as app",
+"アプリとしてインストール",
+"安装为应用"
+],
+"규칙과 용어": [
+"Rules and terms",
+"ルールと用語",
+"规则与术语"
+],
+"개인정보": [
+"Privacy",
+"プライバシー",
+"隐私"
+],
+"라이선스와 소스": [
+"License and source",
+"ライセンスとソース",
+"许可证与源代码"
+],
+"기보함": [
+"Game library",
+"棋譜集",
+"棋谱库"
+],
+"새 대국": [
+"New game",
+"新しい対局",
+"新对局"
+],
+"승": [
+"Win",
+"勝",
+"胜"
+],
+"한 판 더": [
+"Play again",
+"もう一局",
+"再来一局"
+],
+"복기하기": [
+"Review",
+"振り返る",
+"复盘"
+],
+"그림으로 저장": [
+"Save as picture",
+"画像で保存",
+"保存为图片"
+],
+"닫기": [
+"Close",
+"閉じる",
+"关闭"
+],
+"소리로 듣기": [
+"Listen",
+"音声で聞く",
+"语音朗读"
+],
+"목록": [
+"List",
+"一覧",
+"列表"
+],
+"엔진을 준비하고 있습니다…": [
+"Starting the engine…",
+"エンジンを準備しています…",
+"正在准备引擎…"
+],
+"왜 나쁜지 수순 보기": [
+"See why it was bad",
+"悪い理由を手順で見る",
+"看看为什么不好"
+],
+"좋은 수순 보기": [
+"See the better line",
+"良い手順を見る",
+"看更好的下法"
+],
+"원래 장면으로": [
+"Back to the game position",
+"元の場面に戻る",
+"回到原局面"
+],
+"다음 실수": [
+"Next mistake",
+"次のミス",
+"下一个失误"
+],
+"무르고 다시 두기": [
+"Take it back",
+"打ち直す",
+"悔棋重下"
+],
+"그대로 두기": [
+"Keep this move",
+"このまま続ける",
+"就这样下"
+],
+"무르기": [
+"Undo",
+"待った",
+"悔棋"
+],
+"훈수": [
+"Hint",
+"ヒント",
+"提示"
+],
+"기권": [
+"Resign",
+"投了",
+"认输"
+],
+"처음": [
+"First",
+"最初",
+"开头"
+],
+"이전": [
+"Back",
+"前へ",
+"上一步"
+],
+"다음": [
+"Next",
+"次へ",
+"下一步"
+],
+"마지막": [
+"Last",
+"最後",
+"末尾"
+],
+"두던 판으로 돌아가기": [
+"Return to your game",
+"途中の対局に戻る",
+"回到未下完的对局"
+],
+"이 장면부터 다시 두기": [
+"Play again from here",
+"この場面から打ち直す",
+"从这个局面重新下"
+],
+"복기 분석": [
+"Review game",
+"対局を分析",
+"复盘分析"
+],
+"화면 표시": [
+"Display",
+"表示",
+"显示选项"
+],
+"차례로 배우기": [
+"Step by step",
+"順番に学ぶ",
+"按顺序学习"
+],
+"주형 사전": [
+"Opening guide",
+"珠型事典",
+"开局词典"
+],
+"판 위에서 직접 두며 배우는 강의입니다. 규칙부터 연속 4 수읽기, 수비, 렌주 금수, 실전 해설까지 차례로 이어집니다.": [
+"Learn by playing on the board. The lessons run from the basic rules through continuous fours, defense and renju's forbidden moves to reviews of real games.",
+"盤の上で実際に打ちながら学ぶレッスンです。ルールから四追いの読み、守り、連珠の禁手、実戦解説まで順に進みます。",
+"边在棋盘上落子边学习。从规则开始，依次讲解连续冲四、防守、连珠禁手，直到实战讲解。"
+],
+"문제집": [
+"Problem sets",
+"問題集",
+"题库"
+],
+"렌주의 첫 세 수 26가지입니다. 빨간 테두리가 흑의 셋째 수입니다. 평가는 공개된 렌주 이론을 따랐고, 갈래는 엔진이 골랐습니다.": [
+"These are the 26 patterns for the first three moves in renju. The red ring marks Black's third move. The evaluations follow published renju theory, and the engine chose the lines.",
+"連珠の最初の三手、26種類です。赤い縁が黒の三手目です。評価は公開されている連珠の理論に基づき、変化はエンジンが選びました。",
+"这是连珠前三手的26种棋形。红圈标出的是黑棋第三手。评价依据公开的连珠理论，变化由引擎选出。"
+],
+"상대": [
+"Opponent",
+"相手",
+"对手"
+],
+"누구와 둘까요?": [
+"Who do you want to play?",
+"誰と対局しますか？",
+"想和谁下？"
+],
+"내 실력에 맞춰 상대를 저절로 바꾸기": [
+"Match my opponent to my level automatically",
+"実力に合わせて相手を自動で変える",
+"根据我的水平自动更换对手"
+],
+"내 돌": [
+"Your stones",
+"自分の石",
+"执子"
+],
+"규칙, 판 크기, 시계": [
+"Rules, board size, clock",
+"ルール、盤の大きさ、時計",
+"规则、棋盘大小、计时"
+],
+"규칙": [
+"Rules",
+"ルール",
+"规则"
+],
+"판 크기": [
+"Board size",
+"盤の大きさ",
+"棋盘大小"
+],
+"시계": [
+"Clock",
+"時計",
+"计时"
+],
+"없음": [
+"None",
+"なし",
+"无"
+],
+"한 수에 30초": [
+"30 seconds per move",
+"一手30秒",
+"每手30秒"
+],
+"각자 5분": [
+"5 minutes each",
+"各5分",
+"各5分钟"
+],
+"각자 10분": [
+"10 minutes each",
+"各10分",
+"各10分钟"
+],
+"취소": [
+"Cancel",
+"キャンセル",
+"取消"
+],
+"대국 시작": [
+"Start game",
+"対局を始める",
+"开始对局"
+],
+"오목을 두어 보셨나요?": [
+"Have you played gomoku before?",
+"五目並べを打ったことはありますか？",
+"下过五子棋吗？"
+],
+"알맞은 상대로 시작합니다. 두다 보면 실력에 맞춰 상대가 바뀝니다.": [
+"We will start you with the right opponent. As you play, your opponent changes to match your level.",
+"ちょうどよい相手から始めます。打つうちに、実力に合わせて相手が変わります。",
+"先为你安排合适的对手。随着对局，对手会根据你的水平变化。"
+],
+"처음입니다": [
+"I'm new to it",
+"初めてです",
+"第一次下"
+],
+"5분짜리 첫 강의부터": [
+"Start with a 5-minute lesson",
+"まずは5分のレッスンから",
+"先上5分钟的第一课"
+],
+"규칙은 압니다": [
+"I know the rules",
+"ルールは知っています",
+"知道规则"
+],
+"곰과 첫 대국": [
+"First game against Bear",
+"最初の相手はくま",
+"第一局对手是熊"
+],
+"꽤 두는 편입니다": [
+"I play fairly well",
+"けっこう打てます",
+"下得还不错"
+],
+"여우와 첫 대국": [
+"First game against Fox",
+"最初の相手はきつね",
+"第一局对手是狐狸"
+],
+"둘러보기": [
+"Just look around",
+"見て回る",
+"先随便看看"
+],
+"열린 3": [
+"open three",
+"三",
+"活三"
+],
+"열린 4": [
+"open four",
+"棒四",
+"活四"
+],
+"렌주룰": [
+"Renju",
+"連珠ルール",
+"连珠规则"
+],
+"자유룰": [
+"Freestyle",
+"自由ルール",
+"自由规则"
+],
+"표준룰": [
+"Standard",
+"標準ルール",
+"标准规则"
+],
+"함께 쓴 것": [
+"Also used in this game",
+"使用しているもの",
+"使用的组件"
+],
+"기보 파일 불러오기": [
+"Open game files",
+"棋譜ファイルを開く",
+"导入棋谱文件"
+],
+"지금 판 보관": [
+"Keep this game",
+"この対局を保管",
+"收藏当前对局"
+],
+"파일로 저장": [
+"Save to file",
+"ファイルに保存",
+"保存为文件"
+],
+"글로 된 기보 붙여넣기": [
+"Paste a game as text",
+"文字の棋譜を貼り付ける",
+"粘贴文字棋谱"
+],
+"읽기": [
+"Read",
+"読み込む",
+"读取"
+],
+"화면": [
+"Screens",
+"画面",
+"页面"
+],
+"내 급수 보기": [
+"See my grade",
+"自分の級を見る",
+"查看我的级别"
+],
+"오목판": [
+"Gomoku board",
+"五目並べの盤",
+"五子棋棋盘"
+],
+"형세: 검은 부분이 길수록 흑이 유리": [
+"Position: the longer the black part, the better for Black",
+"形勢：黒い部分が長いほど黒が有利",
+"形势：黑色部分越长，黑棋越有利"
+],
+"오목판. 화살표 키로 자리를 옮기고 엔터로 둡니다.": [
+"Gomoku board. Move with the arrow keys and press Enter to play.",
+"五目並べの盤。矢印キーで移動し、Enterで打ちます。",
+"五子棋棋盘。用方向键移动，按回车键落子。"
+],
+"기보": [
+"Moves",
+"棋譜",
+"棋谱"
+],
+"형세 그래프": [
+"Position graph",
+"形勢グラフ",
+"形势图"
+],
+"추천 수 설명": [
+"About this move",
+"おすすめの手の説明",
+"推荐落点说明"
+],
+"강의 나누기": [
+"Lesson sections",
+"レッスンの分類",
+"课程分类"
+],
+"상대 고르기": [
+"Choose an opponent",
+"相手を選ぶ",
+"选择对手"
+],
+"기보 찾기": [
+"Search games",
+"棋譜を探す",
+"搜索棋谱"
+],
+"대국자, 결과로 찾기": [
+"Search by player or result",
+"対局者や結果で探す",
+"按棋手或结果搜索"
+],
+"기보 글": [
+"Game text",
+"棋譜の文字",
+"棋谱文字"
+],
+"1. H8 2. I9 … 또는 h8i9h10": [
+"1. H8 2. I9 … or h8i9h10",
+"1. H8 2. I9 … または h8i9h10",
+"1. H8 2. I9 … 或 h8i9h10"
+],
+"병아리": [
+"Chick",
+"ひよこ",
+"小鸡"
+],
+"상대의 위협을 자주 놓칩니다. 처음 두는 분께 맞습니다.": [
+"Often overlooks your threats. A good match for your very first games.",
+"相手の狙いをよく見落とします。初めての方にぴったりです。",
+"经常漏看对手的威胁，适合第一次下棋的人。"
+],
+"삐약, 한 판 더 해요!": [
+"Cheep! Let's play again!",
+"ぴよ！もう一局打とうよ！",
+"叽叽，再来一局吧！"
+],
+"삐약! 제가 이겼어요.": [
+"Cheep cheep! I won!",
+"ぴよぴよ！勝っちゃった！",
+"叽叽！我赢啦！"
+],
+"토끼": [
+"Rabbit",
+"うさぎ",
+"兔子"
+],
+"빨리 두지만 열린 3을 가끔 못 봅니다.": [
+"Plays fast, but sometimes misses an open three.",
+"手は速いけれど、ときどき三を見落とします。",
+"下得快，但偶尔会漏看活三。"
+],
+"깡충 뛰다가 못 봤네요.": [
+"I hopped right past that one.",
+"ぴょんと跳んで、見落としちゃった。",
+"蹦得太快，没看见呀。"
+],
+"빠른 게 최고라니까요.": [
+"Speed is everything!",
+"速さがいちばん！",
+"还是快最厉害！"
+],
+"곰": [
+"Bear",
+"くま",
+"熊"
+],
+"모양만 보고 묵직하게 둡니다. 수읽기는 하지 않습니다.": [
+"Plays solidly by shape alone and never reads ahead.",
+"形だけを見て、どっしり打ちます。先は読みません。",
+"只看棋形，稳稳地下，不会往后计算。"
+],
+"꿀이라도 먹고 와야겠어요.": [
+"I need some honey after that.",
+"はちみつでもなめて出直そう。",
+"我得先去吃点蜂蜜。"
+],
+"천천히 둬도 이기는 법이지요.": [
+"Slow and steady wins the game.",
+"ゆっくりでも勝てるものさ。",
+"慢慢下也能赢嘛。"
+],
+"고양이": [
+"Cat",
+"ねこ",
+"猫"
+],
+"두 수 앞을 읽습니다. 가끔 딴청을 피웁니다.": [
+"Reads two moves ahead, but gets distracted now and then.",
+"二手先まで読みます。ときどき気が散ります。",
+"能算两手，偶尔会走神。"
+],
+"흥, 봐준 거예요.": [
+"Hmph. I let you win.",
+"ふん、勝たせてあげたの。",
+"哼，是我让着你的。"
+],
+"심심한데 한 판 더 둘까요?": [
+"I'm bored. Another game?",
+"退屈だにゃ。もう一局どう？",
+"好无聊，要不要再来一局？"
+],
+"너구리": [
+"Raccoon",
+"たぬき",
+"狸猫"
+],
+"네 수 앞을 읽습니다. 눈앞의 위협은 놓치지 않습니다.": [
+"Reads four moves ahead and never misses an immediate threat.",
+"四手先まで読みます。目の前の狙いは見逃しません。",
+"能算四手，不会漏掉眼前的威胁。"
+],
+"이 수는 생각 못 했네요.": [
+"I didn't see that coming.",
+"その手は考えていなかったなあ。",
+"这一手我可没想到。"
+],
+"제 꾀에 걸리셨군요.": [
+"You fell for my trick.",
+"うまく化かされたね。",
+"你中了我的计。"
+],
+"여우": [
+"Fox",
+"きつね",
+"狐狸"
+],
+"여섯 수 앞을 읽고 사삼을 노립니다.": [
+"Reads six moves ahead and goes for the four-three.",
+"六手先まで読み、四三を狙います。",
+"能算六手，总想着做四三。"
+],
+"저를 속이시다니 대단해요.": [
+"You outfoxed me. Impressive!",
+"私をだますとは、お見事です。",
+"居然能骗过我，真厉害。"
+],
+"함정이 보이셨나요?": [
+"Did you see the trap?",
+"わなには気づきましたか？",
+"看出我的圈套了吗？"
+],
+"부엉이": [
+"Owl",
+"ふくろう",
+"猫头鹰"
+],
+"여덟 수 앞을 읽습니다. 연속 공격에 밝습니다.": [
+"Reads eight moves ahead and excels at continuous attacks.",
+"八手先まで読みます。連続攻撃が得意です。",
+"能算八手，擅长连续进攻。"
+],
+"밤새 복기해 보겠습니다.": [
+"I'll be up all night reviewing this.",
+"今夜はじっくり振り返ります。",
+"今晚我要好好复盘。"
+],
+"다음 수까지 다 보였습니다.": [
+"I saw it all coming.",
+"次の手まで、すべて見えていました。",
+"后面的棋我全都看到了。"
+],
+"학": [
+"Crane",
+"つる",
+"仙鹤"
+],
+"깊이 읽고 흔들림이 적습니다. 빈틈을 기다립니다.": [
+"Reads deeply and rarely slips. Waits patiently for an opening.",
+"深く読み、乱れません。すきをじっと待ちます。",
+"算得深，很少出错，耐心等待破绽。"
+],
+"훌륭한 한 판이었습니다.": [
+"A splendid game.",
+"見事な一局でした。",
+"真是精彩的一局。"
+],
+"서두르면 자세가 무너집니다.": [
+"Haste ruins your stance.",
+"急ぐと姿勢が崩れますよ。",
+"一着急，姿势就乱了。"
+],
+"호랑이": [
+"Tiger",
+"とら",
+"老虎"
+],
+"2초 남짓 아주 깊이 읽습니다. 한 번의 실수로 끝납니다.": [
+"Reads very deeply for a little over two seconds. One mistake and it's over.",
+"二秒あまり、とても深く読みます。一度のミスで終わります。",
+"用两秒多的时间算得非常深，一次失误就会输。"
+],
+"어흥, 인정합니다.": [
+"Roar… I admit defeat.",
+"がおー、参りました。",
+"嗷呜，我认输。"
+],
+"산에서는 제가 왕입니다.": [
+"I am king of this mountain.",
+"この山では私が王だ。",
+"在这座山里，我就是王。"
+],
+"용": [
+"Dragon",
+"りゅう",
+"龙"
+],
+"5초를 꽉 채워 읽습니다. 조금도 봐주지 않습니다.": [
+"Thinks for a full five seconds and shows no mercy.",
+"五秒間たっぷり読みます。手加減は一切しません。",
+"足足计算五秒，毫不留情。"
+],
+"오백 년 만에 졌구나.": [
+"My first loss in five hundred years.",
+"五百年ぶりに負けたわい。",
+"五百年来，头一次输。"
+],
+"아직 멀었느니라.": [
+"You still have far to go.",
+"まだまだじゃな。",
+"你还差得远呢。"
+],
+"흑만 쌍삼, 사사, 여섯 개 이상을 둘 수 없습니다. 먼저 두는 흑의 유리함을 줄인 공식 대회 방식입니다.": [
+"Only Black is barred from double-threes, double-fours and six or more in a row. This is the official tournament format, and it offsets Black's advantage of moving first.",
+"黒だけが三々、四々、六つ以上の長連を打てません。先に打つ黒の有利を抑えた、公式大会のルールです。",
+"只有黑棋不能下双三、双四和六子以上的长连。这是正式比赛采用的规则，用来抵消黑棋先下的优势。"
+],
+"금수가 없고 여섯 개 이상 이어도 이깁니다. 먼저 두는 흑이 많이 유리합니다.": [
+"There are no forbidden moves, and six or more in a row also wins. Moving first gives Black a big advantage.",
+"禁手はなく、六つ以上並べても勝ちです。先に打つ黒がかなり有利です。",
+"没有禁手，连成六子以上也算赢。先下的黑棋优势很大。"
+],
+"금수가 없지만 정확히 다섯 개를 이어야 이깁니다. 여섯 개는 무효입니다.": [
+"There are no forbidden moves, but you need exactly five in a row. Six does not count.",
+"禁手はありませんが、ちょうど五つ並べたときだけ勝ちです。六つは無効です。",
+"没有禁手，但必须刚好连成五子才算赢，六子无效。"
+],
+"컴퓨터와": [
+"Computer",
+"AIと対局",
+"人机对战"
+],
+"둘이서": [
+"Two players",
+"ふたりで対局",
+"双人对战"
+],
+"흑 (먼저)": [
+"Black (first)",
+"黒（先手）",
+"执黑先行"
+],
+"백 (나중)": [
+"White (second)",
+"白（後手）",
+"执白后行"
+],
+"무작위": [
+"Random",
+"おまかせ",
+"随机"
+],
+"15줄 (오목판)": [
+"15 lines (gomoku)",
+"15路（連珠盤）",
+"15路（五子棋盘）"
+],
+"19줄 (바둑판)": [
+"19 lines (Go)",
+"19路（碁盤）",
+"19路（围棋盘）"
+],
+"입문": [
+"Beginner",
+"入門",
+"入门"
+],
+"{0}단계 {1}": [
+"Level {0}: {1}",
+"レベル{0} {1}",
+"{0}级 {1}"
+],
+"초보": [
+"Novice",
+"初心者",
+"新手"
+],
+"초급": [
+"Casual",
+"初級",
+"初级"
+],
+"초중급": [
+"Lower intermediate",
+"初中級",
+"进阶"
+],
+"중급": [
+"Intermediate",
+"中級",
+"中级"
+],
+"중상급": [
+"Upper intermediate",
+"中上級",
+"中高级"
+],
+"상급": [
+"Advanced",
+"上級",
+"高级"
+],
+"고수": [
+"Expert",
+"名手",
+"高手"
+],
+"최고수": [
+"Master",
+"達人",
+"大师"
+],
+"오목왕": [
+"Grandmaster",
+"五目王",
+"棋王"
+],
+"다섯이 되는 자리를 빠르게 찾습니다.": [
+"Quickly spot the points that make five.",
+"五になる点をすばやく見つけます。",
+"快速找出能连成五子的点。"
+],
+"4 막기": [
+"Stop the four",
+"四を止める",
+"挡四"
+],
+"상대의 4를 놓치지 않고 막습니다.": [
+"Never let an opponent's four slip by.",
+"相手の四を見逃さずに止めます。",
+"不漏掉对手的四，及时挡住。"
+],
+"열린 4 만들기": [
+"Make an open four",
+"棒四を作る",
+"做活四"
+],
+"막을 수 없는 4를 만듭니다.": [
+"Make a four that cannot be stopped.",
+"止められない四を作ります。",
+"做出挡不住的四。"
+],
+"4 두 개를 한꺼번에 만듭니다.": [
+"Make two fours at once.",
+"四を同時に二つ作ります。",
+"同时做出两个四。"
+],
+"4와 열린 3을 함께 만듭니다.": [
+"Make a four and an open three together.",
+"四と三を同時に作ります。",
+"同时做出四和活三。"
+],
+"연속 4, 세 수": [
+"Continuous fours: 3 moves",
+"四追い・三手",
+"连续冲四：三手"
+],
+"4를 이어 세 수 만에 이깁니다.": [
+"Win in three moves with nothing but fours.",
+"四を続けて三手で勝ちます。",
+"连续冲四，三手取胜。"
+],
+"연속 4, 네 수": [
+"Continuous fours: 4 moves",
+"四追い・四手",
+"连续冲四：四手"
+],
+"4를 이어 네 수 만에 이깁니다.": [
+"Win in four moves with nothing but fours.",
+"四を続けて四手で勝ちます。",
+"连续冲四，四手取胜。"
+],
+"연속 4, 다섯 수": [
+"Continuous fours: 5 moves",
+"四追い・五手",
+"连续冲四：五手"
+],
+"4를 이어 다섯 수 만에 이깁니다.": [
+"Win in five moves with nothing but fours.",
+"四を続けて五手で勝ちます。",
+"连续冲四，五手取胜。"
+],
+"연속 4, 여섯 수 넘게": [
+"Continuous fours: 6 or more",
+"四追い・六手以上",
+"连续冲四：六手以上"
+],
+"예닐곱 수를 읽습니다.": [
+"Read six or seven moves ahead.",
+"六、七手を読みます。",
+"需要算六七手。"
+],
+"연속 4, 아주 길게": [
+"Continuous fours: very long",
+"四追い・長手数",
+"连续冲四：超长"
+],
+"여덟 수가 넘습니다.": [
+"More than eight moves.",
+"八手を超えます。",
+"超过八手。"
+],
+"3을 섞어, 짧게": [
+"Mixed attack: short",
+"追い詰め・短め",
+"三四结合：较短"
+],
+"열린 3을 섞어 다섯 수 안에 이깁니다.": [
+"Mix in open threes and win within five moves.",
+"三を交えて五手以内に勝ちます。",
+"加入活三，五手之内取胜。"
+],
+"3을 섞어, 중간": [
+"Mixed attack: medium",
+"追い詰め・中くらい",
+"三四结合：中等"
+],
+"열린 3을 섞어 예닐곱 수에 이깁니다.": [
+"Mix in open threes and win in six or seven moves.",
+"三を交えて六、七手で勝ちます。",
+"加入活三，六七手取胜。"
+],
+"3을 섞어, 길게": [
+"Mixed attack: long",
+"追い詰め・長め",
+"三四结合：较长"
+],
+"여덟 수가 넘는 어려운 문제입니다.": [
+"Hard problems of more than eight moves.",
+"八手を超える難しい問題です。",
+"超过八手的难题。"
+],
+"조용한 첫 수": [
+"Quiet first move",
+"静かな初手",
+"安静的第一手"
+],
+"위협하지 않는 첫 수로 이깁니다.": [
+"Win with a first move that makes no threat.",
+"脅かさない初手から勝ちます。",
+"用没有威胁的第一手取胜。"
+],
+"급한 수비": [
+"Urgent defense",
+"急ぎの守り",
+"紧急防守"
+],
+"급한 위협을 지지 않게 막습니다.": [
+"Stop an urgent threat without losing.",
+"差し迫った狙いを、負けないように止めます。",
+"挡住紧急的威胁，不让自己输掉。"
+],
+"숨은 위협 막기": [
+"Stop the hidden threat",
+"隠れた狙いを止める",
+"挡住隐藏的威胁"
+],
+"보이지 않는 상대의 이기는 길을 끊습니다.": [
+"Break up a winning line that is hard to see.",
+"見えにくい相手の勝つ手順を断ちます。",
+"切断对手不易察觉的胜路。"
+],
+"금수 잡기": [
+"Win by forbidden move",
+"禁手で勝つ",
+"抓禁手"
+],
+"백으로 흑의 금수를 이용해 이깁니다.": [
+"As White, use Black's forbidden moves to win.",
+"白で、黒の禁手を利用して勝ちます。",
+"执白，利用黑棋的禁手取胜。"
+],
+"첫승": [
+"1st win",
+"初勝",
+"首胜"
+],
+"첫 승리": [
+"First win",
+"初めての勝利",
+"第一场胜利"
+],
+"컴퓨터를 처음 이기기": [
+"Beat the computer for the first time",
+"コンピューターに初めて勝つ",
+"第一次战胜电脑"
+],
+"백승": [
+"White",
+"白勝",
+"白胜"
+],
+"백으로 승리": [
+"Win as White",
+"白で勝利",
+"执白取胜"
+],
+"나중에 두고도 이기기": [
+"Win a game playing second",
+"後手で勝つ",
+"后下也能取胜"
+],
+"독력": [
+"Solo win",
+"独力",
+"独力"
+],
+"혼자 힘으로": [
+"All by myself",
+"自分の力で",
+"全靠自己"
+],
+"무르기와 훈수 없이 이기기": [
+"Win without undo or hints",
+"待ったもヒントも使わずに勝つ",
+"不悔棋、不用提示取胜"
+],
+"다섯벗": [
+"Five foes",
+"五友",
+"五友"
+],
+"다섯 상대": [
+"Five opponents",
+"五人の相手",
+"五位对手"
+],
+"서로 다른 상대 다섯을 이기기": [
+"Beat five different opponents",
+"違う相手五人に勝つ",
+"战胜五位不同的对手"
+],
+"천하제일": [
+"Best of all",
+"天下一",
+"天下第一"
+],
+"모든 상대": [
+"Every opponent",
+"すべての相手",
+"全部对手"
+],
+"열 상대를 모두 이기기": [
+"Beat all ten opponents",
+"十人の相手すべてに勝つ",
+"战胜全部十位对手"
+],
+"오십국": [
+"50 games",
+"五十局",
+"五十局"
+],
+"쉰 판": [
+"Fifty games",
+"五十局の対局",
+"五十局对局"
+],
+"컴퓨터와 쉰 판 두기": [
+"Play fifty games against the computer",
+"コンピューターと五十局打つ",
+"和电脑下满五十局"
+],
+"복기": [
+"Look back",
+"感想戦",
+"复盘"
+],
+"첫 복기": [
+"First review",
+"初めての振り返り",
+"第一次复盘"
+],
+"둔 판을 복기 분석하기": [
+"Review one of your games",
+"自分の対局を分析する",
+"对自己的对局进行复盘分析"
+],
+"기보 수집": [
+"Collector",
+"棋譜集め",
+"收集棋谱"
+],
+"기보함에 열 판 모으기": [
+"Keep ten games in the library",
+"棋譜集に十局を集める",
+"在棋谱库中收藏十局"
+],
+"일수": [
+"Daily move",
+"一手",
+"一手"
+],
+"오늘의 한 수": [
+"Move of the day",
+"今日の一手",
+"今日一手"
+],
+"오늘의 한 수를 일곱 번 풀기": [
+"Solve the move of the day seven times",
+"今日の一手を七回解く",
+"解出七次今日一手"
+],
+"오십제": [
+"50",
+"五十題",
+"五十题"
+],
+"쉰 문제": [
+"Fifty problems",
+"五十題を突破",
+"五十道题"
+],
+"문제 50개 풀기": [
+"Solve 50 problems",
+"問題を50問解く",
+"做出50道题"
+],
+"이백제": [
+"200",
+"二百題",
+"二百题"
+],
+"이백 문제": [
+"Two hundred problems",
+"二百題を突破",
+"两百道题"
+],
+"문제 200개 풀기": [
+"Solve 200 problems",
+"問題を200問解く",
+"做出200道题"
+],
+"만제": [
+"Every one",
+"全題",
+"全题"
+],
+"문제집 완성": [
+"Problem sets complete",
+"問題集を制覇",
+"完成题库"
+],
+"문제집을 모두 풀기": [
+"Solve every problem",
+"問題をすべて解く",
+"做出全部题目"
+],
+"사흘": [
+"3 days",
+"三日",
+"三日"
+],
+"사흘 연속": [
+"Three days running",
+"三日連続",
+"连续三天"
+],
+"사흘 이어서 연습하기": [
+"Practice three days in a row",
+"三日続けて練習する",
+"连续练习三天"
+],
+"이레": [
+"7 days",
+"七日",
+"七日"
+],
+"이레 연속": [
+"Seven days running",
+"七日連続",
+"连续七天"
+],
+"이레 이어서 연습하기": [
+"Practice seven days in a row",
+"七日続けて練習する",
+"连续练习七天"
+],
+"서른날": [
+"30 days",
+"三十日",
+"三十日"
+],
+"서른 날 연속": [
+"Thirty days running",
+"三十日連続",
+"连续三十天"
+],
+"서른 날 이어서 연습하기": [
+"Practice thirty days in a row",
+"三十日続けて練習する",
+"连续练习三十天"
+],
+"속결": [
+"Fast",
+"速解",
+"速解"
+],
+"빠른 눈": [
+"Quick eye",
+"すばやい目",
+"好眼力"
+],
+"3분 도전에서 25문제 맞히기": [
+"Solve 25 problems in the 3-minute challenge",
+"3分チャレンジで25問正解する",
+"在3分钟挑战中答对25题"
+],
+"급제": [
+"Pass",
+"合格",
+"及第"
+],
+"첫 시험 통과": [
+"First exam passed",
+"初めてのテスト合格",
+"第一次通过测验"
+],
+"강의 시험 하나 통과하기": [
+"Pass one lesson exam",
+"レッスンのテストに一つ合格する",
+"通过一次课程测验"
+],
+"초단": [
+"1 dan",
+"初段",
+"初段"
+],
+"종합 시험 통과하기": [
+"Pass the final exam",
+"総合テストに合格する",
+"通过综合测验"
+],
+"추천 수 보기": [
+"Show best moves",
+"おすすめの手を表示",
+"显示推荐落点"
+],
+"위협 알려 주기": [
+"Show threats",
+"狙いを知らせる",
+"提示威胁"
+],
+"수순 번호": [
+"Move numbers",
+"手順の番号",
+"手数编号"
+],
+"형세 막대": [
+"Position bar",
+"形勢バー",
+"形势条"
+],
+"실수하면 알려 주기": [
+"Warn me about mistakes",
+"ミスを知らせる",
+"失误提醒"
+],
+"큰 실수를 하면 상대가 두기 전에 멈추고 까닭을 알려 줍니다.": [
+"When you make a serious mistake, the game pauses before your opponent moves and explains what went wrong.",
+"大きなミスをすると、相手が打つ前に止めて理由を説明します。",
+"出现大失误时，会在对手落子前暂停并说明原因。"
+],
+"두 번 눌러 두기": [
+"Tap twice to play",
+"二度押しで打つ",
+"点两次落子"
+],
+"한 번 눌러 자리를 보고, 한 번 더 눌러 둡니다. 작은 화면에서 잘못 두는 일을 막습니다.": [
+"Tap once to see the point, then again to place the stone. This prevents slips on small screens.",
+"一度押して場所を確かめ、もう一度押すと打ちます。小さな画面での打ち間違いを防ぎます。",
+"点一次确认位置，再点一次落子，避免在小屏幕上误触。"
+],
+"소리": [
+"Sound",
+"音",
+"声音"
+],
+"돌 놓는 소리와 승리 소리": [
+"Stone and victory sounds",
+"石を置く音と勝利の音",
+"落子声和胜利音效"
+],
+"강의 읽어 주기": [
+"Read lessons aloud",
+"レッスンを読み上げる",
+"朗读课程"
+],
+"강의 글을 소리로 읽고 장면을 저절로 넘깁니다.": [
+"Reads the lesson text aloud and moves on by itself.",
+"レッスンの文章を読み上げ、場面を自動で進めます。",
+"朗读课程文字，并自动进入下一个画面。"
+],
+"큰 글씨": [
+"Large text",
+"大きな文字",
+"大字体"
+],
+"글과 단추를 크게 봅니다.": [
+"Makes text and buttons bigger.",
+"文字とボタンを大きく表示します。",
+"放大文字和按钮。"
+],
+"비자나무": [
+"Kaya wood",
+"榧（かや）",
+"榧木"
+],
+"청자 상감": [
+"Inlaid celadon",
+"象嵌青磁",
+"镶嵌青瓷"
+],
+"화강암": [
+"Granite",
+"御影石",
+"花岗岩"
+],
+"백": [
+"White",
+"白",
+"白棋"
+],
+"{0} 차례입니다.": [
+"{0} to play.",
+"{0}番です。",
+"轮到{0}。"
+],
+"상대가 다음 수에 다섯을 만듭니다. 막으세요.": [
+"Your opponent is about to make five. Stop it.",
+"相手が次の手で五を作ります。止めてください。",
+"对手下一手就要连成五子，请挡住。"
+],
+"{0과} 대국": [
+"Game against {0}",
+"{0}と対局",
+"与{0}对局"
+],
+"{0}단계 {1}.": [
+"Level {0}: {1}.",
+"レベル{0}、{1}。",
+"{0}级，{1}。"
+],
+"상대와 규칙 고르기": [
+"Choose opponent",
+"相手を選ぶ",
+"选择对手"
+],
+"강의 첫걸음": [
+"Your first lesson",
+"最初のレッスン",
+"第一课"
+],
+"오늘의 연습": [
+"Today's practice",
+"今日の練習",
+"今日练习"
+],
+"새 문제 10개": [
+"10 new problems",
+"新しい問題を10問",
+"10道新题"
+],
+"3분 도전": [
+"3-minute challenge",
+"3分チャレンジ",
+"3分钟挑战"
+],
+"빠르게 몇 문제나 맞힐까요?": [
+"How many can you solve, and how fast?",
+"何問正解できるでしょう？",
+"看你能答对多少题？"
+],
+"흑": [
+"Black",
+"黒",
+"黑棋"
+],
+"{0가} 다섯을 이었습니다.": [
+"{0} made five in a row.",
+"{0}が五つ並べました。",
+"{0}连成了五子。"
+],
+"{0의} 시간이 다 됐습니다.": [
+"{0} ran out of time.",
+"{0}の時間が切れました。",
+"{0}的时间用完了。"
+],
+"{0가} 기권했습니다.": [
+"{0} resigned.",
+"{0}が投了しました。",
+"{0}认输了。"
+],
+"판이 가득 찼습니다.": [
+"The board is full.",
+"盤がいっぱいになりました。",
+"棋盘已经下满。"
+],
+"쌍삼": [
+"double-three",
+"三々",
+"双三"
+],
+"장목(여섯 개 이상)": [
+"overline (six or more)",
+"長連（六つ以上）",
+"长连（六子以上）"
+],
+"나": [
+"You",
+"あなた",
+"你"
+],
+"생각 중": [
+"Thinking",
+"考え中",
+"思考中"
+],
+"기다리는 중": [
+"Waiting",
+"待機中",
+"等待中"
+],
+"둘 차례": [
+"To move",
+"手番",
+"行棋中"
+],
+"분석 중 {0}": [
+"Reviewing {0}",
+"分析中 {0}",
+"分析中 {0}"
+],
+"다시 분석": [
+"Review again",
+"もう一度分析",
+"重新分析"
+],
+"이 장면부터 컴퓨터와 두기": [
+"Play the computer from here",
+"この場面からコンピューターと打つ",
+"从这个局面和电脑下"
+],
+"둔 수가 여기에 차례로 적힙니다.": [
+"Moves will be listed here in order.",
+"打った手がここに順に表示されます。",
+"落子会依次记录在这里。"
+],
+"큰 실수": [
+"Blunder",
+"大きなミス",
+"大失误"
+],
+"실수": [
+"Mistake",
+"ミス",
+"失误"
+],
+"아쉬운 수": [
+"Inaccuracy",
+"惜しい手",
+"缓手"
+],
+"백 유리": [
+"White better",
+"白有利",
+"白棋优势"
+],
+"기보의 마지막 장면입니다.": [
+"This is the last position of the game.",
+"棋譜の最後の場面です。",
+"这是棋谱的最后局面。"
+],
+"무승부입니다.": [
+"It's a draw.",
+"引き分けです。",
+"平局。"
+],
+"{0} 승리!": [
+"{0} wins!",
+"{0}の勝ち！",
+"{0}获胜！"
+],
+"이겼습니다!": [
+"You win!",
+"あなたの勝ちです！",
+"你赢了！"
+],
+"졌습니다.": [
+"You lost.",
+"あなたの負けです。",
+"你输了。"
+],
+"잠깐! 이 수는 다시 생각해 보세요.": [
+"Wait! Think about that move again.",
+"ちょっと待って！その手は考え直してみましょう。",
+"等一下！这一手再想想看。"
+],
+"코치가 방금 둔 수를 살펴보고 있습니다…": [
+"The coach is checking your last move…",
+"コーチが今の手を確認しています…",
+"教练正在查看刚才那一手…"
+],
+"처음부터 한 수씩 다시 읽고 있습니다.": [
+"Reading the game again from the first move.",
+"最初から一手ずつ読み直しています。",
+"正在从头逐手重新计算。"
+],
+"{0}수째 {1} {2}.": [
+"Move {0}: {1} {2}.",
+"{0}手目、{1} {2}。",
+"第{0}手，{1} {2}。"
+],
+"시작 장면입니다.": [
+"This is the starting position.",
+"開始の場面です。",
+"这是起始局面。"
+],
+"큰 실수입니다.": [
+"That was a blunder.",
+"大きなミスです。",
+"这是大失误。"
+],
+"실수입니다.": [
+"That was a mistake.",
+"ミスです。",
+"这是失误。"
+],
+"아쉬운 수입니다.": [
+"That was a little inaccurate.",
+"少し惜しい手です。",
+"这一手稍缓。"
+],
+"가장 좋은 수입니다.": [
+"That was the best move.",
+"最善の手です。",
+"这是最好的一手。"
+],
+"괜찮은 수입니다.": [
+"That was a decent move.",
+"悪くない手です。",
+"这一手还不错。"
+],
+"{0가} 생각하고 있습니다…": [
+"{0} is thinking…",
+"{0}が考えています…",
+"{0}正在思考…"
+],
+"좋은 수를 찾고 있습니다…": [
+"Looking for a good move…",
+"良い手を探しています…",
+"正在寻找好棋…"
+],
+"내 차례입니다.": [
+"Your turn.",
+"あなたの番です。",
+"轮到你了。"
+],
+"내 차례입니다. 첫 수는 보통 가운데에 둡니다.": [
+"Your turn. The first move usually goes in the center.",
+"あなたの番です。最初の一手は、ふつう中央に打ちます。",
+"轮到你了。第一手通常下在中央。"
+],
+"{0}에 두면 다섯입니다!": [
+"Play {0} and you make five!",
+"{0}に打てば五です！",
+"下在{0}就能连成五子！"
+],
+"{0가} {1} 어느 쪽에 둬도 다섯이 됩니다.": [
+"{0} can make five at any of these points: {1}.",
+"{0}は{1}のどこに打っても五になります。",
+"{0}下在{1}中的任何一点都能连成五子。"
+],
+"{0을} 막지 않으면 집니다.": [
+"You will lose unless you stop {0}.",
+"{0}を止めないと負けます。",
+"不挡住{0}就会输。"
+],
+"{0가} 다음 수에 막을 수 없는 4를 만들 수 있습니다.": [
+"{0} can make a four next move that you cannot stop.",
+"{0}は次の手で、止められない四を作れます。",
+"{0}下一手就能做出挡不住的四。"
+],
+"다섯을 이어 이깁니다.": [
+"Completes five and wins.",
+"五を完成させて勝ちます。",
+"连成五子，直接获胜。"
+],
+"{0가} 여기 두면 다섯이 됩니다. 반드시 막아야 하는 자리입니다.": [
+"{0} would make five here, so this point has to be blocked.",
+"{0}がここに打つと五になります。必ず止めなければならない点です。",
+"{0}下在这里就能连成五子，这个点必须挡住。"
+],
+"양쪽이 빈 열린 4를 만듭니다. 한쪽을 막아도 반대쪽에서 다섯이 됩니다.": [
+"Makes an open four with both ends free. Block one side, and the other still makes five.",
+"両端の空いた棒四を作ります。片方を止められても、反対側で五になります。",
+"做出两端都空的活四。挡住一边，另一边照样连成五子。"
+],
+"4를 두 개 한꺼번에 만듭니다(사사). 둘 다 막을 수는 없습니다.": [
+"Makes two fours at once (a double-four). They cannot both be blocked.",
+"四を同時に二つ作ります（四々）。両方を止めることはできません。",
+"同时做出两个四（双四），不可能都挡住。"
+],
+"4와 열린 3을 함께 만듭니다(사삼). 4를 막는 사이에 3이 열린 4로 자랍니다.": [
+"Makes a four and an open three together (a four-three). While the four is being blocked, the three grows into an open four.",
+"四と三を同時に作ります（四三）。四を止めている間に、三が棒四に育ちます。",
+"同时做出四和活三（四三）。对方挡四的时候，活三就会变成活四。"
+],
+"4를 만들어 상대가 막을 수밖에 없게 합니다.": [
+"Makes a four, which has to be blocked.",
+"四を作ります。相手は止めるしかありません。",
+"做出四，逼对方必须挡。"
+],
+"열린 3을 두 개 한꺼번에 만듭니다(쌍삼). 하나를 막아도 다른 하나가 남습니다.": [
+"Makes two open threes at once (a double-three). Block one, and the other remains.",
+"三を同時に二つ作ります（三々）。一つを止められても、もう一つが残ります。",
+"同时做出两个活三（双三）。挡住一个，还剩另一个。"
+],
+"열린 3을 만듭니다. 그냥 두면 다음 수에 열린 4가 됩니다.": [
+"Makes an open three. If it is ignored, it becomes an open four next move.",
+"三を作ります。放っておくと、次の手で棒四になります。",
+"做出活三。如果不管，下一手就会变成活四。"
+],
+"{0의} 열린 3을 막습니다.": [
+"Stops {0's} open three.",
+"{0}の三を止めます。",
+"挡住{0}的活三。"
+],
+"{0가} 여기 두면 {1가} 됩니다. 그 자리를 먼저 차지합니다.": [
+"Takes this point first. {0} would make {1a} here.",
+"{0}がここに打つと{1}になります。その点を先に押さえます。",
+"{0}下在这里会形成{1}，先把这个点占住。"
+],
+"{0가} 막을 수 없는 4를 만들려던 길을 미리 끊습니다.": [
+"Cuts off {0's} way to a four that could not be stopped.",
+"{0}が止められない四を作る道を、先に断ちます。",
+"提前切断{0}做出挡不住的四的路。"
+],
+"{0가} 열린 3을 만들 수 있는 자리를 먼저 차지합니다.": [
+"Takes a point where {0.} could make an open three.",
+"{0}が三を作れる点を先に押さえます。",
+"抢先占住{0}能做活三的点。"
+],
+"열린 2를 여러 방향으로 만들어 쌍삼이나 사삼으로 이어질 발판을 놓습니다.": [
+"Makes open twos in several directions, laying the ground for a double-three or a four-three.",
+"いくつもの方向に二を作り、三々や四三への足がかりにします。",
+"往多个方向做活二，为双三或四三打下基础。"
+],
+"한쪽이 막힌 3과 열린 2를 함께 만들어 다음 공격을 준비합니다.": [
+"Makes a closed three and an open two together, preparing the next attack.",
+"剣先と二を同時に作り、次の攻めに備えます。",
+"同时做出眠三和活二，为下一步进攻做准备。"
+],
+"돌을 이어 열린 2를 만들고 다음에 열린 3을 노립니다.": [
+"Connects stones into an open two and aims for an open three next.",
+"石をつないで二を作り、次に三を狙います。",
+"把棋子连成活二，准备下一步做活三。"
+],
+"{0의} 돌이 여러 방향으로 이어지는 길목을 끊습니다.": [
+"Cuts a point where {0's} stones would connect in several directions.",
+"{0}の石が何方向にもつながる要の点を断ちます。",
+"切断{0}的棋子往多个方向相连的关键点。"
+],
+"가운데에 가까워 여러 방향으로 뻗기 좋은 자리입니다.": [
+"Close to the center, with room to grow in many directions.",
+"中央に近く、いろいろな方向に伸びやすい点です。",
+"靠近中央，容易往多个方向发展。"
+],
+"{0가} 이길 가능성이 약 {1}%에서 {2}%로 떨어졌습니다.": [
+"{0'S} chance of winning fell from about {1}% to {2}%.",
+"{0}の勝つ見込みは約{1}％から{2}％に下がりました。",
+"{0}的胜率从约{1}%降到了{2}%。"
+],
+"{0}에 두면 바로 다섯이었는데 놓쳤습니다.": [
+"You missed an immediate five at {0}.",
+"{0}に打てばすぐ五でしたが、見逃しました。",
+"下在{0}就能连成五子，却错过了。"
+],
+"{0가} {1}에 두면 다섯이 되는데 막지 않았습니다.": [
+"{0} could make five at {1}, but it was not blocked.",
+"{0}が{1}に打てば五になるのに、止めませんでした。",
+"{0}下在{1}就能连成五子，却没有挡住。"
+],
+"{0의} 열린 3을 막지 않았습니다. 다음 수에 막을 수 없는 4가 됩니다.": [
+"{0'S} open three was not stopped. Next move it becomes a four that cannot be blocked.",
+"{0}の三を止めませんでした。次の手で、止められない四になります。",
+"没有挡住{0}的活三，下一手就会变成挡不住的四。"
+],
+"{0}수 만에 이길 수 있는 수순이 있었는데 놓쳤습니다.": [
+"There was a win in {0} {0?move|moves}, but it was missed.",
+"{0}手で勝てる手順がありましたが、見逃しました。",
+"有{0}手取胜的走法，却错过了。"
+],
+"이제 {0가} {1}부터 두면 {2}수 만에 이길 수 있습니다.": [
+"Now {0.} can win in {2} {2?move|moves}, starting with {1}.",
+"これで{0}は、{1}から打てば{2}手で勝てます。",
+"现在{0}从{1}开始，{2}手就能取胜。"
+],
+"{0가} {1}에 두면 {2가} 됩니다.": [
+"If {0.} {0?play|plays} {1}, it makes {2a}.",
+"{0}が{1}に打つと、{2}になります。",
+"如果{0}下在{1}，就会形成{2}。"
+],
+"{0가} {1}에 두면 먼저 공격할 기회를 잡습니다.": [
+"If {0.} {0?play|plays} {1}, {0.} {0?get|gets} the first chance to attack.",
+"{0}が{1}に打つと、先に攻める機会をつかみます。",
+"如果{0}下在{1}，就能抢先进攻。"
+],
+"대신 {0가} 더 좋았습니다.": [
+"{0} was better.",
+"{0}の方が良い手でした。",
+"下在{0}更好。"
+],
+"당장 위협하는 수는 아니고, 다음 공격과 수비에 두루 쓰이는 자리입니다.": [
+"It makes no immediate threat, but it helps both your next attack and your defense.",
+"すぐに脅かす手ではありませんが、次の攻めにも守りにも役立つ点です。",
+"虽然没有直接的威胁，但对接下来的进攻和防守都有用。"
+],
+"여기서부터 {0}수 만에 이길 수 있습니다.": [
+"From here there is a win in {0} {0?move|moves}.",
+"ここから{0}手で勝てます。",
+"从这里开始，{0}手就能取胜。"
+],
+"서로에게 가장 급한 자리였는데 상대에게 넘겨줬습니다.": [
+"It was the most urgent point for both sides, and your opponent got to take it.",
+"お互いにいちばん急ぐ点でしたが、相手に譲ってしまいました。",
+"这是双方都最急的点，却让给了对手。"
+],
+"그 뒤 {0가} 이긴 것과 다름없습니다.": [
+"After that, {0.} {0?have|has} practically won.",
+"そのあとは、{0}がほぼ勝ちです。",
+"之后{0}基本上赢定了。"
+],
+"그 뒤 {0가} 크게 유리합니다.": [
+"After that, {0.} {0?are|is} far ahead.",
+"そのあとは、{0}が大きく有利です。",
+"之后{0}优势很大。"
+],
+"그 뒤 {0가} 조금 유리합니다.": [
+"After that, {0.} {0?are|is} slightly ahead.",
+"そのあとは、{0}が少し有利です。",
+"之后{0}稍占优势。"
+],
+"그 뒤 형세는 팽팽합니다.": [
+"After that, the game is even.",
+"そのあとの形勢は互角です。",
+"之后形势均衡。"
+],
+"그 뒤 {0가} 조금 불리합니다.": [
+"After that, {0.} {0?are|is} slightly behind.",
+"そのあとは、{0}が少し不利です。",
+"之后{0}稍处劣势。"
+],
+"그 뒤 {0가} 불리하지만 버틸 수 있습니다.": [
+"After that, {0.} {0?are|is} behind but can hold on.",
+"そのあとは、{0}が不利ですが、まだ粘れます。",
+"之后{0}处于劣势，但还能坚持。"
+],
+"{0가} {1}에 두면 그 자리에서 승부가 갈립니다.": [
+"If {0.} {0?play|plays} {1}, the game is decided there.",
+"{0}が{1}に打つと、そこで勝負が決まります。",
+"如果{0}下在{1}，胜负就在那里决定。"
+],
+"{0가} {1}에 막으면,": [
+"If {0.} {0?block|blocks} at {1},",
+"{0}が{1}で止めると、",
+"如果{0}挡在{1}，"
+],
+"{0가} {1}에 둬서 {2을} 만들면,": [
+"If {0.} {0?play|plays} {1} to make {2a},",
+"{0}が{1}に打って{2}を作ると、",
+"如果{0}下在{1}做出{2}，"
+],
+"{0가} {1}에 두면,": [
+"If {0.} {0?play|plays} {1},",
+"{0}が{1}に打つと、",
+"如果{0}下在{1}，"
+],
+"{0가} {1}에 둬서 다섯을 완성합니다.": [
+"{0.} {0?complete|completes} five at {1}.",
+"{0}が{1}に打って五を完成させます。",
+"{0}就下在{1}连成五子。"
+],
+"{0가} {1}에 막으면서 {2을} 만듭니다.": [
+"{0.} {0?block|blocks} at {1} and {0?make|makes} {2a} too.",
+"{0}は{1}で止めながら{2}を作ります。",
+"{0}就挡在{1}，同时做出{2}。"
+],
+"{0가} {1}에 막습니다.": [
+"{0.} {0?block|blocks} at {1}.",
+"{0}は{1}で止めます。",
+"{0}就挡在{1}。"
+],
+"{0가} {1}에 둬서 {2을} 만듭니다.": [
+"{0.} {0?play|plays} {1} and {0?make|makes} {2a}.",
+"{0}は{1}に打って{2}を作ります。",
+"{0}就下在{1}，做出{2}。"
+],
+"{0가} {1}에 둬서 열린 3을 막습니다.": [
+"{0.} {0?play|plays} {1} and {0?stop|stops} the open three.",
+"{0}は{1}に打って三を止めます。",
+"{0}就下在{1}，挡住活三。"
+],
+"{0가} {1}에 이어 갑니다.": [
+"{0.} {0?continue|continues} at {1}.",
+"{0}は{1}に続けます。",
+"{0}接着下在{1}。"
+],
+"이 길은 {0가} {1}수 안에 이깁니다.": [
+"On this path, {0.} {0?win|wins} within {1} {1?move|moves}.",
+"この道は、{0}が{1}手以内に勝ちます。",
+"走这条路，{0}在{1}手之内取胜。"
+],
+"{0가} {1}": [
+"{0}: {1}",
+"{0} {1}",
+"{0} {1}"
+],
+"{0}수 안에 이기는 길이 있습니다": [
+"There is a win within {0} {0?move|moves}",
+"{0}手以内に勝つ道があります",
+"{0}手之内有胜路"
+],
+"지는 길이지만 가장 오래 버팁니다": [
+"This loses, but holds out the longest",
+"負けになりますが、いちばん長く粘れます",
+"虽然会输，但能坚持得最久"
+],
+"이길 가능성 약 {0}%": [
+"Chance of winning: about {0}%",
+"勝つ見込み 約{0}％",
+"胜率约{0}%"
+],
+"다음에 벌어질 일": [
+"What happens next",
+"この先の展開",
+"接下来的变化"
+],
+"상대가 실수하면": [
+"If your opponent slips",
+"相手がミスをすると",
+"如果对手失误"
+],
+"다르게 받으면": [
+"If the reply is different",
+"別の受け方をすると",
+"如果换一种应法"
+],
+"상대의 가장 좋은 응수": [
+"The best reply",
+"相手の最善の応手",
+"对手的最佳应法"
+],
+"상대의 응수를 읽고 있습니다…": [
+"Reading the replies…",
+"相手の応手を読んでいます…",
+"正在计算对手的应法…"
+],
+"추천 수순": [
+"Best line",
+"おすすめの手順",
+"推荐走法"
+],
+"내 수 가운데 큰 실수 {0}번, 실수 {1}번, 아쉬운 수 {2}번이 있었습니다.": [
+"Your moves: {0} {0?blunder|blunders}, {1} {1?mistake|mistakes} and {2} {2?inaccuracy|inaccuracies}.",
+"あなたの手には、大きなミスが{0}回、ミスが{1}回、惜しい手が{2}回ありました。",
+"你有{0}次大失误、{1}次失误、{2}次缓手。"
+],
+"이 판에는 큰 실수 {0}번, 실수 {1}번, 아쉬운 수 {2}번이 있었습니다.": [
+"This game: {0} {0?blunder|blunders}, {1} {1?mistake|mistakes} and {2} {2?inaccuracy|inaccuracies}.",
+"この対局には、大きなミスが{0}回、ミスが{1}回、惜しい手が{2}回ありました。",
+"这局棋有{0}次大失误、{1}次失误、{2}次缓手。"
+],
+"앞으로 벌어질 수순을 미리 보는 중입니다.": [
+"This is a preview of how the game could go on.",
+"この先の手順を先に見ているところです。",
+"正在预览接下来的走法。"
+],
+"남은 실수 없음": [
+"No more mistakes",
+"残りのミスなし",
+"没有更多失误"
+],
+"한 수 30초": [
+"30 seconds per move",
+"一手30秒",
+"每手30秒"
+],
+"오목!": [
+"Five in a row!",
+"五連！",
+"五连！"
+],
+"{0}승 {1}무 {2}패": [
+"{0} won, {1} drawn, {2} lost",
+"{0}勝{1}分{2}敗",
+"{0}胜{1}平{2}负"
+],
+"{0}승 {1}패": [
+"{0} won, {1} lost",
+"{0}勝{1}敗",
+"{0}胜{1}负"
+],
+"비겼군요. 다시 겨뤄 볼까요?": [
+"A draw. Shall we settle it?",
+"引き分けですね。もう一度勝負しますか？",
+"平局啊，再比一局吗？"
+],
+"{0}단계 전적은 {1}입니다.": [
+"Your record at level {0}: {1}.",
+"レベル{0}での成績は{1}です。",
+"你在{0}级的战绩是{1}。"
+],
+"다음 상대는 {0}({1}단계)입니다.": [
+"Next opponent: {0} (level {1}).",
+"次の相手は{0}（レベル{1}）です。",
+"下一位对手是{0}（{1}级）。"
+],
+"훈수: {0}.": [
+"Hint: {0}.",
+"ヒント：{0}。",
+"提示：{0}。"
+],
+"공격과 수비에 두루 쓰이는 자리입니다.": [
+"A useful point for both attack and defense.",
+"攻めにも守りにも役立つ点です。",
+"对进攻和防守都有用的点。"
+],
+"실수 확인 중 {0}": [
+"Checking mistakes {0}",
+"ミスを確認中 {0}",
+"核对失误 {0}"
+],
+"수순 정리 중…": [
+"Preparing the lines…",
+"手順を整理しています…",
+"正在整理走法…"
+],
+"뚜렷한 실수가 없습니다.": [
+"There are no clear mistakes.",
+"はっきりしたミスはありません。",
+"没有明显的失误。"
+],
+"{0}에는 흑이 둘 수 없습니다. {1} 금수입니다.": [
+"Black may not play {0}. It is {1a}, which is forbidden.",
+"黒は{0}に打てません。{1}の禁手です。",
+"黑棋不能下在{0}，这是{1}禁手。"
+],
+"{0}. 한 번 더 누르면 둡니다.": [
+"{0}. Tap again to place your stone.",
+"{0}。もう一度押すと打ちます。",
+"{0}。再点一次就落子。"
+],
+"{0} {1}돌": [
+"{0}, {1} stone",
+"{0} {1}石",
+"{0} {1}棋子"
+],
+"{0} 빈자리": [
+"{0}, empty",
+"{0} 空き",
+"{0} 空位"
+],
+"정말요?": [
+"Are you sure?",
+"本当に？",
+"确定吗？"
+],
+"실수한 뒤의 수순": [
+"After the mistake",
+"ミスのあとの手順",
+"失误之后的走法"
+],
+"좋은 수를 뒀을 때": [
+"With the better move",
+"良い手を打った場合",
+"下出好棋的话"
+],
+"{0}, {1}단계 {2}": [
+"{0}, level {1} ({2})",
+"{0}、レベル{1}（{2}）",
+"{0}，{1}级（{2}）"
+],
+"전적은 {0}입니다.": [
+"Your record: {0}.",
+"成績は{0}です。",
+"战绩是{0}。"
+],
+"지금은 {0}, {1}단계 {2}": [
+"Right now: {0}, level {1} ({2})",
+"今は{0}、レベル{1}（{2}）",
+"目前是{0}，{1}级（{2}）"
+],
+"이기면 더 센 상대가, 지면 더 약한 상대가 나옵니다.": [
+"Win to meet a stronger opponent. Lose and you get an easier one.",
+"勝つと強い相手に、負けると弱い相手に変わります。",
+"赢了会换更强的对手，输了会换更弱的对手。"
+],
+"엔진을 불러오지 못했습니다. 최신 크롬이나 엣지에서 다시 열어 주세요.": [
+"The engine could not be loaded. Please open the game again in the latest version of Chrome or Edge.",
+"エンジンを読み込めませんでした。最新のChromeかEdgeでもう一度開いてください。",
+"无法加载引擎。请用最新版的Chrome或Edge重新打开。"
+],
+"백 승": [
+"White wins",
+"白の勝ち",
+"白棋胜"
+],
+"무승부": [
+"Draw",
+"引き分け",
+"平局"
+],
+"미상": [
+"Unknown",
+"不明",
+"未知"
+],
+"대회": [
+"Event",
+"大会",
+"赛事"
+],
+"친선": [
+"Friendly game",
+"親善対局",
+"友谊赛"
+],
+"날짜": [
+"Date",
+"日付",
+"日期"
+],
+"판": [
+"Board",
+"盤",
+"棋盘"
+],
+"결과": [
+"Result",
+"結果",
+"结果"
+],
+"이 브라우저의 저장 공간이 가득 찼습니다. 필요 없는 기보를 지워 주세요.": [
+"This browser's storage is full. Please delete games you no longer need.",
+"このブラウザの保存領域がいっぱいです。不要な棋譜を削除してください。",
+"浏览器的存储空间已满，请删除不需要的棋谱。"
+],
+"{0} 대 {1}": [
+"{0} vs {1}",
+"{0} 対 {1}",
+"{0} 对 {1}"
+],
+"이름 없는 기보": [
+"Untitled game",
+"名前のない棋譜",
+"未命名棋谱"
+],
+"읽는 중… {0}판": [
+"Reading… {0} {0?game|games}",
+"読み込み中… {0}局",
+"正在读取… {0}局"
+],
+"{0}판을 기보함에 넣었습니다.": [
+"Added {0} {0?game|games} to the library.",
+"{0}局を棋譜集に入れました。",
+"已将{0}局收入棋谱库。"
+],
+"{0}판은 이미 있습니다.": [
+"{0} {0?game was|games were} already there.",
+"{0}局はすでにあります。",
+"{0}局已经存在。"
+],
+"{0}판은 규칙에 맞지 않는 수가 있어 그 앞까지만 읽었습니다.": [
+"{0} {0?game|games} contained a move that breaks the rules, so only the moves before it were read.",
+"{0}局にはルールに合わない手があったため、その手前まで読み込みました。",
+"{0}局中有不符合规则的棋步，只读取到那一步之前。"
+],
+"읽지 못한 기보가 {0}개 있습니다.": [
+"{0} {0?game|games} could not be read.",
+"読み込めなかった棋譜が{0}件あります。",
+"有{0}份棋谱无法读取。"
+],
+"기보를 찾지 못했습니다.": [
+"No games were found.",
+"棋譜が見つかりませんでした。",
+"没有找到棋谱。"
+],
+"{0}판": [
+"{0} {0?game|games}",
+"{0}局",
+"{0}局"
+],
+"찾는 기보가 없습니다.": [
+"No games match your search.",
+"該当する棋譜がありません。",
+"没有符合条件的棋谱。"
+],
+"아직 기보가 없습니다. 파일을 불러오거나 지금 판을 보관해 보세요.": [
+"No games yet. Open a file or keep the game you are playing.",
+"まだ棋譜がありません。ファイルを開くか、今の対局を保管してみましょう。",
+"还没有棋谱。可以导入文件，或者收藏当前对局。"
+],
+"흑 승": [
+"Black wins",
+"黒の勝ち",
+"黑棋胜"
+],
+"두는 중": [
+"In progress",
+"対局中",
+"进行中"
+],
+"내 대국": [
+"My game",
+"自分の対局",
+"我的对局"
+],
+"붙여넣은 기보": [
+"Pasted game",
+"貼り付けた棋譜",
+"粘贴的棋谱"
+],
+"지금 판을 기보함에 넣었습니다.": [
+"This game is now in your library.",
+"この対局を棋譜集に入れました。",
+"已将当前对局收入棋谱库。"
+],
+"오목": [
+"Gomoku",
+"五目並べ",
+"五子棋"
+],
+"기보 파일을 만들었습니다.": [
+"The game file has been saved.",
+"棋譜ファイルを作成しました。",
+"棋谱文件已生成。"
+],
+"삭제": [
+"Delete",
+"削除",
+"删除"
+],
+"기보를 지웠습니다.": [
+"The game was deleted.",
+"棋譜を削除しました。",
+"棋谱已删除。"
+],
+"열린 3 두 개를 한꺼번에 만듭니다.": [
+"Make two open threes at once.",
+"三を同時に二つ作ります。",
+"同时做出两个活三。"
+],
+"{0}, {1}개": [
+"{0}, {1} solved",
+"{0}、{1}問",
+"{0}，{1}题"
+],
+"{0}급": [
+"{0} kyu",
+"{0}級",
+"{0}级"
+],
+"다섯을 놓침": [
+"Missed a five",
+"五を見逃した",
+"错过五连"
+],
+"상대의 4를 못 봄": [
+"Missed an enemy four",
+"相手の四を見落とした",
+"漏看对手的四"
+],
+"상대의 열린 3을 둠": [
+"Ignored an open three",
+"相手の三を放置した",
+"放任对手的活三"
+],
+"이기는 길을 놓침": [
+"Missed a win",
+"勝つ道を見逃した",
+"错过胜路"
+],
+"상대에게 이기는 길을 줌": [
+"Gave away a win",
+"相手に勝つ道を与えた",
+"给了对手胜路"
+],
+"형세가 나빠진 수": [
+"Weakened the position",
+"形勢を悪くした手",
+"让形势变差的棋"
+],
+"내 기록": [
+"My record",
+"自分の記録",
+"我的记录"
+],
+"이어서 배우기: {0}": [
+"Continue: {0}",
+"続きから：{0}",
+"继续学习：{0}"
+],
+"처음부터 배우기: {0}": [
+"Start here: {0}",
+"最初から：{0}",
+"从头开始：{0}"
+],
+"강의를 모두 마쳤습니다": [
+"You have finished every lesson",
+"レッスンをすべて終えました",
+"已学完全部课程"
+],
+"{0}강 가운데 {1}강을 마쳤습니다. 지금 급수는 {2}입니다.": [
+"You have finished {1} of {0} lessons. Your current grade is {2}.",
+"全{0}レッスンのうち{1}レッスンを終えました。今の級位は{2}です。",
+"共{0}课，已学完{1}课。目前级别是{2}。"
+],
+"통과 {0}점": [
+"Passed, {0} points",
+"合格 {0}点",
+"通过 {0}分"
+],
+"{0}점": [
+"{0} points",
+"{0}点",
+"{0}分"
+],
+"80점이면 통과": [
+"Pass mark: 80",
+"80点で合格",
+"80分通过"
+],
+"마침": [
+"Done",
+"修了",
+"已完成"
+],
+"오늘 {0}문제를 풀었습니다.": [
+"You have solved {0} {0?problem|problems} today.",
+"今日は{0}問解きました。",
+"今天做了{0}道题。"
+],
+"{0}일째 이어 가고 있습니다.": [
+"That's {0} days in a row.",
+"{0}日続いています。",
+"已连续{0}天。"
+],
+"다시 볼 문제와 새 문제를 섞어 10문제를 냅니다.": [
+"Ten problems, mixing ones to repeat with new ones.",
+"復習する問題と新しい問題を合わせて10問出します。",
+"混合复习题和新题，共10道。"
+],
+"내 대국의 실수 {0}개 (오늘 {1}개)": [
+"My mistakes: {0} (today: {1})",
+"自分の対局のミス {0}問（今日 {1}問）",
+"我的对局失误 {0}题（今天{1}题）"
+],
+"내 대국의 실수 {0}개": [
+"My mistakes: {0}",
+"自分の対局のミス {0}問",
+"我的对局失误 {0}题"
+],
+"내 대국의 실수 없음": [
+"No mistakes from my games",
+"自分の対局のミスなし",
+"没有对局失误"
+],
+"모두 {0}문제 가운데 {1}문제를 풀었습니다.": [
+"You have solved {1} of {0} problems.",
+"全{0}問のうち{1}問を解きました。",
+"共{0}题，已做出{1}题。"
+],
+"엔진끼리 둔 판에서 뽑고 답을 엔진으로 확인했습니다. 알려진 답과 달라도 이기는 길이면 정답입니다.": [
+"They come from games the engine played against itself, and the engine checked every answer. Any move that wins counts as correct, even if it differs from the main answer.",
+"エンジン同士の対局から選び、答えもエンジンで確かめました。用意した答えと違っていても、勝てる手順なら正解です。",
+"题目选自引擎之间的对局，答案也经过引擎验证。即使和参考答案不同，只要能取胜就算正确。"
+],
+"직접 주형 (백이 바로 옆에)": [
+"Direct openings (White plays right beside)",
+"直接の珠型（白がすぐ隣）",
+"直指开局（白棋紧挨着下）"
+],
+"간접 주형 (백이 대각선에)": [
+"Indirect openings (White plays diagonally)",
+"間接の珠型（白が斜め）",
+"斜指开局（白棋斜着下）"
+],
+"추천 강의: {0}": [
+"Recommended lesson: {0}",
+"おすすめのレッスン：{0}",
+"推荐课程：{0}"
+],
+"종합": [
+"Final",
+"総合",
+"综合"
+],
+"{0}부": [
+"Part {0}",
+"第{0}部",
+"第{0}部分"
+],
+"아직": [
+"Not yet",
+"まだ",
+"未考"
+],
+"갈래별 정답률": [
+"Accuracy by type",
+"種類別の正解率",
+"各类题目正确率"
+],
+"가장 약한 갈래는 {0}입니다.": [
+"Your weakest type: {0}.",
+"いちばん苦手なのは「{0}」です。",
+"最薄弱的是“{0}”。"
+],
+"{0} 문제 풀기": [
+"Practice: {0}",
+"「{0}」の問題を解く",
+"练习“{0}”"
+],
+"문제를 풀면 어디가 약한지 여기에 나옵니다. 힌트 없이 한 번에 맞힌 것만 셉니다.": [
+"Solve some problems and your weak spots will show up here. Only problems you get right the first time without hints count.",
+"問題を解くと、苦手な種類がここに表示されます。ヒントなしで一度で正解したものだけを数えます。",
+"做题之后，这里会显示你的薄弱环节。只统计不用提示、一次答对的题。"
+],
+"대국에서 자주 하는 실수": [
+"Common mistakes in your games",
+"対局でよくするミス",
+"对局中常犯的错误"
+],
+"{0}번": [
+"{0}×",
+"{0}回",
+"{0}次"
+],
+"컴퓨터와 둔 판을 복기 분석하면 실수의 종류가 여기에 모이고, 그 장면이 연습 문제로 나옵니다.": [
+"Review your games against the computer, and the types of mistakes you make will appear here. Those positions also become practice problems.",
+"コンピューターとの対局を分析すると、ミスの種類がここに集まり、その場面が練習問題になります。",
+"对人机对局进行复盘分析后，失误类型会汇总在这里，相应局面也会变成练习题。"
+],
+"단계별 전적": [
+"Record by opponent",
+"相手別の成績",
+"各对手战绩"
+],
+"{0} ({1}단계)": [
+"{0} (level {1})",
+"{0}（レベル{1}）",
+"{0}（{1}级）"
+],
+"아직 끝까지 둔 판이 없습니다.": [
+"You have not finished any games yet.",
+"まだ最後まで打った対局がありません。",
+"还没有下完的对局。"
+],
+"전에 내가 둔 판에서 {0}에 두어 실수한 장면입니다.": [
+"In an earlier game, you went wrong here by playing {0}.",
+"前に自分の対局で、{0}に打ってミスをした場面です。",
+"这是你之前对局中下在{0}而出错的局面。"
+],
+"이번에는 이겨 보세요. {0}수 만에 이길 수 있습니다.": [
+"This time, win it. You can win in {0} {0?move|moves}.",
+"今度は勝ってください。{0}手で勝てます。",
+"这次请取胜，{0}手就能赢。"
+],
+"이번에는 더 좋은 수를 찾아보세요.": [
+"This time, find a better move.",
+"今度は、もっと良い手を見つけてください。",
+"这次请找出更好的一手。"
+],
+"다섯을 완성하세요.": [
+"Complete the five.",
+"五を完成させてください。",
+"请连成五子。"
+],
+"막을 수 없는 4를 만드세요.": [
+"Make a four that cannot be stopped.",
+"止められない四を作ってください。",
+"请做出挡不住的四。"
+],
+"4를 만드세요. 흑이 막을 자리가 금수여야 합니다.": [
+"Make a four so that the point Black has to block is forbidden.",
+"四を作ってください。黒が止める点が禁手になるようにします。",
+"请冲四，并让黑棋必须挡的点成为禁手。"
+],
+"{0}수 만에 이길 수 있습니다. 끝까지 몰아 보세요.": [
+"You can win in {0} {0?move|moves}. See it through to the end.",
+"{0}手で勝てます。最後まで攻めきってください。",
+"{0}手就能取胜，请一路攻到底。"
+],
+"상대의 이기는 길을 막으세요.": [
+"Stop your opponent's winning line.",
+"相手の勝つ道を止めてください。",
+"请阻止对手取胜。"
+],
+"{0가} {1}수 만에 이기는 실전 장면입니다.": [
+"A position from a real game: {0} wins in {1} {1?move|moves}.",
+"{0}が{1}手で勝つ実戦の場面です。",
+"这是{0}{1}手取胜的实战局面。"
+],
+"그냥 두면 상대가 {0}수 안에 이깁니다.": [
+"If nothing is done, the opponent wins within {0} {0?move|moves}.",
+"何もしなければ、相手が{0}手以内に勝ちます。",
+"如果不处理，对手会在{0}手之内取胜。"
+],
+"핵심 정리": [
+"Key points",
+"まとめ",
+"要点总结"
+],
+"흑은 {0}에 막아야 하지만 {1} 금수라서 둘 수 없습니다.": [
+"Black has to block at {0}, but it is {1a}, which is forbidden.",
+"黒は{0}で止めなければなりませんが、{1}の禁手なので打てません。",
+"黑棋必须挡在{0}，但那里是{1}禁手，不能下。"
+],
+"다섯입니다.": [
+"That makes five.",
+"五ができました。",
+"连成五子。"
+],
+"4입니다.": [
+"That is a four.",
+"四です。",
+"形成四。"
+],
+"백이 이겼습니다.": [
+"White wins.",
+"白の勝ちです。",
+"白棋获胜。"
+],
+"두 곳 가운데 하나만 막을 수 있습니다.": [
+"Only one of the two points can be blocked.",
+"二か所のうち、止められるのは一か所だけです。",
+"两个点只能挡住一个。"
+],
+"4라서 여기 막을 수밖에 없습니다.": [
+"It is a four, so this block is forced.",
+"四なので、ここを止めるしかありません。",
+"对方是四，只能挡在这里。"
+],
+"막으면서 {0가} 됩니다.": [
+"The block also makes {0a}.",
+"止めながら{0}になります。",
+"挡的同时还形成了{0}。"
+],
+"{0가} 됩니다.": [
+"That makes {0a}.",
+"{0}になります。",
+"形成{0}。"
+],
+"다음 수를 준비합니다.": [
+"This prepares the next move.",
+"次の手を準備します。",
+"为下一手做准备。"
+],
+"정답입니다.": [
+"Correct!",
+"正解です。",
+"回答正确。"
+],
+"기회가 {0}번 남았습니다. 답은 파란 자리입니다.": [
+"You have {0} {0?chance|chances} left. The blue point is the answer.",
+"残りのチャンスはあと{0}回です。答えは青い点です。",
+"还剩{0}次机会。答案是蓝色的点。"
+],
+"다른 자리를 찾아보세요.": [
+"Look for another point.",
+"別の点を探してください。",
+"请找找别的点。"
+],
+"{0} 두 곳을 다 막을 수는 없습니다.": [
+"Black cannot block all of these: {0}.",
+"{0}をすべて止めることはできません。",
+"{0}不可能全都挡住。"
+],
+"흑이 {0}에 막을 수 있습니다. 흑의 두 줄이 만나는 곳을 찾아보세요.": [
+"Black can block at {0}. Look for the point where two black lines meet.",
+"黒は{0}で止められます。黒の二本の線が交わる点を探してください。",
+"黑棋可以挡在{0}。请找黑棋两条线相交的点。"
+],
+"4가 되는 자리가 아닙니다.": [
+"That does not make a four.",
+"そこは四になりません。",
+"那里不能形成四。"
+],
+"가장 좋은 자리입니다.": [
+"That is the best point.",
+"いちばん良い点です。",
+"这是最好的点。"
+],
+"지난번에 두었던 그 자리입니다.": [
+"That is the point you played last time.",
+"前に打ったのと同じ点です。",
+"这就是上次下的那个点。"
+],
+"그 수를 읽어 보겠습니다…": [
+"Reading your move…",
+"その手を読んでいます…",
+"正在计算这一手…"
+],
+"{0}도 좋은 수입니다. 엔진이 고른 자리는 {1}입니다.": [
+"{0} is a good move too. The engine's choice was {1}.",
+"{0}も良い手です。エンジンが選んだのは{1}でした。",
+"{0}也是好棋。引擎选的是{1}。"
+],
+"{0가} {1}에 두면 더 어려워집니다.": [
+"If {0} plays {1}, things get harder.",
+"{0}が{1}に打つと、苦しくなります。",
+"如果{0}下在{1}，局面会更困难。"
+],
+"더 좋은 자리가 있습니다.": [
+"There is a better point.",
+"もっと良い点があります。",
+"还有更好的点。"
+],
+"정답은 {0}입니다.": [
+"Correct answers: {0}.",
+"正解は{0}です。",
+"正确答案是{0}。"
+],
+"상대의 다음 수를 보겠습니다…": [
+"Checking your opponent's next move…",
+"相手の次の手を見ています…",
+"正在看对手的下一手…"
+],
+"{0가} {1}에 두면 막을 수 없는 공격이 시작됩니다.": [
+"If {0} plays {1}, an attack begins that cannot be stopped.",
+"{0}が{1}に打つと、止められない攻めが始まります。",
+"如果{0}下在{1}，就会展开挡不住的进攻。"
+],
+"그 자리는 아닙니다. 네 방향을 다시 살펴보세요.": [
+"Not that one. Look along all four directions again.",
+"そこではありません。四つの方向をもう一度見てみましょう。",
+"不是那里。请再看一遍四个方向。"
+],
+"{0}수 만에 이겼습니다.": [
+"You won in {0} {0?move|moves}.",
+"{0}手で勝ちました。",
+"{0}手取胜。"
+],
+"다음 수에 다섯이 됩니다.": [
+"Five comes next move.",
+"次の手で五になります。",
+"下一手就能连成五子。"
+],
+"상대가 생각하고 있습니다…": [
+"Your opponent is thinking…",
+"相手が考えています…",
+"对手正在思考…"
+],
+"엔진이 답하지 못했습니다.": [
+"The engine did not answer.",
+"エンジンが応答しませんでした。",
+"引擎没有回应。"
+],
+"다시 두어 보세요.": [
+"Please play it again.",
+"もう一度打ってください。",
+"请重新下一次。"
+],
+"{0가} {1}에 먼저 두어 다섯을 만듭니다.": [
+"{0} plays {1} and makes five first.",
+"{0}が{1}に打って、先に五を作ります。",
+"{0}下在{1}，抢先连成五子。"
+],
+"{0가} {1}에 막으면 더 이어지지 않습니다.": [
+"If {0} blocks at {1}, there is no way to go on.",
+"{0}が{1}で止めると、続きがありません。",
+"{0}挡在{1}之后，就接不下去了。"
+],
+"{0가} {1}에 4로 되받아 공격이 끊깁니다.": [
+"{0} answers with a four at {1}, and your attack breaks down.",
+"{0}が{1}に四を打って切り返し、攻めが途切れます。",
+"{0}在{1}冲四反击，进攻就断了。"
+],
+"{0가} {1}에 두면 이기는 길이 사라집니다.": [
+"If {0} plays {1}, the win is gone.",
+"{0}が{1}に打つと、勝つ道がなくなります。",
+"如果{0}下在{1}，胜路就没有了。"
+],
+"다시 생각해 보세요.": [
+"Think again.",
+"もう一度考えてみましょう。",
+"请再想一想。"
+],
+"{0가} 먼저 다섯을 만들었습니다.": [
+"{0} made five first.",
+"{0}が先に五を作りました。",
+"{0}抢先连成了五子。"
+],
+"좋습니다. {0가} {1}에 받았습니다. 계속 몰아 보세요.": [
+"Good. {0} answered at {1}. Keep going.",
+"いいですね。{0}は{1}に受けました。そのまま攻め続けましょう。",
+"很好。{0}应在{1}，请继续进攻。"
+],
+"틀리기 바로 앞에서 다시 둡니다.": [
+"Starting again from just before the mistake.",
+"間違えた手の直前からやり直します。",
+"从出错之前的局面重新开始。"
+],
+"처음 길과 다르지만 이길 수 있습니다. 4가 되는 자리부터 하나씩 읽어 보세요.": [
+"This is a different path, but it still wins. Read the points that make a four one by one.",
+"最初の道とは違いますが、勝てます。四になる点から一つずつ読んでみましょう。",
+"虽然和原来的路线不同，但仍然能赢。请从能形成四的点开始逐个计算。"
+],
+"상대가 두면 가장 좋은 자리가 어디인지 거꾸로 찾아보세요.": [
+"Turn it around: where would your opponent most like to play?",
+"逆に、相手が打ったらいちばん良い点はどこかを探してみましょう。",
+"反过来想：对手最想下在哪里？"
+],
+"{0을} 만드는 자리를 찾아보세요.": [
+"Look for a point that makes {0a}.",
+"{0}を作れる点を探してみましょう。",
+"找一找能形成{0}的点。"
+],
+"바로 위협하지 않는 자리입니다. 두 줄이 만나는 점을 보세요.": [
+"The move makes no immediate threat. Look where two lines meet.",
+"すぐに脅かす手ではありません。二本の線が交わる点を見てみましょう。",
+"这一手没有直接的威胁。请看两条线相交的点。"
+],
+"{0}입니다. 까닭을 생각하며 두어 보세요.": [
+"It is {0}. Think about why, then play it.",
+"{0}です。理由を考えながら打ってみましょう。",
+"答案是{0}。想一想原因，再下下看。"
+],
+"{0}문제를 맞혔습니다.": [
+"You solved {0} {0?problem|problems}.",
+"{0}問正解しました。",
+"答对了{0}道题。"
+],
+"새 기록입니다!": [
+"A new record!",
+"新記録です！",
+"新纪录！"
+],
+"최고 기록은 {0}문제입니다.": [
+"Your best is {0}.",
+"最高記録は{0}問です。",
+"最高纪录是{0}题。"
+],
+"천천히 보아도 좋습니다. 새 돌이 아니라 판 전체에서 셋과 넷을 먼저 찾아보세요.": [
+"There is no need to rush. Look for threes and fours across the whole board first, not just around the newest stone.",
+"ゆっくり見てかまいません。新しい石だけでなく、盤全体から三つや四つの並びを先に探してみましょう。",
+"慢慢看也没关系。不要只盯着新落的棋子，先从整个棋盘上找三和四。"
+],
+"좋은 눈입니다. 대각선과 띈 모양에서 시간을 줄여 보세요.": [
+"You have a good eye. Try to spot diagonals and split shapes faster.",
+"良い目をしています。斜めや飛んだ形を見つける時間を縮めてみましょう。",
+"眼力不错。试着更快地找出斜线和跳的棋形。"
+],
+"아주 빠릅니다. 이제 연속 4 문제로 읽는 힘을 길러 보세요.": [
+"Very fast! Now build your reading with continuous fours.",
+"とても速いです。次は四追いの問題で読む力を伸ばしましょう。",
+"非常快！接下来用连续冲四的题目锻炼计算力吧。"
+],
+"한 번 더": [
+"Try again",
+"もう一度",
+"再来一次"
+],
+"{0}점입니다. {1}문제 가운데 {2}문제를 맞혔습니다.": [
+"{0} points. You solved {2} of {1} problems.",
+"{0}点です。{1}問中{2}問正解しました。",
+"{0}分。共{1}题，答对{2}题。"
+],
+"통과했습니다! 지금 급수는 {0}입니다.": [
+"You passed! Your grade is now {0}.",
+"合格です！今の級位は{0}です。",
+"通过了！目前级别是{0}。"
+],
+"80점이면 통과입니다. 틀린 문제는 오늘의 연습에 다시 나옵니다. 다시 볼 때는 다른 문제가 나옵니다.": [
+"You need 80 points to pass. The problems you missed will return in Today's practice. When you retake the exam, the problems will be different.",
+"80点で合格です。間違えた問題は「今日の練習」にまた出てきます。受け直すときは別の問題が出ます。",
+"80分才能通过。做错的题会再次出现在“今日练习”里。重考时会换成别的题。"
+],
+"이 강의를 마쳤습니다.": [
+"You have finished this lesson.",
+"このレッスンを終えました。",
+"这一课学完了。"
+],
+"오늘의 한 수를 풀었습니다.": [
+"You solved the move of the day.",
+"今日の一手を解きました。",
+"解出了今日一手。"
+],
+"내일 새 문제가 나옵니다.": [
+"A new one arrives tomorrow.",
+"明日、新しい問題が出ます。",
+"明天会有新题。"
+],
+"오늘의 문제를 아직 풀지 못했습니다. 오늘 안에 다시 풀어 보세요.": [
+"You have not solved today's problem yet. Try it again before the day is over.",
+"今日の問題はまだ解けていません。今日のうちにもう一度挑戦してみましょう。",
+"今天的题还没有解出来，请在今天之内再试一次。"
+],
+"묶음을 모두 풀었습니다.": [
+"You have finished the set.",
+"この問題集をすべて終えました。",
+"这组题全部做完了。"
+],
+"시험 다시 보기": [
+"Retake the exam",
+"テストを受け直す",
+"重新测验"
+],
+"다음: {0}": [
+"Next: {0}",
+"次：{0}",
+"下一课：{0}"
+],
+"홈으로": [
+"Home",
+"ホームへ",
+"回首页"
+],
+"연습 목록": [
+"Practice list",
+"練習一覧",
+"练习列表"
+],
+"강의 목록": [
+"Lesson list",
+"レッスン一覧",
+"课程列表"
+],
+"시험 문제 {0}, {1}": [
+"Exam problem {0} ({1})",
+"テスト問題 {0}（{1}）",
+"测验题 {0}（{1}）"
+],
+"연습 문제 {0}, {1}": [
+"Practice problem {0} ({1})",
+"練習問題 {0}（{1}）",
+"练习题 {0}（{1}）"
+],
+"렌주룰 장면입니다.": [
+"This position uses renju rules.",
+"連珠ルールの場面です。",
+"这个局面采用连珠规则。"
+],
+"{0}단계 {1을} 이긴 적이 있습니다. 다시 두어도 좋습니다.": [
+"You have already beaten {1} (level {0}). Feel free to play again.",
+"レベル{0}の{1}には勝ったことがあります。もう一度対局してもかまいません。",
+"你已经赢过{0}级的{1}，也可以再下一局。"
+],
+"실전 과제: {0}단계 {1을} 이겨 보세요. 지금 건너뛰고 나중에 해도 됩니다.": [
+"Your challenge: beat {1} (level {0}). You can skip this and come back later.",
+"実戦課題：レベル{0}の{1}に勝ちましょう。今は飛ばして、あとで挑戦してもかまいません。",
+"实战任务：战胜{0}级的{1}。现在可以先跳过，以后再来。"
+],
+"그만하기": [
+"Stop",
+"やめる",
+"结束"
+],
+"다시 두기": [
+"Try again",
+"やり直す",
+"重新下"
+],
+"힌트": [
+"Hint",
+"ヒント",
+"提示"
+],
+"정답 보기": [
+"Show answer",
+"答えを見る",
+"看答案"
+],
+"풀이 보기": [
+"Show solution",
+"解き方を見る",
+"看解法"
+],
+"한 수 보기": [
+"Next move",
+"次の一手",
+"下一手"
+],
+"이어서 재생": [
+"Play all",
+"続けて再生",
+"连续播放"
+],
+"흑으로 두기": [
+"Play Black",
+"黒で打つ",
+"执黑"
+],
+"백으로 두기": [
+"Play White",
+"白で打つ",
+"执白"
+],
+"모르겠습니다": [
+"I don't know",
+"分かりません",
+"不知道"
+],
+"건너뛰기": [
+"Skip",
+"とばす",
+"跳过"
+],
+"마치기": [
+"Finish",
+"終わる",
+"完成"
+],
+"소리 끄기": [
+"Stop reading",
+"音声を止める",
+"停止朗读"
+],
+"아쉽습니다.": [
+"Not quite.",
+"惜しいです。",
+"差一点。"
+],
+"다시 한번 생각해 보세요.": [
+"Think about it once more.",
+"もう一度考えてみましょう。",
+"请再想一想。"
+],
+"{0}문제입니다. 힌트가 없고 한 번에 맞혀야 합니다. 80점이면 통과합니다.": [
+"There are {0} problems. You get no hints and only one try at each. You need 80 points to pass.",
+"全部で{0}問です。ヒントはなく、一度で正解しなければなりません。80点で合格です。",
+"共{0}题。没有提示，每题只有一次机会。80分通过。"
+],
+"돌을 놓기 전에 끝까지 읽으세요. 시간 제한은 없습니다.": [
+"Read to the end before you place a stone. There is no time limit.",
+"石を置く前に最後まで読みましょう。時間制限はありません。",
+"落子之前先算到底。没有时间限制。"
+],
+"직접 주형 {0}입니다. 흑의 셋째 수는 {1}입니다.": [
+"This is {0}, a direct opening. Black's third move is {1}.",
+"直接の珠型、{0}です。黒の三手目は{1}です。",
+"这是直指开局{0}。黑棋第三手下在{1}。"
+],
+"간접 주형 {0}입니다. 흑의 셋째 수는 {1}입니다.": [
+"This is {0}, an indirect opening. Black's third move is {1}.",
+"間接の珠型、{0}です。黒の三手目は{1}です。",
+"这是斜指开局{0}。黑棋第三手下在{1}。"
+],
+"알려진 평가는 '{0}'입니다. 엔진이 계산한 흑의 승률은 약 {1}%입니다.": [
+"Known evaluation: {0}. The engine gives Black about a {1}% chance of winning.",
+"知られている評価は「{0}」です。エンジンの計算では、黒の勝率は約{1}％です。",
+"公认的评价是“{0}”。引擎计算的黑棋胜率约为{1}%。"
+],
+"백의 넷째 수로는 {0} 순으로 좋다고 봅니다.": [
+"White's best fourth moves, in order: {0}.",
+"白の四手目は、{0}の順に良いとされます。",
+"白棋第四手的好点依次是{0}。"
+],
+"백이 넷째 수를 {0}에 두는 갈래입니다.": [
+"In this line, White's fourth move is {0}.",
+"白が四手目を{0}に打つ変化です。",
+"这是白棋第四手下在{0}的变化。"
+],
+"갈래 {0}.": [
+"Line {0}.",
+"変化{0}。",
+"变化{0}。"
+],
+"한 수씩 보며 까닭을 읽어 보세요.": [
+"Go through it one move at a time and read the reasons.",
+"一手ずつ見ながら、理由を読んでみましょう。",
+"一步一步地看，并读一读理由。"
+],
+"이 주형에서 바로 컴퓨터와 두어 볼 수 있습니다. 단계는 새 대국 창에서 고른 것을 씁니다.": [
+"You can play the computer from this opening right away. It uses the level you chose in the New game window.",
+"この珠型から、すぐにコンピューターと対局できます。レベルは「新しい対局」で選んだものになります。",
+"可以从这个开局直接和电脑对局。难度使用你在“新对局”中选择的级别。"
+],
+"다시 볼 문제": [
+"Problems to repeat",
+"復習する問題",
+"复习题"
+],
+"내 대국의 실수": [
+"My mistakes",
+"自分の対局のミス",
+"我的对局失误"
+],
+"풀었습니다.": [
+"Solved.",
+"解きました。",
+"已解出。"
+],
+"최고 기록 {0}문제": [
+"Best: {0}",
+"最高記録 {0}問",
+"最高纪录 {0}题"
+],
+"도장을 받았습니다": [
+"You earned a seal",
+"印をもらいました",
+"获得一枚印章"
+],
+"받은 도장": [
+"Seals",
+"もらった印",
+"获得的印章"
+],
+"연습한 날": [
+"Days you practiced",
+"練習した日",
+"练习日历"
+],
+"일 월 화 수 목 금 토": [
+"S M T W T F S",
+"日 月 火 水 木 金 土",
+"日 一 二 三 四 五 六"
+],
+"진동": [
+"Vibration",
+"振動",
+"振动"
+],
+"돌을 놓을 때 짧게 울립니다. 진동이 되는 휴대폰에서만 통합니다.": [
+"A short buzz when a stone is placed. Works only on phones that support it.",
+"石を置くと短く振動します。対応しているスマートフォンでのみ使えます。",
+"落子时短促振动，仅在支持的手机上有效。"
+],
+"저장을 취소했습니다.": [
+"The save was cancelled.",
+"保存をキャンセルしました。",
+"已取消保存。"
+],
+"여기서는 파일로 저장할 수 없습니다.": [
+"Files cannot be saved here.",
+"ここではファイルに保存できません。",
+"这里无法保存文件。"
+],
+"쪽빛오목_백업_{0}": [
+"IndigoGomoku_backup_{0}",
+"藍の五目_バックアップ_{0}",
+"靛蓝五子棋_备份_{0}"
+],
+"백업 파일을 만들었습니다. 새 기기의 설정에서 이 파일을 불러오면 됩니다.": [
+"The backup file is ready. Restore it from Settings on your new device.",
+"バックアップファイルを作成しました。新しい端末の設定からこのファイルを読み込んでください。",
+"备份文件已生成。在新设备的设置中恢复这个文件即可。"
+],
+"쪽빛 오목의 백업 파일이 아닙니다.": [
+"This is not an Indigo Gomoku backup file.",
+"藍の五目のバックアップファイルではありません。",
+"这不是靛蓝五子棋的备份文件。"
+],
+"백업을 불러올까요?": [
+"Restore this backup?",
+"バックアップを読み込みますか？",
+"要恢复备份吗？"
+],
+"{0}에 만든 백업입니다. 지금 기기에 있는 기록은 백업의 내용으로 바뀝니다.": [
+"This backup was made on {0}. It will replace the records now on this device.",
+"{0}に作成したバックアップです。この端末にある記録は、バックアップの内容に置き換わります。",
+"这是{0}创建的备份。当前设备上的记录会被备份内容替换。"
+],
+"불러오기": [
+"Restore",
+"読み込む",
+"恢复"
+],
+"기록을 모두 지울까요?": [
+"Erase all records?",
+"記録をすべて消去しますか？",
+"要清除全部记录吗？"
+],
+"기보, 강의 진도, 전적, 도장이 모두 사라지고 되돌릴 수 없습니다. 필요하면 먼저 백업을 저장하세요.": [
+"Your games, lesson progress, results and seals will all be erased, and this cannot be undone. Save a backup first if you need one.",
+"棋譜、レッスンの進み具合、成績、印がすべて消え、元に戻せません。必要なら先にバックアップを保存してください。",
+"棋谱、课程进度、战绩和印章都会被清除，且无法恢复。如有需要，请先保存备份。"
+],
+"{0}에게 비겼습니다": [
+"A draw with {0}",
+"{0}と引き分けました",
+"与{0}战平"
+],
+"{0}에게 이겼습니다": [
+"I beat {0}",
+"{0}に勝ちました",
+"战胜了{0}"
+],
+"{0}에게 졌습니다": [
+"I lost to {0}",
+"{0}に負けました",
+"输给了{0}"
+],
+"쪽빛오목_{0}": [
+"IndigoGomoku_{0}",
+"藍の五目_{0}",
+"靛蓝五子棋_{0}"
+],
+"가로, 세로, 대각선 어느 쪽으로든 <b>같은 색 돌 다섯</b>을 먼저 이으면 이깁니다. 흑이 먼저 둡니다.": [
+"The first player to connect <b>five stones of the same color</b> wins, whether across, down or diagonally. Black plays first.",
+"横、縦、斜めのどれかに<b>同じ色の石を五つ</b>先に並べた方が勝ちです。黒が先に打ちます。",
+"先把<b>五颗同色棋子</b>连成一线的一方获胜，横、竖、斜都算。黑棋先下。"
+],
+"<b>열린 3</b>은 막지 않으면 다음 수에 열린 4가 되는 세 돌입니다. <b>열린 4</b>는 양쪽이 비어 있어 막을 수 없습니다.": [
+"An <b>open three</b> is three stones that become an open four next move unless they are blocked. An <b>open four</b> has both ends free and cannot be stopped.",
+"<b>三</b>は、止めなければ次の手で棒四になる三つの石です。<b>棒四</b>は両端が空いているため、止められません。",
+"<b>活三</b>是不挡就会在下一手变成活四的三颗棋子。<b>活四</b>两端都空，挡不住。"
+],
+"<b>4</b>는 한 자리만 더 채우면 다섯이 되는 네 돌입니다. 상대는 바로 막아야 합니다.": [
+"A <b>four</b> is four stones that need just one more point to become five. It has to be blocked right away.",
+"<b>四</b>は、あと一つで五になる四つの石です。相手はすぐに止めなければなりません。",
+"<b>四</b>是再补一个点就能连成五子的四颗棋子，对方必须马上挡住。"
+],
+"<b>쌍삼, 사사, 사삼</b>은 한 수로 위협 두 개를 함께 만드는 수입니다.": [
+"<b>Double-threes, double-fours and four-threes</b> make two threats with a single move.",
+"<b>三々、四々、四三</b>は、一手で二つの狙いを同時に作る手です。",
+"<b>双三、双四、四三</b>都是一手棋同时制造两个威胁。"
+],
+"<b>렌주룰</b>에서 흑은 쌍삼, 사사, 여섯 개 이상(장목)을 둘 수 없습니다. 그 자리는 × 로 표시됩니다. 백은 제한이 없고 여섯 개로도 이깁니다.": [
+"Under <b>renju</b> rules, Black may not play a double-three, a double-four or six or more in a row (an overline). Those points are marked with ×. White has no limits and wins with six as well.",
+"<b>連珠ルール</b>では、黒は三々、四々、六つ以上（長連）を打てません。その点には×印がつきます。白には制限がなく、六つ並べても勝ちです。",
+"在<b>连珠规则</b>下，黑棋不能下双三、双四和六子以上（长连），这些点会用×标出。白棋没有限制，连成六子也算赢。"
+],
+"<b>자유룰</b>은 금수가 없고 여섯 개 이상도 이깁니다. <b>표준룰</b>은 금수가 없지만 정확히 다섯 개라야 이깁니다.": [
+"<b>Freestyle</b> has no forbidden moves, and six or more also wins. <b>Standard</b> has no forbidden moves either, but only exactly five wins.",
+"<b>自由ルール</b>には禁手がなく、六つ以上でも勝ちです。<b>標準ルール</b>にも禁手はありませんが、ちょうど五つのときだけ勝ちです。",
+"<b>自由规则</b>没有禁手，六子以上也算赢。<b>标准规则</b>也没有禁手，但必须刚好五子才算赢。"
+],
+"쪽빛 오목은 개인정보를 모으지 않습니다. 회원 가입, 광고, 이용 분석이 없습니다.": [
+"Indigo Gomoku collects no personal information. There are no accounts, no ads and no usage tracking.",
+"藍の五目は個人情報を集めません。会員登録、広告、利用状況の分析はありません。",
+"靛蓝五子棋不收集任何个人信息，没有账号注册、广告或使用情况分析。"
+],
+"대국, 진도, 설정은 이 기기에만 저장됩니다.": [
+"Your games, progress and settings are stored only on this device.",
+"対局、進み具合、設定はこの端末にだけ保存されます。",
+"对局、进度和设置只保存在这台设备上。"
+],
+"수읽기도 이 기기 안에서 하며 둔 수를 어디에도 보내지 않습니다.": [
+"The engine also runs on this device, and your moves are never sent anywhere.",
+"手の読みもこの端末の中で行い、打った手をどこにも送信しません。",
+"计算也在这台设备上进行，你的落子不会发送到任何地方。"
+],
+"Claude에서 연 경우에만 기보와 진도가 본인 계정에 함께 저장됩니다.": [
+"Only if you open the game in Claude are your games and progress also saved to your own account.",
+"Claudeで開いた場合に限り、棋譜と進み具合が本人のアカウントにも保存されます。",
+"只有在Claude中打开时，棋谱和进度才会同时保存到你自己的账号。"
+],
+"설정의 '모두 지우기'나 앱 삭제로 모든 자료를 없앨 수 있습니다.": [
+"You can remove all data with \"Erase everything\" in Settings or by deleting the app.",
+"設定の「すべて消去」またはアプリの削除で、すべてのデータを消せます。",
+"使用设置中的“全部清除”或删除应用，即可清除所有数据。"
+],
+"이 게임은 자유 소프트웨어이며 GNU GPL 3.0에 따라 배포됩니다. 받은 사람은 누구나 소스를 보고 고치고 다시 나눌 수 있습니다. 보증은 없습니다.": [
+"This game is free software, distributed under the GNU GPL 3.0. Anyone who receives it may read, change and share the source code. It comes with no warranty.",
+"このゲームは自由ソフトウェアで、GNU GPL 3.0のもとで配布されています。受け取った人は誰でもソースを読み、変更し、再配布できます。保証はありません。",
+"本游戏是自由软件，依据GNU GPL 3.0发布。任何获得它的人都可以查看、修改和再次分发源代码。不提供任何担保。"
+],
+"<a href=\"https://github.com/leskhe0520/omok\" target=\"_blank\" rel=\"noopener\">전체 소스와 라이선스 글</a>": [
+"<a href=\"https://github.com/leskhe0520/omok\" target=\"_blank\" rel=\"noopener\">Full source code and license text</a>",
+"<a href=\"https://github.com/leskhe0520/omok\" target=\"_blank\" rel=\"noopener\">すべてのソースとライセンス文書</a>",
+"<a href=\"https://github.com/leskhe0520/omok\" target=\"_blank\" rel=\"noopener\">完整源代码和许可证全文</a>"
+],
+"Rapfi 오목 엔진, GPL 3.0 (<a href=\"https://github.com/dhbloo/rapfi\" target=\"_blank\" rel=\"noopener\">소스</a>)": [
+"Rapfi gomoku engine, GPL 3.0 (<a href=\"https://github.com/dhbloo/rapfi\" target=\"_blank\" rel=\"noopener\">source</a>)",
+"Rapfi 五目並べエンジン、GPL 3.0（<a href=\"https://github.com/dhbloo/rapfi\" target=\"_blank\" rel=\"noopener\">ソース</a>）",
+"Rapfi 五子棋引擎，GPL 3.0（<a href=\"https://github.com/dhbloo/rapfi\" target=\"_blank\" rel=\"noopener\">源代码</a>）"
+],
+"Rapfi 평가 자료, CC0": [
+"Rapfi evaluation data, CC0",
+"Rapfi 評価データ、CC0",
+"Rapfi 评估数据，CC0"
+],
+"IBM Plex Sans KR을 줄인 글꼴, SIL OFL 1.1. Copyright © 2017 IBM Corp.": [
+"Subset of IBM Plex Sans KR, SIL OFL 1.1. Copyright © 2017 IBM Corp.",
+"IBM Plex Sans KR の文字を絞ったフォント、SIL OFL 1.1. Copyright © 2017 IBM Corp.",
+"精简自 IBM Plex Sans KR 的字体，SIL OFL 1.1. Copyright © 2017 IBM Corp."
+],
+"함렛(Hahmlet)을 줄인 글꼴, SIL OFL 1.1. Copyright 2020 The Hahmlet Project Authors": [
+"Subset of Hahmlet, SIL OFL 1.1. Copyright 2020 The Hahmlet Project Authors",
+"Hahmlet の文字を絞ったフォント、SIL OFL 1.1. Copyright 2020 The Hahmlet Project Authors",
+"精简自 Hahmlet 的字体，SIL OFL 1.1. Copyright 2020 The Hahmlet Project Authors"
+],
+"판, 돌, 상대 그림과 강의는 이 게임을 위해 새로 만들었습니다.": [
+"The boards, stones, opponents and lessons were made for this game.",
+"盤、石、相手の絵、レッスンは、このゲームのために新しく作りました。",
+"棋盘、棋子、对手形象和课程都是为本游戏全新制作的。"
+],
+"{0} {1}단계": [
+"{0}, level {1}",
+"{0} レベル{1}",
+"{0} {1}级"
+],
+"기록된 결과는 '{0}'입니다.": [
+"Recorded result: {0}.",
+"記録された結果は「{0}」です。",
+"记录的结果是“{0}”。"
+],
+"결과가 적혀 있지 않은 기보입니다.": [
+"This game has no recorded result.",
+"結果が書かれていない棋譜です。",
+"这份棋谱没有记录结果。"
+],
+"흑 유리": [
+"Black better",
+"黒有利",
+"黑棋优势"
+],
+"설명 닫기": [
+"Close explanation",
+"説明を閉じる",
+"关闭说明"
+],
+"판에서 이 수순 재생": [
+"Play this line on the board",
+"この手順を盤で再生",
+"在棋盘上播放这套走法"
+],
+"상대가 어떻게 받느냐에 따라": [
+"Depending on the reply",
+"相手の受け方によって",
+"根据对手的应法"
+],
+"{0}수": [
+"{0} moves",
+"{0}手",
+"{0}手"
+],
+"분석함": [
+"reviewed",
+"分析済み",
+"已分析"
+],
+"10문제 풀기": [
+"Solve 10 problems",
+"10問解く",
+"做10道题"
+],
+"3분 도전 (최고 {0}개)": [
+"3-minute challenge (best: {0})",
+"3分チャレンジ（最高{0}問）",
+"3分钟挑战（最高{0}题）"
+],
+"다시 볼 문제 {0}개": [
+"Problems to repeat: {0}",
+"復習する問題 {0}問",
+"复习题 {0}道"
+],
+"다시 볼 문제 없음": [
+"Nothing to repeat",
+"復習する問題なし",
+"没有复习题"
+],
+"부마다 시험을 통과하면 7급부터 한 급씩 오르고, 종합 시험을 통과하면 초단입니다. 이 게임 안에서 쓰는 급수입니다.": [
+"Pass the exam for each part to rise one grade at a time from 7 kyu. Pass the final exam to reach 1 dan. These grades apply only within this game.",
+"各部のテストに合格すると7級から一つずつ上がり、総合テストに合格すると初段です。このゲームの中だけの級位です。",
+"每通过一部分的测验，就从7级起升一级；通过综合测验就是初段。这是本游戏内使用的级别。"
+],
+"둘이서 두던 판": [
+"Two-player game",
+"ふたりで対局中",
+"双人对局"
+],
+"{0과} 두던 판": [
+"Your game with {0}",
+"{0}と対局中",
+"与{0}的对局"
+],
+"{0}수까지 두었습니다.": [
+"{0} {0?move|moves} played.",
+"{0}手まで打ちました。",
+"已下{0}手。"
+],
+"상대 차례입니다.": [
+"Your opponent's turn.",
+"相手の番です。",
+"轮到对手。"
+],
+"이어서 두기": [
+"Continue game",
+"続きを打つ",
+"继续对局"
+],
+"{0}단계 {1}, 이긴 상대": [
+"Level {0}: {1}, beaten",
+"レベル{0} {1}、勝ったことのある相手",
+"{0}级 {1}，已战胜"
+],
+"이어서 배우기": [
+"Continue learning",
+"続きを学ぶ",
+"继续学习"
+],
+"다시 볼 문제 {0}개를 섞어 10문제": [
+"10 problems, including {0} to repeat",
+"復習{0}問を含む10問",
+"10道题，含{0}道复习题"
+],
+"{0}: {1}문제": [
+"{0}: {1} {1?problem|problems}",
+"{0}：{1}問",
+"{0}：{1}题"
+],
+"지난 다섯 주 가운데 {0}일 연습함": [
+"Practiced on {0} {0?day|days} in the past five weeks",
+"この五週間で{0}日練習しました",
+"最近五周练习了{0}天"
+],
+"長星": [
+"Chosei",
+"長星",
+"长星"
+],
+"峡月": [
+"Kyogetsu",
+"峡月",
+"峡月"
+],
+"恒星": [
+"Kosei",
+"恒星",
+"恒星"
+],
+"水月": [
+"Suigetsu",
+"水月",
+"水月"
+],
+"流星": [
+"Ryusei",
+"流星",
+"流星"
+],
+"雲月": [
+"Ungetsu",
+"雲月",
+"云月"
+],
+"浦月": [
+"Hogetsu",
+"浦月",
+"浦月"
+],
+"嵐月": [
+"Rangetsu",
+"嵐月",
+"岚月"
+],
+"銀月": [
+"Gingetsu",
+"銀月",
+"银月"
+],
+"明星": [
+"Myojo",
+"明星",
+"明星"
+],
+"斜月": [
+"Shagetsu",
+"斜月",
+"斜月"
+],
+"名月": [
+"Meigetsu",
+"名月",
+"名月"
+],
+"彗星": [
+"Suisei",
+"彗星",
+"彗星"
+],
+"寒星": [
+"Kansei",
+"寒星",
+"寒星"
+],
+"渓月": [
+"Keigetsu",
+"渓月",
+"溪月"
+],
+"疎星": [
+"Sosei",
+"疎星",
+"疏星"
+],
+"花月": [
+"Kagetsu",
+"花月",
+"花月"
+],
+"残月": [
+"Zangetsu",
+"残月",
+"残月"
+],
+"雨月": [
+"Ugetsu",
+"雨月",
+"雨月"
+],
+"金星": [
+"Kinsei",
+"金星",
+"金星"
+],
+"松月": [
+"Shogetsu",
+"松月",
+"松月"
+],
+"丘月": [
+"Kyugetsu",
+"丘月",
+"丘月"
+],
+"新月": [
+"Shingetsu",
+"新月",
+"新月"
+],
+"瑞星": [
+"Zuisei",
+"瑞星",
+"瑞星"
+],
+"山月": [
+"Sangetsu",
+"山月",
+"山月"
+],
+"遊星": [
+"Yusei",
+"遊星",
+"游星"
+],
+"4": [
+"four",
+"四",
+"四"
+],
+"풀이": [
+"Solved",
+"正解",
+"解出"
+],
+"판을 펴고 있습니다…": [
+"Setting up the board…",
+"盤を用意しています…",
+"正在摆好棋盘…"
+],
+"백이 조금 유리": [
+"White is slightly better",
+"白が少し有利",
+"白棋稍优"
+],
+"흑이 이기는 모양": [
+"Black wins",
+"黒が勝つ形",
+"黑棋必胜"
+],
+"흑이 유리": [
+"Black is better",
+"黒が有利",
+"黑棋占优"
+],
+"흑이 조금 유리": [
+"Black is slightly better",
+"黒が少し有利",
+"黑棋稍优"
+],
+"백이 이기는 모양": [
+"White wins",
+"白が勝つ形",
+"白棋必胜"
+],
+"Shippori Mincho B1을 줄인 글꼴, SIL OFL 1.1. Copyright 2021 The Shippori Mincho Project Authors": [
+"Subset of Shippori Mincho B1, SIL OFL 1.1. Copyright 2021 The Shippori Mincho Project Authors",
+"Shippori Mincho B1 の文字を絞ったフォント、SIL OFL 1.1. Copyright 2021 The Shippori Mincho Project Authors",
+"精简自 Shippori Mincho B1 的字体，SIL OFL 1.1. Copyright 2021 The Shippori Mincho Project Authors"
+],
+"Noto Serif SC를 줄인 글꼴, SIL OFL 1.1. Copyright 2012 Google Inc.": [
+"Subset of Noto Serif SC, SIL OFL 1.1. Copyright 2012 Google Inc.",
+"Noto Serif SC の文字を絞ったフォント、SIL OFL 1.1. Copyright 2012 Google Inc.",
+"精简自 Noto Serif SC 的字体，SIL OFL 1.1. Copyright 2012 Google Inc."
+],
+"{0} ({1})": [
+"{0} ({1})",
+"{0}（{1}）",
+"{0}（{1}）"
+],
+"{0} {1}: {2} {3}": [
+"{0} {1}: {2} {3}",
+"{0} {1}：{2} {3}",
+"{0} {1}：{2} {3}"
+]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Indigo Gomoku</string>
+    <string name="saved">Saved.</string>
+    <string name="save_failed">Could not save the file. Please choose another folder.</string>
+    <string name="no_saver">No app on this device can save files.</string>
+</resources>

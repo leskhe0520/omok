@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">藍の五目</string>
+    <string name="saved">保存しました。</string>
+    <string name="save_failed">保存できませんでした。別のフォルダを選んでください。</string>
+    <string name="no_saver">この端末にはファイルを保存できるアプリがありません。</string>
+</resources>

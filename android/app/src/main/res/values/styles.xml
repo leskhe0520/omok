@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="indigo">#27508A</color>
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/indigo</item>
+        <item name="android:colorBackground">@color/indigo</item>
+        <item name="android:colorAccent">#F4F1E4</item>
+    </style>
+</resources>

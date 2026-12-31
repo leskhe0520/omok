@@ -1,0 +1,7 @@
+art/preview-*.png
+__pycache__/
+android/**/build/
+android/.gradle/
+*.jks
+*.keystore
+__pycache__/
